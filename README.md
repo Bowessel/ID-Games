@@ -32,6 +32,7 @@ Open daarna `http://localhost:8000`. In VS Code kan ook de extensie Live Server.
 - `assets/js/i18n/<taal>.js` — schermteksten en spelregels per taal
 - `assets/data/id-games-<editie>.json` — de vragen per editie (Nederlands, de bron)
 - `assets/data/id-games-<editie>.<taal>.json` — vertaling van die vragen (en, de, es, fr, it, pt), gekoppeld via `nr`
+- `assets/js/platform.js` — herkent of het spel als iPhone-app (Capacitor) draait; daar geen statistieken en trillen via de Haptics-plugin
 - `manifest.json` — maakt de site installeerbaar als app op het beginscherm
 - `sw.js` — service worker: eerst netwerk, zonder verbinding uit de opgeslagen kopie (spelen bij slecht wifi). Nieuwe JS-bestanden toevoegen aan de lijst `JS` erin
 - `favicon.png` — logo (48×48, kopie van logo-rond-48.png) voor Google-zoekresultaten, vaste link https://id-games.nl/favicon.png; niet verplaatsen of hernoemen

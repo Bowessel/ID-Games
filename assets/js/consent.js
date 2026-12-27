@@ -2,7 +2,11 @@
    toestemming voor geeft. Zonder keuze verschijnt onderaan het openingsscherm een balkje;
    de keuze is later te wijzigen in de instellingen ("Statistieken (cookies)").
    Wie niets kiest en gewoon gaat spelen, krijgt geen cookies; bij een volgend bezoek
-   komt de vraag terug. */
+   komt de vraag terug.
+   In de iPhone-app zijn er helemaal geen statistieken: geen balkje, geen schakelaar en
+   Google Tag Manager wordt nooit geladen. */
+import { isNativeApp } from "./platform.js";
+
 const KEY = "idgame-consent";
 const $ = (id) => document.getElementById(id);
 let loaded = false;
@@ -12,11 +16,11 @@ export function getConsent() {
 }
 
 export function hasConsent() {
-  return getConsent() === "granted";
+  return !isNativeApp() && getConsent() === "granted";
 }
 
 function loadAnalytics() {
-  if (loaded) return;
+  if (loaded || isNativeApp()) return;
   loaded = true;
   /* Apart laden: als een adblocker analytics.js tegenhoudt, blijft het spel gewoon werken. */
   import("./analytics.js").catch(() => {});
@@ -49,6 +53,11 @@ export function hideConsentBar() {
 }
 
 export function initConsent() {
+  if (isNativeApp()) {
+    hideConsentBar();
+    $("statsRow").hidden = true;
+    return;
+  }
   $("consentAccept").addEventListener("click", () => setConsent(true));
   $("consentDecline").addEventListener("click", () => setConsent(false));
   const choice = getConsent();

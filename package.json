@@ -21,6 +21,7 @@
   "homepage": "https://github.com/Bowessel/ID-Games#readme",
   "dependencies": {
     "@capacitor/core": "^9.2.1",
+    "@capacitor/haptics": "^9.0.0",
     "@capacitor/ios": "^9.2.1"
   },
   "devDependencies": {

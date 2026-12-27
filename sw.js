@@ -6,7 +6,7 @@
 const CACHE = "id-games-v2";
 const EDITIONS = ["classic", "spicy", "work", "goofy"];
 const LANGS = ["", ".en", ".de", ".es", ".fr", ".it", ".pt"];
-const JS = ["main", "game", "modes", "show", "settings", "music", "audio", "haptics", "assets", "consent", "agegate"];
+const JS = ["main", "game", "modes", "show", "settings", "music", "audio", "haptics", "assets", "consent", "agegate", "platform"];
 const I18N = ["index", "nl", "en", "de", "es", "fr", "it", "pt"];
 
 const PRECACHE = [

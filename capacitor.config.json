@@ -1,5 +1,6 @@
 {
   "appId": "com.bowessel.idgames",
   "appName": "ID Games",
-  "webDir": "www"
+  "webDir": "www",
+  "backgroundColor": "#FAF7F2"
 }
