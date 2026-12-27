@@ -2,7 +2,7 @@
    Elk scherm heeft één render-functie. Zo kan een taalwissel het huidige scherm
    opnieuw tekenen zonder dat de ronde, de vraag of de vlaggen verloren gaan. */
 import { t, getSteps } from "./i18n/index.js";
-import { setMode, resetTheme, getModeQuestions as getQuestions } from "./modes.js";
+import { setMode, resetTheme, getMode, getModeNrs, getModeQuestions as getQuestions } from "./modes.js";
 import { ART, STEP_THEMES, createFlag } from "./assets.js";
 import { getQuestionCount, renderCountOptions } from "./settings.js";
 import { playWin, playMiss, stopShow, nudge } from "./show.js";
@@ -205,27 +205,72 @@ function renderCount() {
 /* Elke ronde worden zoveel vragen als ingesteld (standaard 10) willekeurig gekozen uit de
    vragen die nog NIET getoond zijn, als suggestie of als antwoord. Zo zie je geen enkele vraag
    twee keer totdat de pot op is (bijv. 100 vragen: 10 rondes van 10, of 20 rondes van 5).
-   Daarna begint de pot opnieuw, zonder de vragen van de ronde die net gespeeld is.
-   Het schudden is willekeurig, dus elk spel begint met andere vragen. */
-function drawRound() {
-  const WINDOW = getQuestionCount();
-  const N = getQuestions().length;
-  let pool = [];
-  for (let i = 0; i < N; i++) {
-    if (!used.has(i)) pool.push(i);
-  }
-  if (pool.length < WINDOW) {
-    used.clear();
-    const previous = new Set(roundOrder);
-    pool = Array.from({ length: N }, (_, i) => i).filter((i) => !previous.has(i));
-  }
-  for (let i = pool.length - 1; i > 0; i--) {
+   Past het aantal niet precies (bijv. 12 per ronde: na 8 rondes zijn er nog 4 over), dan
+   komen eerst die laatste vragen aan bod en wordt de ronde aangevuld uit een nieuwe pot,
+   zonder de vragen van de ronde ervoor.
+   Welke vragen al geweest zijn wordt per editie in de browser onthouden (via "nr"). Terug
+   naar het overzicht, de spelregels opnieuw of de pagina herladen begint dus niet opnieuw
+   met vragen die je al gehad hebt. */
+const SEEN_KEY = "idgame-seen-";
+
+function saveSeen() {
+  const nrs = getModeNrs();
+  const data = {
+    used: [...used].map((i) => nrs[i]),
+    last: roundOrder.map((i) => nrs[i])
+  };
+  try { localStorage.setItem(SEEN_KEY + getMode(), JSON.stringify(data)); } catch { /* alleen deze sessie */ }
+}
+
+function loadSeen() {
+  used.clear();
+  roundOrder = [];
+  let data = null;
+  try { data = JSON.parse(localStorage.getItem(SEEN_KEY + getMode()) || "null"); } catch { /* niets opgeslagen */ }
+  if (!data) return;
+  const index = new Map(getModeNrs().map((nr, i) => [nr, i]));
+  const toIndex = (list) => (Array.isArray(list) ? list : []).map((nr) => index.get(nr)).filter((i) => i !== undefined);
+  toIndex(data.used).forEach((i) => used.add(i));
+  roundOrder = toIndex(data.last);
+  if (used.size >= index.size) used.clear();   /* alles al gehad: nieuwe pot */
+}
+
+function shuffle(list) {
+  for (let i = list.length - 1; i > 0; i--) {
     const j = Math.floor(Math.random() * (i + 1));
-    [pool[i], pool[j]] = [pool[j], pool[i]];
+    [list[i], list[j]] = [list[j], list[i]];
   }
-  roundOrder = pool.slice(0, WINDOW);
+  return list;
+}
+
+function drawRound() {
+  const N = getQuestions().length;
+  const WINDOW = Math.min(getQuestionCount(), N);
+  const fresh = shuffle(Array.from({ length: N }, (_, i) => i).filter((i) => !used.has(i)));
+  let order;
+  if (fresh.length >= WINDOW) {
+    order = fresh.slice(0, WINDOW);
+  } else {
+    /* Pot bijna op: de laatste nieuwe vragen eerst, aanvullen uit een nieuwe pot. Vragen van
+       de vorige ronde alleen als het echt niet anders kan. */
+    const leftover = new Set(fresh);
+    const previous = new Set(roundOrder);
+    const others = shuffle(Array.from({ length: N }, (_, i) => i).filter((i) => !leftover.has(i)));
+    others.sort((a, b) => Number(previous.has(a)) - Number(previous.has(b)));
+    const fill = others.slice(0, WINDOW - fresh.length);
+    used.clear();   /* nieuwe pot: de aanvulling telt daarin straks als gebruikt */
+    order = shuffle([...fresh, ...fill]);
+  }
+  roundOrder = order;
   answer = roundOrder[Math.floor(Math.random() * roundOrder.length)];
-  roundOrder.forEach((i) => used.add(i));   /* alle getoonde vragen tellen als gebruikt */
+}
+
+/* Pas als de groep de vragen echt ziet, tellen ze als gebruikt (en worden ze onthouden).
+   Een ronde die wel getrokken is maar niet gespeeld (bijv. terug naar het overzicht na
+   "Volgende ronde") kost dus geen vragen. */
+function markRoundSeen() {
+  roundOrder.forEach((i) => used.add(i));
+  saveSeen();
 }
 
 function startGame() {
@@ -255,9 +300,27 @@ function renderSecret() {
   $("q").textContent = getQuestions()[answer];
   setActions([[t("placed"), "primary is-cobalt", toGuess]]);
   show("s-secret");
+  fitQuestion($("q"));
 }
 
+/* Verkleint de lettergrootte in stapjes van 5% (tot 1.2rem) zolang de tekst te breed is */
+function fitQuestion(el) {
+  el.style.fontSize = "";
+  const rem = parseFloat(getComputedStyle(document.documentElement).fontSize) || 16;
+  const min = 1.2 * rem;
+  let size = parseFloat(getComputedStyle(el).fontSize);
+  while (el.scrollWidth > el.clientWidth && size > min) {
+    size = Math.max(min, size * 0.95);
+    el.style.fontSize = size + "px";
+  }
+}
+window.addEventListener("resize", () => {
+  const s = $("s-secret");
+  if (s && !s.hidden && s.offsetParent !== null) fitQuestion($("q"));
+});
+
 function toGuess() {
+  markRoundSeen();
   marks.clear();
   wrongPicks.clear();
   renderGuess();
@@ -401,15 +464,14 @@ export function showHome() {
   renderHome();
 }
 
-/* Kiest een editie (laadt zo nodig de vragen) en start de uitleg. Een andere editie
-   betekent een nieuwe vragenpot, dus de spelstand begint opnieuw. */
+/* Kiest een editie (laadt zo nodig de vragen) en start de uitleg. Elke editie heeft een
+   eigen vragenpot; welke vragen al geweest zijn blijft onthouden (zie drawRound). */
 export async function startMode(id) {
   await setMode(id);
   playMusic(id);   /* achtergrondmuziek van deze editie (als muziek aan staat) */
-  used.clear();
+  loadSeen();      /* verder waar deze editie was: geen vragen die al geweest zijn */
   marks.clear();
   wrongPicks.clear();
-  roundOrder = [];
   prevAnswer = null;
   lastRevealed = null;
   pick = null;

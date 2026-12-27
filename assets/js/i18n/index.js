@@ -95,7 +95,17 @@ const STATIC_TEXTS = {
   "settings-sound-label": "sound",
   "settings-music-label": "music",
   "settings-vibrate-label": "vibration",
-  "settings-lang-label": "language"
+  "settings-lang-label": "language",
+  "settings-stats-label": "settingsStats",
+  "consent-text": "consentText",
+  "consentAccept": "consentAccept",
+  "consentDecline": "consentDecline",
+  "consentPrivacy": "privacyLink",
+  "settingsPrivacy": "privacyLink",
+  "age-title": "ageTitle",
+  "age-text": "ageText",
+  "ageConfirm": "ageConfirm",
+  "ageCancel": "back"
 };
 
 /* Vertaalde attributen: element-id → { attribuut: vertaalsleutel } */

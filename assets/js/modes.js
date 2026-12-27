@@ -66,6 +66,13 @@ export async function prepareLanguage() {
   if (sources[mode]) await loadTranslation(mode, getLang());
 }
 
+/* Vaste nummers ("nr") van de vragen van de huidige editie, in dezelfde volgorde als
+   getModeQuestions. Hiermee onthoudt het spel welke vragen al geweest zijn, ook als de
+   vragenlijst later wordt aangevuld. */
+export function getModeNrs() {
+  return (sources[mode] || []).map((v) => v.nr);
+}
+
 /* De vragen van de huidige editie in de huidige taal, in vaste volgorde (index = vraag) */
 export function getModeQuestions() {
   const lang = getLang();

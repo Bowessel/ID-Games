@@ -439,6 +439,7 @@ p{margin:0;color:var(--ink-soft);font-weight:500}
 .secret .q{
   position:relative;font-family:var(--display);font-weight:700;
   font-size:clamp(1.6rem,6.6vw,2rem);line-height:1.16;text-wrap:balance;color:#fff;
+  hyphens:auto;-webkit-hyphens:auto;overflow-wrap:break-word;
 }
 
 ol.steps{
@@ -476,6 +477,8 @@ ul.list li:last-child{border-bottom:0}
 }
 .row:hover{background:var(--surface-alt)}
 .row:focus-visible{outline:2.5px solid var(--cobalt);outline-offset:-3px}
+
+.row .txt,.still .txt{min-width:0;hyphens:auto;-webkit-hyphens:auto;overflow-wrap:break-word}
 
 /* Vlag-icoon */
 .flag{flex:none;width:17px;height:20px;margin-top:1px;overflow:visible}
@@ -558,7 +561,7 @@ button.tag:focus-visible,.icon-btn:focus-visible{outline:3px solid var(--cobalt)
 .last-answer-label{
   font-size:.62rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft);
 }
-.last-answer-text{font-family:var(--display);font-weight:700;font-size:1.02rem;line-height:1.25;color:var(--ink)}
+.last-answer-text{font-family:var(--display);font-weight:700;font-size:1.02rem;line-height:1.25;color:var(--ink);hyphens:auto;-webkit-hyphens:auto;overflow-wrap:break-word}
 
 /* Aantal vragen kiezen */
 .count-card{
@@ -796,3 +799,45 @@ li.fx-cheer .txt{animation:fxHop .5s cubic-bezier(.34,1.56,.64,1)}
 @keyframes fxShine{to{transform:translateX(110%)}}
 @keyframes fxWave{25%{transform:skewY(-12deg) scaleX(1.12)}50%{transform:skewY(6deg) scaleX(.92)}75%{transform:skewY(-8deg) scaleX(1.06)}}
 @keyframes fxHop{40%{transform:translateY(-4px)}}
+
+/* 18+-check voor Spicy: zelfde paneel als de instellingen, twee knoppen onder elkaar */
+.age-panel p{margin-top:8px}
+.age-panel .panel-close + .panel-close{margin-top:10px}
+
+/* Cookietoestemming: balkje onderaan (eerste bezoek) */
+.consent{
+  position:fixed;left:12px;right:12px;z-index:15;margin:0 auto;max-width:30rem;
+  bottom:calc(12px + env(safe-area-inset-bottom,0px));
+  background:var(--surface);border:2px solid var(--border);border-radius:16px;
+  padding:14px;box-shadow:var(--shadow-lg);animation:rise .25s cubic-bezier(.22,1,.36,1) both;
+}
+.consent[hidden]{display:none}
+.consent p{margin:0;font-size:.86rem;line-height:1.4;color:var(--ink)}
+.consent-actions{display:flex;gap:10px;margin-top:12px}
+.consent-actions button{
+  flex:1;font-weight:700;cursor:pointer;font-size:.9rem;
+  padding:11px 12px;border-radius:12px;border:2px solid var(--border);
+}
+.consent-link,.privacy-link{
+  display:inline-block;margin-top:10px;font-size:.82rem;font-weight:600;
+  color:var(--ink-soft);text-decoration:underline;text-underline-offset:3px;
+}
+.consent-link:focus-visible,.privacy-link:focus-visible{outline:3px solid var(--cobalt);outline-offset:3px}
+.consent-actions button:active{transform:translateY(3px);box-shadow:0 1px 0 var(--border)}
+.consent-actions button:focus-visible{outline:3px solid var(--cobalt);outline-offset:3px}
+
+/* Privacyverklaring (privacy.html) */
+.legal{max-width:40rem;margin:0 auto;padding:20px max(18px,env(safe-area-inset-left,0px)) 48px}
+.legal .back{display:inline-block;font-weight:700;color:var(--ink);text-decoration:none;
+  border:2px solid var(--border);border-radius:12px;padding:8px 14px;background:var(--surface);box-shadow:var(--shadow-sm)}
+.legal .back:focus-visible,.legal a:focus-visible{outline:3px solid var(--cobalt);outline-offset:3px}
+.legal h1,.legal h2,.legal h3{font-family:var(--display);line-height:1.2}
+.legal h1{font-size:1.9rem;margin:24px 0 4px}
+.legal h2{font-size:1.25rem;margin:26px 0 6px}
+.legal p,.legal li{font-size:.96rem;color:var(--ink)}
+.legal .updated{color:var(--ink-soft);font-size:.86rem;margin:0 0 8px}
+.legal a{color:var(--cobalt)}
+.legal table{width:100%;border-collapse:collapse;font-size:.88rem;margin:10px 0}
+.legal th,.legal td{border:1.5px solid var(--border-subtle);padding:7px 9px;text-align:left;vertical-align:top;overflow-wrap:anywhere}
+.legal th{background:var(--surface-alt)}
+.legal hr{border:0;border-top:2px solid var(--border);margin:36px 0}

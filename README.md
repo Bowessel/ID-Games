@@ -16,20 +16,24 @@ Open daarna `http://localhost:8000`. In VS Code kan ook de extensie Live Server.
 
 - `index.html` — pagina-opbouw en semantische HTML
 - `assets/css/styles.css` — alle stijlen en responsive regels
-- `assets/js/main.js` — startpunt: taal laden, vaste knoppen koppelen, analytics laden
-- `assets/js/game.js` — spelverloop: schermen, uitleg (ook swipen), aantal vragen kiezen, rondes, vlaggen, opnieuw proberen na een fout antwoord, onthulling en antwoord vorige ronde (tik op "Ronde N")
+- `assets/js/main.js` — startpunt: taal laden, vaste knoppen koppelen, cookietoestemming, service worker registreren
+- `assets/js/game.js` — spelverloop (per editie onthoudt de browser welke vragen al geweest zijn, zodat er geen vraag terugkomt voordat ze allemaal aan bod zijn geweest): schermen, uitleg (ook swipen), aantal vragen kiezen, rondes, vlaggen, opnieuw proberen na een fout antwoord, onthulling en antwoord vorige ronde (tik op "Ronde N")
 - `assets/js/show.js` — goed geraden: verjaardagstoeters rollen onder de goede vraag vandaan met een beetje confetti; fout: de vraag schudt en wordt doorgestreept, de groep mag opnieuw (met geluid en trillen)
-- `assets/js/settings.js` — aantal vragen per ronde (schuifbalk 2–12, standaard 10, onthouden in de browser) en het instellingenpaneel (tandwiel) met taalkeuze en schakelaars voor geluidseffecten, muziek en trillen
+- `assets/js/settings.js` — aantal vragen per ronde (schuifbalk 2–12, standaard 10, onthouden in de browser) en het instellingenpaneel (tandwiel) met taalkeuze en schakelaars voor geluidseffecten, muziek, trillen en statistieken
 - `assets/js/music.js` — achtergrondmuziek per editie, live gemaakt met Web Audio (geen muziekbestanden)
 - `assets/js/audio.js` — gedeelde Web Audio-context voor muziek en geluidseffecten
 - `assets/js/haptics.js` — trillen bij goed/fout antwoord (Android: vibrate, iPhone: haptische tik via iOS 18-schakelaar)
 - `assets/js/assets.js` — SVG-illustraties, kleurthema's per uitlegstap en het vlag-icoon
-- `assets/js/analytics.js` — Google Tag Manager
+- `assets/js/analytics.js` — Google Tag Manager (laadt alleen na toestemming)
+- `assets/js/consent.js` — cookietoestemming: balkje bij het eerste bezoek, schakelaar "Statistieken (cookies)" in de instellingen
+- `assets/js/agegate.js` — 18+-bevestiging voordat Spicy start (één keer per sessie)
 - `assets/js/modes.js` — edities (Classic, Spicy, Work, Goofy): vragen laden en het kleurthema van de editie
 - `assets/js/i18n/index.js` — taalbeheer: gekozen taal onthouden, vertalen, vaste teksten op de pagina
 - `assets/js/i18n/<taal>.js` — schermteksten en spelregels per taal
 - `assets/data/id-games-<editie>.json` — de vragen per editie (Nederlands, de bron)
 - `assets/data/id-games-<editie>.<taal>.json` — vertaling van die vragen (en, de, es, fr, it, pt), gekoppeld via `nr`
+- `manifest.json` — maakt de site installeerbaar als app op het beginscherm
+- `sw.js` — service worker: eerst netwerk, zonder verbinding uit de opgeslagen kopie (spelen bij slecht wifi). Nieuwe JS-bestanden toevoegen aan de lijst `JS` erin
 - `favicon.png` — logo (192×192) voor Google-zoekresultaten, vaste link https://id-games.nl/favicon.png; niet verplaatsen of hernoemen
 - `assets/images/` — favicon.ico en apple-touch-icon (browser en beginscherm)
 

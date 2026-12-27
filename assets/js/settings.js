@@ -1,11 +1,13 @@
 /* Instellingen: hoeveel vragen de groep per ronde ziet, plus het instellingenpaneel
-   (tandwiel rechtsboven) met schakelaars voor geluidseffecten, muziek en trillen.
+   (tandwiel rechtsboven) met schakelaars voor geluidseffecten, muziek, trillen en
+   statistieken (cookietoestemming, zie consent.js).
    Alle keuzes worden onthouden in de browser. */
 import { t } from "./i18n/index.js";
 import { isSoundOn, setSoundOn } from "./show.js";
 import { isMusicOn, setMusicOn } from "./music.js";
 import { isVibrationOn, setVibrationOn, vibrate } from "./haptics.js";
 import { unlockAudio } from "./audio.js";
+import { hasConsent, setConsent } from "./consent.js";
 
 export const MIN_COUNT = 2;
 export const MAX_COUNT = 12;
@@ -157,6 +159,9 @@ export function initSettings() {
     setVibrationOn(vib.checked);
     if (vib.checked) vibrate([40]);   /* even voelen dat het aan staat */
   });
+  const stats = $("statsToggle");
+  stats.checked = hasConsent();
+  stats.addEventListener("change", () => setConsent(stats.checked));
   $("settingsClose").addEventListener("click", () => closeSettings());
   overlay.addEventListener("click", (event) => {
     if (event.target === overlay) closeSettings();

@@ -4,26 +4,32 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#FAF7F2">
-<meta name="description" content="Het ID Games: leg je ID's op tafel, raad samen welke vraag gesteld werd.">
+<meta name="description" content="Het partyspel met je eigen ID-kaarten: één speler legt ze op volgorde, de rest raadt samen de geheime vraag. Gratis spelen op je telefoon.">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="apple-mobile-web-app-title" content="ID Games">
 <title>ID Games</title>
 <meta property="og:site_name" content="ID Games">
+<meta property="og:title" content="ID Games">
+<meta property="og:description" content="Het partyspel met je eigen ID-kaarten: één speler legt ze op volgorde, de rest raadt samen de geheime vraag. Gratis spelen op je telefoon.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://id-games.nl/">
+<meta property="og:locale" content="nl_NL">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "WebSite",
   "name": "ID Games",
-  "url": "https://id-games.nl/"
+  "alternateName": "id-games.nl",
+  "url": "https://id-games.nl/",
+  "description": "Het partyspel met je eigen ID-kaarten: één speler legt ze op volgorde, de rest raadt samen de geheime vraag. Gratis spelen op je telefoon."
 }
 </script>
 <link rel="icon" href="assets/images/favicon.ico" sizes="any">
 <link rel="icon" href="/favicon.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
 <meta name="claude:viewport-fit-sides" content="cover">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="manifest" href="manifest.json">
 
   <link rel="stylesheet" href="assets/css/styles.css">
   <script type="module" src="assets/js/main.js"></script>
@@ -57,9 +63,9 @@
     <section id="s-home">
       <div class="stage">
         <div class="home-head">
-          <span class="label" id="home-label">Selecteer een editie</span>
+          <span class="label" id="home-label" data-nosnippet>Selecteer een editie</span>
           <h1 id="home-title">Welke ID Game speel je?</h1>
-          <p id="home-sub">Kies de sfeer die past bij jullie tafel.</p>
+          <p id="home-sub" data-nosnippet>Kies de sfeer die past bij jullie tafel.</p>
         </div>
 
         <div class="mode-grid">
@@ -73,11 +79,11 @@
                   <path d="M14 10h4M14 14h3"/>
                 </svg>
               </span>
-              <span class="mode-pill" id="pill-classic">Origineel</span>
+              <span class="mode-pill" data-nosnippet id="pill-classic">Origineel</span>
             </div>
             <div class="mode-bottom">
-              <span class="mode-name">Classic</span>
-              <span class="mode-desc" id="desc-classic">De vertrouwde mix voor elke vriendengroep.</span>
+              <span class="mode-name" data-nosnippet>Classic</span>
+              <span class="mode-desc" data-nosnippet id="desc-classic">De vertrouwde mix voor elke vriendengroep.</span>
             </div>
           </button>
 
@@ -89,11 +95,11 @@
                   <path d="M12 2c1.5 3-1 5 1 8 1.5 2.2 4 2.5 4 6a5 5 0 0 1-10 0c0-3.5 2.5-5.5 3-8.5.3-1.8-.2-3.7 2-5.5z"/>
                 </svg>
               </span>
-              <span class="mode-pill" id="pill-spicy">18+</span>
+              <span class="mode-pill" data-nosnippet id="pill-spicy">18+</span>
             </div>
             <div class="mode-bottom">
-              <span class="mode-name">Spicy</span>
-              <span class="mode-desc" id="desc-spicy">Heet, gewaagd &amp; zonder blad voor de mond.</span>
+              <span class="mode-name" data-nosnippet>Spicy</span>
+              <span class="mode-desc" data-nosnippet id="desc-spicy">Heet, gewaagd &amp; zonder blad voor de mond.</span>
             </div>
           </button>
 
@@ -107,11 +113,11 @@
                   <path d="M2 12h20"/>
                 </svg>
               </span>
-              <span class="mode-pill" id="pill-work">Vrijmibo</span>
+              <span class="mode-pill" data-nosnippet id="pill-work">Vrijmibo</span>
             </div>
             <div class="mode-bottom">
-              <span class="mode-name">Work</span>
-              <span class="mode-desc" id="desc-work">Kantoorhumor, collega's &amp; carrière.</span>
+              <span class="mode-name" data-nosnippet>Work</span>
+              <span class="mode-desc" data-nosnippet id="desc-work">Kantoorhumor, collega's &amp; carrière.</span>
             </div>
           </button>
 
@@ -127,11 +133,11 @@
                   <path d="M7 16c2 2.5 8 2.5 10 0"/>
                 </svg>
               </span>
-              <span class="mode-pill" id="pill-goofy">Chaos</span>
+              <span class="mode-pill" data-nosnippet id="pill-goofy">Chaos</span>
             </div>
             <div class="mode-bottom">
-              <span class="mode-name">Goofy</span>
-              <span class="mode-desc" id="desc-goofy">Absurd, raar &amp; volkomen onlogisch.</span>
+              <span class="mode-name" data-nosnippet>Goofy</span>
+              <span class="mode-desc" data-nosnippet id="desc-goofy">Absurd, raar &amp; volkomen onlogisch.</span>
             </div>
           </button>
         </div>
@@ -156,7 +162,7 @@
           <h2 id="count-title">Hoeveel vragen per ronde?</h2>
           <p id="count-body">De groep ziet elke ronde zoveel vragen, waarvan er één klopt. Meer vragen maakt het moeilijker.</p>
           <div class="count-picker" id="countOptions"></div>
-          <p class="hint" id="count-hint">Je kunt dit altijd aanpassen via de instellingen rechtsboven.</p>
+          <p class="hint" id="count-hint">Je kunt dit altijd aanpassen via de instellingen bovenaan (tandwiel).</p>
         </div>
       </div>
     </section>
@@ -253,8 +259,36 @@
         <span class="switch-track" aria-hidden="true"></span>
       </span>
     </label>
+    <label class="toggle-row" for="statsToggle">
+      <span id="settings-stats-label">Statistieken (cookies)</span>
+      <span class="switch">
+        <input type="checkbox" id="statsToggle" role="switch">
+        <span class="switch-track" aria-hidden="true"></span>
+      </span>
+    </label>
+    <a class="privacy-link" id="settingsPrivacy" href="privacy.html">Privacyverklaring</a>
     <button type="button" class="primary is-cobalt panel-close" id="settingsClose">Klaar</button>
   </div>
+</div>
+
+<!-- 18+-CHECK (voor Spicy) -->
+<div class="overlay" id="ageGate" hidden>
+  <div class="panel age-panel" role="alertdialog" aria-modal="true" aria-labelledby="age-title" aria-describedby="age-text">
+    <h2 id="age-title">Spicy is voor 18+</h2>
+    <p id="age-text">Deze editie heeft gewaagde vragen voor volwassenen. Is iedereen aan tafel 18 jaar of ouder?</p>
+    <button type="button" class="primary panel-close" id="ageConfirm">Ja, iedereen is 18+</button>
+    <button type="button" class="quiet panel-close" id="ageCancel">Terug</button>
+  </div>
+</div>
+
+<!-- COOKIETOESTEMMING (eerste bezoek, onderaan het openingsscherm) -->
+<div class="consent" id="consent" role="region" aria-labelledby="consent-text" hidden>
+  <p id="consent-text">Mogen we met cookies van Google bijhouden hoe het spel gebruikt wordt? Het spel werkt ook zonder.</p>
+  <div class="consent-actions">
+    <button type="button" class="quiet" id="consentDecline">Weigeren</button>
+    <button type="button" class="quiet" id="consentAccept">Akkoord</button>
+  </div>
+  <a class="consent-link" id="consentPrivacy" href="privacy.html">Privacyverklaring</a>
 </div>
 
 </body>
