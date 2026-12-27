@@ -1,0 +1,29 @@
+{
+  "name": "id_nette_versie",
+  "version": "1.0.0",
+  "description": "Een mobiele party-cardgame. Spelers leggen de ID-kaarten op volgorde en raden samen welke geheime vraag de legger heeft gebruikt.",
+  "main": "sw.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "rm -rf www && mkdir www && cp -R index.html privacy.html manifest.json favicon.png assets www/"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Bowessel/ID-Games.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Bowessel/ID-Games/issues"
+  },
+  "homepage": "https://github.com/Bowessel/ID-Games#readme",
+  "dependencies": {
+    "@capacitor/core": "^9.2.1",
+    "@capacitor/ios": "^9.2.1"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^9.2.1"
+  }
+}
