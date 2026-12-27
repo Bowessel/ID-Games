@@ -34,8 +34,8 @@ Open daarna `http://localhost:8000`. In VS Code kan ook de extensie Live Server.
 - `assets/data/id-games-<editie>.<taal>.json` — vertaling van die vragen (en, de, es, fr, it, pt), gekoppeld via `nr`
 - `manifest.json` — maakt de site installeerbaar als app op het beginscherm
 - `sw.js` — service worker: eerst netwerk, zonder verbinding uit de opgeslagen kopie (spelen bij slecht wifi). Nieuwe JS-bestanden toevoegen aan de lijst `JS` erin
-- `favicon.png` — logo (192×192) voor Google-zoekresultaten, vaste link https://id-games.nl/favicon.png; niet verplaatsen of hernoemen
-- `assets/images/` — favicon.ico en apple-touch-icon (browser en beginscherm)
+- `favicon.png` — logo (48×48, kopie van logo-rond-48.png) voor Google-zoekresultaten, vaste link https://id-games.nl/favicon.png; niet verplaatsen of hernoemen
+- `assets/images/` — logo-rond-16/32/48 (favicon), 192/512 (manifest), 1024 (groot origineel) en apple-touch-icon (iPhone-beginscherm)
 
 ## Ondersteunde talen
 

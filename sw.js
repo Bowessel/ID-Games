@@ -3,7 +3,7 @@
    wordt de opgeslagen kopie bijgewerkt. Zonder verbinding komt alles uit de opgeslagen kopie.
    Zo hoef je na een update niets te doen; verhoog CACHE alleen als je de lijst hieronder
    flink wijzigt. Alleen bestanden van deze site worden opgeslagen (Google Tag Manager niet). */
-const CACHE = "id-games-v1";
+const CACHE = "id-games-v2";
 const EDITIONS = ["classic", "spicy", "work", "goofy"];
 const LANGS = ["", ".en", ".de", ".es", ".fr", ".it", ".pt"];
 const JS = ["main", "game", "modes", "show", "settings", "music", "audio", "haptics", "assets", "consent", "agegate"];
@@ -16,7 +16,7 @@ const PRECACHE = [
   "manifest.json",
   "favicon.png",
   "assets/css/styles.css",
-  "assets/images/favicon.ico",
+  ...[16, 32, 48, 192, 512].map((n) => `assets/images/logo-rond-${n}.png`),
   "assets/images/apple-touch-icon.png",
   ...JS.map((f) => `assets/js/${f}.js`),
   ...I18N.map((f) => `assets/js/i18n/${f}.js`),

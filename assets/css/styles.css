@@ -19,6 +19,7 @@
   --cobalt:#2563EB;
   --cobalt-soft:#EFF6FF;
   --coral:#FF5A5F;
+  --badge:#F5222D;   /* ID-blokje in de header: rood van het logo; edities kleuren het mee */
   --coral-soft:#FFF0F0;
   --amber:#F59E0B;
   --amber-soft:#FFFBEB;
@@ -91,7 +92,7 @@ main{flex:1;display:flex;flex-direction:column;justify-content:center;
 }
 .wordmark .badge-id{
   display:inline-flex;align-items:center;justify-content:center;
-  background:var(--coral);color:#fff;font-family:var(--ui);font-weight:800;
+  background:var(--badge);color:#fff;font-family:var(--ui);font-weight:800;
   font-size:.78rem;letter-spacing:.04em;padding:4px 7px;border-radius:7px;
   border:2px solid var(--border);box-shadow:0 2px 0 var(--border);
   transform:rotate(-3deg);
@@ -685,7 +686,7 @@ body{transition:background-color .3s ease}
 html[data-mode="spicy"]{
   --bg:#FFF5F3; --bg-rgb:255,245,243; --surface-alt:#FDE8E4; --border-subtle:#F3D5CF;
   --cobalt:#DC2626; --cobalt-soft:#FEF2F2;
-  --coral:#991B1B; --coral-soft:#FEE2E2;
+  --badge:var(--coral); --coral:#991B1B; --coral-soft:#FEE2E2;
   --amber:#FB923C; --amber-soft:#FFF1E6;
   --violet:#BE123C; --violet-soft:#FFE4E6;
   --glow-1:rgba(220,38,38,.12); --glow-2:rgba(251,146,60,.06);
@@ -694,7 +695,7 @@ html[data-mode="spicy"]{
 html[data-mode="work"]{
   --bg:#F7F1EA; --bg-rgb:247,241,234; --surface-alt:#EFE5D9; --border-subtle:#E2D5C6;
   --cobalt:#784B2A; --cobalt-soft:#F3E9DF;
-  --coral:#4E2E18; --coral-soft:#EADBCB;
+  --badge:var(--coral); --coral:#4E2E18; --coral-soft:#EADBCB;
   --amber:#D9A066; --amber-soft:#FAF0E4;
   --violet:#8A5A3B; --violet-soft:#F1E4D8;
   --emerald:#4D7C5A; --emerald-soft:#E8F0E6;
@@ -704,7 +705,7 @@ html[data-mode="work"]{
 html[data-mode="goofy"]{
   --bg:#FBF7FF; --bg-rgb:251,247,255; --surface-alt:#F3E8FF; --border-subtle:#E9D5FF;
   --cobalt:#9333EA; --cobalt-soft:#F3E8FF;
-  --coral:#C026D3; --coral-soft:#FAE8FF;
+  --badge:var(--coral); --coral:#C026D3; --coral-soft:#FAE8FF;
   --amber:#BEF264; --amber-soft:#F7FEE7;
   --violet:#A855F7; --violet-soft:#F1E6FF;
   --glow-1:rgba(255,58,242,.10); --glow-2:rgba(56,189,248,.08);
