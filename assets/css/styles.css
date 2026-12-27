@@ -114,6 +114,20 @@ main{flex:1;display:flex;flex-direction:column;justify-content:center;
 /* =========================================================
    OPENINGSSCHERM & 2x2 VIERKANTE MODUS-KNOPPEN
    ========================================================= */
+/* Telefoon: het openingsscherm begint bovenaan (main centreert standaard verticaal) en de
+   ruimte die overblijft komt onderaan. data-mode="home" wordt gezet in modes.js. */
+@media (max-width:600px){
+  html[data-mode="home"] .shell{
+    /* :root heeft al padding voor de camera-uitsparing: die hoogte hier niet dubbel tellen */
+    min-height:calc(100vh - env(safe-area-inset-top,0px));
+    min-height:calc(100dvh - env(safe-area-inset-top,0px));
+  }
+  html[data-mode="home"] main{
+    justify-content:flex-start;
+    padding-top:24px;
+    padding-bottom:calc(20px + env(safe-area-inset-bottom,0px));
+  }
+}
 .home-head{
   text-align:center;
   margin-bottom:22px;
