@@ -1,11 +1,11 @@
 {
-  "versie": "2026-11-24",
+  "versie": "2026-12-27",
   "taal": "pt",
   "id": "classic",
   "naam": "Classic",
   "omschrijving": "A mistura clássica para qualquer grupo de amigos.",
   "bron": "id-games-classic.json",
-  "aantal": 100,
+  "aantal": 134,
   "vragen": [
     {
       "nr": 1,
@@ -105,7 +105,7 @@
     },
     {
       "nr": 25,
-      "tekst": "Quem tem menos tato?"
+      "tekst": "Quem tem mais tato?"
     },
     {
       "nr": 26,
@@ -113,7 +113,7 @@
     },
     {
       "nr": 27,
-      "tekst": "Quem leva a vida menos saudável?"
+      "tekst": "Quem leva a vida mais saudável?"
     },
     {
       "nr": 28,
@@ -125,7 +125,7 @@
     },
     {
       "nr": 30,
-      "tekst": "Quem é mais 'um dos caras'?"
+      "tekst": "Quem é o mais parceiro da galera?"
     },
     {
       "nr": 31,
@@ -221,7 +221,7 @@
     },
     {
       "nr": 54,
-      "tekst": "Em quem você menos confia no volante?"
+      "tekst": "Em quem você mais confia no volante?"
     },
     {
       "nr": 55,
@@ -230,10 +230,6 @@
     {
       "nr": 56,
       "tekst": "Quem é o mais positivo?"
-    },
-    {
-      "nr": 57,
-      "tekst": "Quem você chamaria para uma transformação de visual?"
     },
     {
       "nr": 58,
@@ -316,12 +312,8 @@
       "tekst": "Quem tem mais senso de responsabilidade?"
     },
     {
-      "nr": 78,
-      "tekst": "Quem é a mais 'menininha'?"
-    },
-    {
       "nr": 79,
-      "tekst": "Quem tem menos opinião própria?"
+      "tekst": "Quem tem opinião sobre tudo?"
     },
     {
       "nr": 80,
@@ -337,7 +329,7 @@
     },
     {
       "nr": 83,
-      "tekst": "Quem é o mais lento para entender as coisas?"
+      "tekst": "Quem saca mais rápido o que está acontecendo?"
     },
     {
       "nr": 84,
@@ -377,7 +369,7 @@
     },
     {
       "nr": 93,
-      "tekst": "Para quem a aparência mais importa em um homem?"
+      "tekst": "Para quem a aparência mais importa num encontro?"
     },
     {
       "nr": 94,
@@ -393,7 +385,7 @@
     },
     {
       "nr": 97,
-      "tekst": "Quem vai ter o marido mais bonito?"
+      "tekst": "Quem vai ter o parceiro mais bonito?"
     },
     {
       "nr": 98,
@@ -406,6 +398,150 @@
     {
       "nr": 100,
       "tekst": "Quem você poderia encontrar no banco de alimentos no futuro?"
+    },
+    {
+      "nr": 101,
+      "tekst": "Quem é o mais econômico?"
+    },
+    {
+      "nr": 102,
+      "tekst": "Quem olha torto mais rápido?"
+    },
+    {
+      "nr": 103,
+      "tekst": "Quem tem a risada mais contagiante?"
+    },
+    {
+      "nr": 104,
+      "tekst": "Quem chora com mais facilidade?"
+    },
+    {
+      "nr": 105,
+      "tekst": "Quem arruma briga em casa mais rápido?"
+    },
+    {
+      "nr": 106,
+      "tekst": "Quem é o primeiro a devolver um prato no restaurante?"
+    },
+    {
+      "nr": 107,
+      "tekst": "Quem tem o maior tempo de tela?"
+    },
+    {
+      "nr": 108,
+      "tekst": "Quem é a melhor companhia para uma festa do pijama?"
+    },
+    {
+      "nr": 109,
+      "tekst": "Quem ainda é o mais jovem de espírito?"
+    },
+    {
+      "nr": 110,
+      "tekst": "Quem vai ser o primeiro a virar dono ou dona de casa?"
+    },
+    {
+      "nr": 111,
+      "tekst": "Quem faz mais perguntas?"
+    },
+    {
+      "nr": 112,
+      "tekst": "Quem mais desmarca em cima da hora?"
+    },
+    {
+      "nr": 113,
+      "tekst": "Quem mais toma a iniciativa de marcar alguma coisa?"
+    },
+    {
+      "nr": 114,
+      "tekst": "Quem cozinha melhor?"
+    },
+    {
+      "nr": 115,
+      "tekst": "Quem dá os melhores presentes?"
+    },
+    {
+      "nr": 116,
+      "tekst": "Quem mais esquece aniversários?"
+    },
+    {
+      "nr": 117,
+      "tekst": "Quem é o primeiro a pedir desculpa depois de uma briga?"
+    },
+    {
+      "nr": 118,
+      "tekst": "Quem tem o melhor gosto musical?"
+    },
+    {
+      "nr": 119,
+      "tekst": "Quem tem mais paciência?"
+    },
+    {
+      "nr": 120,
+      "tekst": "Quem decide mais rápido?"
+    },
+    {
+      "nr": 121,
+      "tekst": "Quem planeja tudo com mais antecedência?"
+    },
+    {
+      "nr": 122,
+      "tekst": "Quem é o mais espontâneo?"
+    },
+    {
+      "nr": 123,
+      "tekst": "Quem sempre tem à mão o que for preciso nas férias?"
+    },
+    {
+      "nr": 124,
+      "tekst": "Quem mantém mais a calma quando algo dá errado na viagem?"
+    },
+    {
+      "nr": 125,
+      "tekst": "Quem tem a casa mais arrumada?"
+    },
+    {
+      "nr": 126,
+      "tekst": "Quem você chamaria para ajudar na mudança?"
+    },
+    {
+      "nr": 127,
+      "tekst": "Quem é ou vai ser o melhor dono de cachorro?"
+    },
+    {
+      "nr": 128,
+      "tekst": "Quem ri mais alto das próprias piadas?"
+    },
+    {
+      "nr": 129,
+      "tekst": "Quem seria o melhor professor?"
+    },
+    {
+      "nr": 130,
+      "tekst": "Quem consegue manter a matrícula na academia por mais tempo?"
+    },
+    {
+      "nr": 131,
+      "tekst": "Quem fica bravo mais rápido?"
+    },
+    {
+      "nr": 132,
+      "tekst": "Quem gasta mais dinheiro com comida e bebida?"
+    },
+    {
+      "nr": 133,
+      "tekst": "Quem é o mais fácil de deixar feliz?"
+    },
+    {
+      "nr": 134,
+      "tekst": "Quem conhece mais gente na cidade?"
+    },
+    {
+      "nr": 135,
+      "tekst": "Quem tira mais fotos numa noitada?"
+    },
+    {
+      "nr": 136,
+      "tekst": "Quem seria o primeiro a viajar sozinho?"
     }
   ]
 }

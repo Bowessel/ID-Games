@@ -1,11 +1,11 @@
 {
-  "versie": "2026-11-24",
+  "versie": "2026-12-27",
   "taal": "en",
   "id": "classic",
   "naam": "Classic",
   "omschrijving": "The trusted mix for any group of friends.",
   "bron": "id-games-classic.json",
-  "aantal": 100,
+  "aantal": 134,
   "vragen": [
     {
       "nr": 1,
@@ -105,7 +105,7 @@
     },
     {
       "nr": 25,
-      "tekst": "Who is the least tactful?"
+      "tekst": "Who is the most tactful?"
     },
     {
       "nr": 26,
@@ -113,7 +113,7 @@
     },
     {
       "nr": 27,
-      "tekst": "Who lives the least healthily?"
+      "tekst": "Who has the healthiest lifestyle?"
     },
     {
       "nr": 28,
@@ -125,7 +125,7 @@
     },
     {
       "nr": 30,
-      "tekst": "Who is the most 'one of the guys'?"
+      "tekst": "Who is the most 'one of the guys/girls'?"
     },
     {
       "nr": 31,
@@ -221,7 +221,7 @@
     },
     {
       "nr": 54,
-      "tekst": "Who do you trust the least behind the wheel?"
+      "tekst": "Who do you trust the most behind the wheel?"
     },
     {
       "nr": 55,
@@ -230,10 +230,6 @@
     {
       "nr": 56,
       "tekst": "Who is the most positive?"
-    },
-    {
-      "nr": 57,
-      "tekst": "Who would you call in for a makeover?"
     },
     {
       "nr": 58,
@@ -316,12 +312,8 @@
       "tekst": "Who has the strongest sense of responsibility?"
     },
     {
-      "nr": 78,
-      "tekst": "Who is the most girly girl?"
-    },
-    {
       "nr": 79,
-      "tekst": "Who has the fewest opinions?"
+      "tekst": "Who has an opinion about everything?"
     },
     {
       "nr": 80,
@@ -337,7 +329,7 @@
     },
     {
       "nr": 83,
-      "tekst": "Who is the slowest on the uptake?"
+      "tekst": "Who is the quickest to figure out what's going on?"
     },
     {
       "nr": 84,
@@ -377,7 +369,7 @@
     },
     {
       "nr": 93,
-      "tekst": "Who thinks looks matter most in a man?"
+      "tekst": "Who thinks looks matter most in a date?"
     },
     {
       "nr": 94,
@@ -393,7 +385,7 @@
     },
     {
       "nr": 97,
-      "tekst": "Who will end up with the most handsome husband?"
+      "tekst": "Who will end up with the best-looking partner?"
     },
     {
       "nr": 98,
@@ -406,6 +398,150 @@
     {
       "nr": 100,
       "tekst": "Who could you find at the food bank later in life?"
+    },
+    {
+      "nr": 101,
+      "tekst": "Who is the thriftiest?"
+    },
+    {
+      "nr": 102,
+      "tekst": "Who is the quickest to give someone the side-eye?"
+    },
+    {
+      "nr": 103,
+      "tekst": "Who has the most contagious laugh?"
+    },
+    {
+      "nr": 104,
+      "tekst": "Who cries the most easily?"
+    },
+    {
+      "nr": 105,
+      "tekst": "Who is the quickest to get into an argument at home?"
+    },
+    {
+      "nr": 106,
+      "tekst": "Who is the quickest to send food back at a restaurant?"
+    },
+    {
+      "nr": 107,
+      "tekst": "Who has the highest screen time?"
+    },
+    {
+      "nr": 108,
+      "tekst": "Who is the best sleepover buddy?"
+    },
+    {
+      "nr": 109,
+      "tekst": "Who is still the youngest at heart?"
+    },
+    {
+      "nr": 110,
+      "tekst": "Who will be the first to become a househusband or housewife?"
+    },
+    {
+      "nr": 111,
+      "tekst": "Who asks the most questions?"
+    },
+    {
+      "nr": 112,
+      "tekst": "Who cancels plans at the last minute the most often?"
+    },
+    {
+      "nr": 113,
+      "tekst": "Who most often takes the initiative to meet up?"
+    },
+    {
+      "nr": 114,
+      "tekst": "Who is the best cook?"
+    },
+    {
+      "nr": 115,
+      "tekst": "Who gives the best gifts?"
+    },
+    {
+      "nr": 116,
+      "tekst": "Who forgets birthdays the most often?"
+    },
+    {
+      "nr": 117,
+      "tekst": "Who is the first to say sorry after a fight?"
+    },
+    {
+      "nr": 118,
+      "tekst": "Who has the best taste in music?"
+    },
+    {
+      "nr": 119,
+      "tekst": "Who is the most patient?"
+    },
+    {
+      "nr": 120,
+      "tekst": "Who makes decisions the fastest?"
+    },
+    {
+      "nr": 121,
+      "tekst": "Who plans everything the furthest ahead?"
+    },
+    {
+      "nr": 122,
+      "tekst": "Who is the most spontaneous?"
+    },
+    {
+      "nr": 123,
+      "tekst": "Who always has what you need when you're on holiday?"
+    },
+    {
+      "nr": 124,
+      "tekst": "Who stays the calmest when something goes wrong on a trip?"
+    },
+    {
+      "nr": 125,
+      "tekst": "Who has the tidiest house?"
+    },
+    {
+      "nr": 126,
+      "tekst": "Who would you call to help you move?"
+    },
+    {
+      "nr": 127,
+      "tekst": "Who is or will be the best dog owner?"
+    },
+    {
+      "nr": 128,
+      "tekst": "Who laughs the loudest at their own jokes?"
+    },
+    {
+      "nr": 129,
+      "tekst": "Who would be the best teacher?"
+    },
+    {
+      "nr": 130,
+      "tekst": "Who sticks with a gym membership the longest?"
+    },
+    {
+      "nr": 131,
+      "tekst": "Who gets angry the fastest?"
+    },
+    {
+      "nr": 132,
+      "tekst": "Who spends the most money on food and drinks?"
+    },
+    {
+      "nr": 133,
+      "tekst": "Who is the easiest to make happy?"
+    },
+    {
+      "nr": 134,
+      "tekst": "Who knows the most people in town?"
+    },
+    {
+      "nr": 135,
+      "tekst": "Who takes the most photos on a night out?"
+    },
+    {
+      "nr": 136,
+      "tekst": "Who would be the first to travel alone?"
     }
   ]
 }

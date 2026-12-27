@@ -1,11 +1,11 @@
 {
-  "versie": "2026-11-24",
+  "versie": "2026-12-27",
   "taal": "es",
   "id": "goofy",
   "naam": "Goofy",
   "omschrijving": "Absurdo, raro y totalmente ilógico.",
   "bron": "id-games-goofy.json",
-  "aantal": 100,
+  "aantal": 93,
   "vragen": [
     {
       "nr": 1,
@@ -13,7 +13,7 @@
     },
     {
       "nr": 2,
-      "tekst": "Si todos tuviéramos que escalar una montaña, ¿quién sobreviviría y llegaría primero a la cima?"
+      "tekst": "¿Quién es el primero en llegar a la cima de una montaña?"
     },
     {
       "nr": 3,
@@ -34,10 +34,6 @@
     {
       "nr": 7,
       "tekst": "¿Quién habría encajado mejor en la Edad Media?"
-    },
-    {
-      "nr": 8,
-      "tekst": "¿Quién se parece más a un gato?"
     },
     {
       "nr": 9,
@@ -73,7 +69,7 @@
     },
     {
       "nr": 17,
-      "tekst": "¿Quién busca más a menudo algo que tiene en la mano?"
+      "tekst": "¿Quién busca más a menudo algo que ya tiene en la mano?"
     },
     {
       "nr": 18,
@@ -81,7 +77,7 @@
     },
     {
       "nr": 19,
-      "tekst": "¿Quién sabría educar mejor a un perro y aun así no tiene?"
+      "tekst": "¿Quién sabe educar mejor a un perro?"
     },
     {
       "nr": 20,
@@ -93,7 +89,7 @@
     },
     {
       "nr": 22,
-      "tekst": "¿Quién sería el primero en huir de una oca?"
+      "tekst": "¿Quién sería el primero en huir de un cisne?"
     },
     {
       "nr": 23,
@@ -136,12 +132,8 @@
       "tekst": "¿Quién estornuda más fuerte?"
     },
     {
-      "nr": 33,
-      "tekst": "¿Quién fundaría una secta sin querer?"
-    },
-    {
       "nr": 34,
-      "tekst": "¿Quién sería el primero en desesperarse si se fuera la luz tres días?"
+      "tekst": "¿Quién es el primero en volverse loco si se va la luz?"
     },
     {
       "nr": 35,
@@ -150,10 +142,6 @@
     {
       "nr": 36,
       "tekst": "¿Quién lo coloca todo siempre en el mismo orden?"
-    },
-    {
-      "nr": 37,
-      "tekst": "¿Quién fue algo totalmente distinto en una vida pasada?"
     },
     {
       "nr": 38,
@@ -197,11 +185,7 @@
     },
     {
       "nr": 48,
-      "tekst": "¿Quién sería el peor viajero en el tiempo?"
-    },
-    {
-      "nr": 49,
-      "tekst": "¿Quién guarda cosas que hace tiempo que debería haber tirado?"
+      "tekst": "¿Quién sería el primero en fastidiar la historia viajando en el tiempo?"
     },
     {
       "nr": 50,
@@ -238,14 +222,6 @@
     {
       "nr": 58,
       "tekst": "¿Quién se atreve a probarlo todo, por mala pinta que tenga?"
-    },
-    {
-      "nr": 59,
-      "tekst": "¿Quién sería exactamente igual en otro siglo?"
-    },
-    {
-      "nr": 60,
-      "tekst": "¿Quién es el primero en comerse algo que mejor habría sido dejar?"
     },
     {
       "nr": 61,
@@ -288,20 +264,12 @@
       "tekst": "¿Quién tiene un amuleto de la suerte del que nadie sabe nada?"
     },
     {
-      "nr": 71,
-      "tekst": "¿Quién aguantaría más en una casa llena de cámaras sin pelearse?"
-    },
-    {
-      "nr": 72,
-      "tekst": "¿Quién saca la araña de la ducha por los demás?"
-    },
-    {
       "nr": 73,
       "tekst": "¿Quién se haría el tatuaje más loco?"
     },
     {
       "nr": 74,
-      "tekst": "¿Quién aguantaría una semana pasando frío sin quejarse?"
+      "tekst": "¿Quién aguanta mejor el frío?"
     },
     {
       "nr": 75,
@@ -312,16 +280,8 @@
       "tekst": "¿Quién es el primero en dormirse en un sitio donde no toca?"
     },
     {
-      "nr": 77,
-      "tekst": "¿Quién tiene la colección más inútil?"
-    },
-    {
       "nr": 78,
       "tekst": "¿Quién cocina algo con muy buena pinta que no sabe a nada?"
-    },
-    {
-      "nr": 79,
-      "tekst": "¿Quién encajaría mejor en una época en la que nadie hacía fotos?"
     },
     {
       "nr": 80,
@@ -333,7 +293,7 @@
     },
     {
       "nr": 82,
-      "tekst": "¿Quién sería el peor presentador de noticias?"
+      "tekst": "¿A quién le daría el mayor ataque de risa presentando las noticias?"
     },
     {
       "nr": 83,
@@ -361,7 +321,7 @@
     },
     {
       "nr": 89,
-      "tekst": "¿Quién se caería del caballo en menos de un día si fuera caballero?"
+      "tekst": "¿Quién se caería del caballo en menos de un día en un torneo medieval?"
     },
     {
       "nr": 90,
@@ -376,24 +336,12 @@
       "tekst": "¿Quién habla con los aparatos como si le escucharan?"
     },
     {
-      "nr": 93,
-      "tekst": "¿Quién tiene más talento para algo que no sirve para nada?"
-    },
-    {
       "nr": 94,
       "tekst": "¿Quién deja los platos sin fregar más tiempo?"
     },
     {
-      "nr": 95,
-      "tekst": "¿Quién aguanta más con los ojos abiertos sin parpadear?"
-    },
-    {
       "nr": 96,
       "tekst": "¿Quién cuenta una historia de fantasmas como si hubiera pasado de verdad?"
-    },
-    {
-      "nr": 97,
-      "tekst": "¿Quién encajaría mejor en una película del Oeste?"
     },
     {
       "nr": 98,
@@ -406,6 +354,30 @@
     {
       "nr": 100,
       "tekst": "¿A quién se comen primero en cualquier catástrofe?"
+    },
+    {
+      "nr": 101,
+      "tekst": "¿Quién canta siempre con la letra equivocada?"
+    },
+    {
+      "nr": 102,
+      "tekst": "¿Quién va por ahí con los mocos colgando sin darse cuenta?"
+    },
+    {
+      "nr": 103,
+      "tekst": "¿Quién se apuntaría primero a competir con un caballo de palo?"
+    },
+    {
+      "nr": 104,
+      "tekst": "¿Quién se duerme más rápido?"
+    },
+    {
+      "nr": 105,
+      "tekst": "¿Quién ronca más fuerte?"
+    },
+    {
+      "nr": 106,
+      "tekst": "¿Quién sería el primero en apuntarse a un deporte recién inventado?"
     }
   ]
 }

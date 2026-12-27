@@ -1,11 +1,11 @@
 {
-  "versie": "2026-11-24",
+  "versie": "2026-12-27",
   "taal": "de",
   "id": "goofy",
   "naam": "Goofy",
   "omschrijving": "Absurd, schräg & völlig unlogisch.",
   "bron": "id-games-goofy.json",
-  "aantal": 100,
+  "aantal": 93,
   "vragen": [
     {
       "nr": 1,
@@ -13,7 +13,7 @@
     },
     {
       "nr": 2,
-      "tekst": "Wenn wir alle einen Berg besteigen müssten, wer würde überleben und als Erstes oben sein?"
+      "tekst": "Wer ist beim Bergsteigen als Erstes oben?"
     },
     {
       "nr": 3,
@@ -34,10 +34,6 @@
     {
       "nr": 7,
       "tekst": "Wer hätte am besten im Mittelalter leben können?"
-    },
-    {
-      "nr": 8,
-      "tekst": "Wer ähnelt am meisten einer Katze?"
     },
     {
       "nr": 9,
@@ -73,7 +69,7 @@
     },
     {
       "nr": 17,
-      "tekst": "Wer sucht am häufigsten etwas, das er gerade in der Hand hält?"
+      "tekst": "Wer sucht am häufigsten etwas, das er schon in der Hand hält?"
     },
     {
       "nr": 18,
@@ -81,7 +77,7 @@
     },
     {
       "nr": 19,
-      "tekst": "Wer könnte am besten einen Hund erziehen und tut es trotzdem nicht?"
+      "tekst": "Wer kann am besten einen Hund erziehen?"
     },
     {
       "nr": 20,
@@ -93,7 +89,7 @@
     },
     {
       "nr": 22,
-      "tekst": "Wer würde als Erstes vor einer Gans weglaufen?"
+      "tekst": "Wer würde als Erstes vor einem Schwan weglaufen?"
     },
     {
       "nr": 23,
@@ -136,12 +132,8 @@
       "tekst": "Wer niest am lautesten?"
     },
     {
-      "nr": 33,
-      "tekst": "Wer würde aus Versehen eine Sekte gründen?"
-    },
-    {
       "nr": 34,
-      "tekst": "Wer ist als Erstes am Ende, wenn drei Tage der Strom ausfällt?"
+      "tekst": "Wer dreht als Erstes durch, wenn der Strom ausfällt?"
     },
     {
       "nr": 35,
@@ -150,10 +142,6 @@
     {
       "nr": 36,
       "tekst": "Wer legt alles in einer festen Reihenfolge hin?"
-    },
-    {
-      "nr": 37,
-      "tekst": "Wer war in einem früheren Leben etwas ganz anderes?"
     },
     {
       "nr": 38,
@@ -197,11 +185,7 @@
     },
     {
       "nr": 48,
-      "tekst": "Wer wäre der schlechteste Zeitreisende?"
-    },
-    {
-      "nr": 49,
-      "tekst": "Wer bewahrt Dinge auf, die längst hätten weggeworfen werden müssen?"
+      "tekst": "Wer würde bei einer Zeitreise als Erstes die Geschichte vermasseln?"
     },
     {
       "nr": 50,
@@ -238,14 +222,6 @@
     {
       "nr": 58,
       "tekst": "Wer traut sich, alles zu probieren, egal wie schlimm es aussieht?"
-    },
-    {
-      "nr": 59,
-      "tekst": "Wer wäre in einem anderen Jahrhundert genau derselbe?"
-    },
-    {
-      "nr": 60,
-      "tekst": "Wer isst als Erstes etwas, das man besser hätte liegen lassen?"
     },
     {
       "nr": 61,
@@ -288,20 +264,12 @@
       "tekst": "Wer hat einen Glücksbringer, von dem niemand weiß?"
     },
     {
-      "nr": 71,
-      "tekst": "Wer würde es am längsten in einem Haus voller Kameras ohne Streit aushalten?"
-    },
-    {
-      "nr": 72,
-      "tekst": "Wer holt für die anderen die Spinne aus der Dusche?"
-    },
-    {
       "nr": 73,
       "tekst": "Wer würde sich das verrückteste Tattoo stechen lassen?"
     },
     {
       "nr": 74,
-      "tekst": "Wer hält eine Woche in der Kälte aus, ohne sich zu beschweren?"
+      "tekst": "Wer verträgt Kälte am besten?"
     },
     {
       "nr": 75,
@@ -312,16 +280,8 @@
       "tekst": "Wer schläft als Erstes an einem Ort ein, wo das nicht hingehört?"
     },
     {
-      "nr": 77,
-      "tekst": "Wer hat die nutzloseste Sammlung?"
-    },
-    {
       "nr": 78,
       "tekst": "Wer kocht etwas, das gut aussieht und nach nichts schmeckt?"
-    },
-    {
-      "nr": 79,
-      "tekst": "Wer würde am besten in eine Zeit passen, in der niemand Fotos machte?"
     },
     {
       "nr": 80,
@@ -333,7 +293,7 @@
     },
     {
       "nr": 82,
-      "tekst": "Wer wäre der schlechteste Nachrichtensprecher?"
+      "tekst": "Wer würde als Nachrichtensprecher am lautesten loslachen?"
     },
     {
       "nr": 83,
@@ -361,7 +321,7 @@
     },
     {
       "nr": 89,
-      "tekst": "Wer würde als Ritter innerhalb eines Tages vom Pferd fallen?"
+      "tekst": "Wer würde bei einem Ritterturnier innerhalb eines Tages vom Pferd fallen?"
     },
     {
       "nr": 90,
@@ -376,24 +336,12 @@
       "tekst": "Wer redet mit Geräten, als würden sie zuhören?"
     },
     {
-      "nr": 93,
-      "tekst": "Wer hat das meiste Talent, das zu nichts zu gebrauchen ist?"
-    },
-    {
       "nr": 94,
       "tekst": "Wer lässt den Abwasch am längsten stehen?"
     },
     {
-      "nr": 95,
-      "tekst": "Wer kann die Augen am längsten offen halten, ohne zu blinzeln?"
-    },
-    {
       "nr": 96,
       "tekst": "Wer erzählt eine Gruselgeschichte, als wäre sie wirklich passiert?"
-    },
-    {
-      "nr": 97,
-      "tekst": "Wer würde am besten in einen Western passen?"
     },
     {
       "nr": 98,
@@ -406,6 +354,30 @@
     {
       "nr": 100,
       "tekst": "Wer wird in jedem Katastrophenszenario als Erstes gefressen?"
+    },
+    {
+      "nr": 101,
+      "tekst": "Wer singt immer den falschen Text mit?"
+    },
+    {
+      "nr": 102,
+      "tekst": "Wer läuft mit einer Rotznase herum, ohne es zu merken?"
+    },
+    {
+      "nr": 103,
+      "tekst": "Wer fängt als Erstes mit Steckenpferdreiten an?"
+    },
+    {
+      "nr": 104,
+      "tekst": "Wer schläft am schnellsten ein?"
+    },
+    {
+      "nr": 105,
+      "tekst": "Wer schnarcht am lautesten?"
+    },
+    {
+      "nr": 106,
+      "tekst": "Wer macht als Erstes bei einer Sportart mit, die gerade erst erfunden wurde?"
     }
   ]
 }

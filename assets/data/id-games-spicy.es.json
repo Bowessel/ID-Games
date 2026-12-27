@@ -1,11 +1,11 @@
 {
-  "versie": "2026-11-24",
+  "versie": "2026-12-27",
   "taal": "es",
   "id": "spicy",
   "naam": "Spicy",
   "omschrijving": "Picante, atrevido y sin filtros.",
   "bron": "id-games-spicy.json",
-  "aantal": 100,
+  "aantal": 103,
   "vragen": [
     {
       "nr": 1,
@@ -17,15 +17,11 @@
     },
     {
       "nr": 3,
-      "tekst": "¿Quién suelta el móvil con menos ganas?"
+      "tekst": "¿Quién vigila mejor su móvil?"
     },
     {
       "nr": 4,
       "tekst": "¿Quién es el mejor en la cama?"
-    },
-    {
-      "nr": 5,
-      "tekst": "¿Quién vuelve más a menudo a casa sin chaqueta?"
     },
     {
       "nr": 6,
@@ -34,10 +30,6 @@
     {
       "nr": 7,
       "tekst": "¿Quién es el primero en subirse a la mesa?"
-    },
-    {
-      "nr": 8,
-      "tekst": "¿Quién solo fuma cuando ha bebido?"
     },
     {
       "nr": 9,
@@ -76,32 +68,20 @@
       "tekst": "¿Quién haría más cosas por dinero?"
     },
     {
-      "nr": 18,
-      "tekst": "¿Quién se pone a cocinar borracho?"
-    },
-    {
       "nr": 19,
       "tekst": "¿Quién tiene el historial de búsqueda más raro?"
     },
     {
       "nr": 20,
-      "tekst": "¿A quién le cuesta más pasar página?"
+      "tekst": "¿Quién se queda más tiempo pillado por alguien?"
     },
     {
       "nr": 21,
-      "tekst": "¿Quién se pone sentimental cuando la noche se alarga?"
+      "tekst": "¿Quién es el más sentimental?"
     },
     {
       "nr": 22,
       "tekst": "¿Quién se apuntaría antes a un trío?"
-    },
-    {
-      "nr": 23,
-      "tekst": "¿Quién es el primero en caer con una frase de ligoteo mala?"
-    },
-    {
-      "nr": 24,
-      "tekst": "¿Quién aguanta más en un festival?"
     },
     {
       "nr": 25,
@@ -113,7 +93,7 @@
     },
     {
       "nr": 27,
-      "tekst": "¿Quién se lleva del bar algo que no es suyo?"
+      "tekst": "¿Quién es el primero en llevarse del bar algo que no es suyo?"
     },
     {
       "nr": 28,
@@ -121,7 +101,7 @@
     },
     {
       "nr": 29,
-      "tekst": "¿Quién guarda peor un secreto?"
+      "tekst": "¿Quién guarda mejor un secreto?"
     },
     {
       "nr": 30,
@@ -133,23 +113,15 @@
     },
     {
       "nr": 32,
-      "tekst": "¿Quién llama borracho a alguien a quien nunca llamaría sobrio?"
+      "tekst": "¿Quién es el primero en llamar borracho a alguien a quien nunca llamaría sobrio?"
     },
     {
       "nr": 33,
       "tekst": "¿Quién liga sin darse cuenta?"
     },
     {
-      "nr": 34,
-      "tekst": "¿Quién es el primero en mandar un mensaje de disculpa a la mañana siguiente?"
-    },
-    {
       "nr": 35,
       "tekst": "¿Quién es el más celoso en pareja?"
-    },
-    {
-      "nr": 36,
-      "tekst": "¿Quién tiene menos vergüenza?"
     },
     {
       "nr": 37,
@@ -158,10 +130,6 @@
     {
       "nr": 38,
       "tekst": "¿Quién se pone cariñoso después de unas copas?"
-    },
-    {
-      "nr": 39,
-      "tekst": "¿Quién se atreve primero a hacer algo que mira todo el bar?"
     },
     {
       "nr": 40,
@@ -173,7 +141,7 @@
     },
     {
       "nr": 42,
-      "tekst": "¿Quién busca pelea cuando está borracho?"
+      "tekst": "¿Quién busca más pelea cuando está borracho?"
     },
     {
       "nr": 43,
@@ -189,19 +157,7 @@
     },
     {
       "nr": 46,
-      "tekst": "¿Quién miente de forma más convincente sin inmutarse?"
-    },
-    {
-      "nr": 47,
-      "tekst": "¿Quién pierde algo más a menudo en una noche de fiesta?"
-    },
-    {
-      "nr": 48,
-      "tekst": "¿A quién asustaría más una captura de pantalla al azar de sus chats?"
-    },
-    {
-      "nr": 49,
-      "tekst": "¿Quién se mete más en lo que hacen los demás en una noche de fiesta?"
+      "tekst": "¿Quién miente mejor?"
     },
     {
       "nr": 50,
@@ -210,10 +166,6 @@
     {
       "nr": 51,
       "tekst": "¿Quién se desnudaría antes por un millón?"
-    },
-    {
-      "nr": 52,
-      "tekst": "¿Quién es el primero en quedarse frito en el sofá?"
     },
     {
       "nr": 53,
@@ -229,43 +181,23 @@
     },
     {
       "nr": 56,
-      "tekst": "¿Quién podría estar colado en secreto por un profesor o un compañero de trabajo?"
-    },
-    {
-      "nr": 57,
-      "tekst": "¿Quién es el primero en cantar con todo el bar?"
-    },
-    {
-      "nr": 58,
-      "tekst": "¿Quién grita más fuerte que nunca se apuntará y al final se apunta?"
-    },
-    {
-      "nr": 59,
-      "tekst": "¿Quién vuelve más rápido con alguien que le ha dejado?"
+      "tekst": "¿Quién podría estar colado en secreto por un compañero de trabajo?"
     },
     {
       "nr": 60,
       "tekst": "¿Quién se apuntaría antes a un programa de citas en la tele?"
     },
     {
-      "nr": 61,
-      "tekst": "¿Quién es el más salvaje en la cama?"
-    },
-    {
       "nr": 62,
-      "tekst": "¿Quién peor sabe cuándo parar?"
+      "tekst": "¿Quién se toma más a menudo una copa de más?"
     },
     {
       "nr": 63,
-      "tekst": "¿Quién rechaza a los demás con más dureza?"
-    },
-    {
-      "nr": 64,
-      "tekst": "¿Quién tiene que mirar el móvil más a menudo para saber qué pasó?"
+      "tekst": "¿Quién da calabazas de la forma más borde?"
     },
     {
       "nr": 65,
-      "tekst": "¿Quién sabría seducir mejor a alguien solo con palabras?"
+      "tekst": "¿Quién liga mejor solo con palabras?"
     },
     {
       "nr": 66,
@@ -280,16 +212,8 @@
       "tekst": "¿Quién le revisaría el móvil a su pareja?"
     },
     {
-      "nr": 69,
-      "tekst": "¿Quién mantiene la cabeza fría cuando alguien se pasa?"
-    },
-    {
-      "nr": 70,
-      "tekst": "¿Quién acepta una apuesta imposible de ganar?"
-    },
-    {
       "nr": 71,
-      "tekst": "¿Quién tiene menos experiencia?"
+      "tekst": "¿Quién tiene más experiencia?"
     },
     {
       "nr": 72,
@@ -312,10 +236,6 @@
       "tekst": "¿Quién llega más lejos por una buena historia?"
     },
     {
-      "nr": 77,
-      "tekst": "¿Quién invita borracho a una ronda que no puede pagar?"
-    },
-    {
       "nr": 78,
       "tekst": "¿Quién tiene más fotos en el móvil que nadie puede ver?"
     },
@@ -325,27 +245,15 @@
     },
     {
       "nr": 80,
-      "tekst": "¿Quién llevaría peor una relación abierta?"
+      "tekst": "¿Quién llevaría mejor una relación abierta?"
     },
     {
       "nr": 81,
       "tekst": "¿Quién ha besado más veces?"
     },
     {
-      "nr": 82,
-      "tekst": "¿Quién es el primero en hablar de sentimientos cuando se acaba la botella?"
-    },
-    {
-      "nr": 83,
-      "tekst": "¿Quién tiene más paciencia con una cita que claramente no va a ninguna parte?"
-    },
-    {
-      "nr": 84,
-      "tekst": "¿Quién hace más drama con la resaca?"
-    },
-    {
       "nr": 85,
-      "tekst": "¿Quién es menos exigente cuando el bar está a punto de cerrar?"
+      "tekst": "¿Quién baja más el listón cuando el bar está a punto de cerrar?"
     },
     {
       "nr": 86,
@@ -354,18 +262,6 @@
     {
       "nr": 87,
       "tekst": "¿Quién llenaría toda la conversación de una cita sin ayuda?"
-    },
-    {
-      "nr": 88,
-      "tekst": "¿A quién le chocaría más lo que hicieron los demás en el pasado?"
-    },
-    {
-      "nr": 89,
-      "tekst": "¿Quién tiene un tipo más marcado?"
-    },
-    {
-      "nr": 90,
-      "tekst": "¿Quién se queda solo cuando los demás salen corriendo?"
     },
     {
       "nr": 91,
@@ -380,14 +276,6 @@
       "tekst": "¿Quién es el primero en averiguar si alguien sigue soltero?"
     },
     {
-      "nr": 94,
-      "tekst": "¿Quién vuelve a darlo todo al día siguiente?"
-    },
-    {
-      "nr": 95,
-      "tekst": "¿Quién sigue hablando cuando los demás ya se han callado?"
-    },
-    {
       "nr": 96,
       "tekst": "¿Quién sería el primero en comprar un juguete sexual en una tienda en vez de por internet?"
     },
@@ -396,16 +284,140 @@
       "tekst": "¿Quién ha tenido más veces a dos personas a la vez dándoles largas?"
     },
     {
-      "nr": 98,
-      "tekst": "¿Quién se guarda más cosas sin que te des cuenta?"
-    },
-    {
       "nr": 99,
       "tekst": "¿Quién cancela una cita por algo mejor?"
     },
     {
       "nr": 100,
       "tekst": "¿Quién aguanta hasta el último autobús y luego espera al primero?"
+    },
+    {
+      "nr": 101,
+      "tekst": "¿Quién se enamora más rápido?"
+    },
+    {
+      "nr": 102,
+      "tekst": "¿Quién le oculta al grupo una relación nueva durante más tiempo?"
+    },
+    {
+      "nr": 103,
+      "tekst": "¿Quién tarda más en arreglarse para salir de fiesta?"
+    },
+    {
+      "nr": 104,
+      "tekst": "¿Quién cubriría a un amigo que le miente a su pareja?"
+    },
+    {
+      "nr": 105,
+      "tekst": "¿Quién es el primero en saber quién se ha ido a casa con quién?"
+    },
+    {
+      "nr": 106,
+      "tekst": "¿Quién grita más fuerte en un grupo?"
+    },
+    {
+      "nr": 107,
+      "tekst": "¿Quién sería el primero en liarse con el ex de un amigo?"
+    },
+    {
+      "nr": 108,
+      "tekst": "¿Quién sigue más a menudo haciendo swipe con alguien sentado al lado?"
+    },
+    {
+      "nr": 109,
+      "tekst": "¿Quién es el último en llamar a alguien para que se pase por casa?"
+    },
+    {
+      "nr": 110,
+      "tekst": "¿Quién baila más pegado a un desconocido?"
+    },
+    {
+      "nr": 111,
+      "tekst": "¿Quién hace más ruido en la cama?"
+    },
+    {
+      "nr": 112,
+      "tekst": "¿Quién se queda más tiempo pegado a la misma persona en un after?"
+    },
+    {
+      "nr": 113,
+      "tekst": "¿Quién gasta más dinero en una noche de fiesta sin darse cuenta?"
+    },
+    {
+      "nr": 114,
+      "tekst": "¿Quién aguanta más tiempo sin sexo?"
+    },
+    {
+      "nr": 115,
+      "tekst": "¿Quién tontea más con alguien que claramente tiene pareja?"
+    },
+    {
+      "nr": 116,
+      "tekst": "¿Quién toma más a menudo la iniciativa en la cama?"
+    },
+    {
+      "nr": 117,
+      "tekst": "¿Quién sería el primero en apuntarse a una playa nudista?"
+    },
+    {
+      "nr": 118,
+      "tekst": "¿Quién tiene las fotos más engañosas en una app de citas?"
+    },
+    {
+      "nr": 119,
+      "tekst": "¿Quién sería el primero en besar a alguien para dar celos a otra persona?"
+    },
+    {
+      "nr": 120,
+      "tekst": "¿Quién tiene la peor resaca moral?"
+    },
+    {
+      "nr": 121,
+      "tekst": "¿Quién tiene más fantasías que nadie conoce?"
+    },
+    {
+      "nr": 122,
+      "tekst": "¿Quién chatea más tiempo en una app de citas sin llegar a quedar nunca?"
+    },
+    {
+      "nr": 123,
+      "tekst": "¿Quién sería el primero en dejar a su pareja por mensaje?"
+    },
+    {
+      "nr": 124,
+      "tekst": "¿Quién sería el primero en hacerse un tatuaje después de una noche de fiesta?"
+    },
+    {
+      "nr": 125,
+      "tekst": "¿Quién es el primero en cruzarse con un ex cuando sale de fiesta?"
+    },
+    {
+      "nr": 126,
+      "tekst": "¿Quién es el primero en publicar algo que al día siguiente ya no está?"
+    },
+    {
+      "nr": 127,
+      "tekst": "¿Quién acaba la noche con la ropa de otra persona puesta?"
+    },
+    {
+      "nr": 128,
+      "tekst": "¿Quién es el primero en ir contando lo que pasó en una noche de fiesta?"
+    },
+    {
+      "nr": 129,
+      "tekst": "¿Quién tarda más en contestar para hacerse el desinteresado?"
+    },
+    {
+      "nr": 130,
+      "tekst": "¿Quién sería el primero en contarles a sus padres los detalles más íntimos?"
+    },
+    {
+      "nr": 131,
+      "tekst": "¿Quién es el primero en mandar una foto que se ha pensado mucho?"
+    },
+    {
+      "nr": 132,
+      "tekst": "¿Quién pone nervioso a un desconocido más rápido?"
     }
   ]
 }

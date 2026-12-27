@@ -1,11 +1,11 @@
 {
-  "versie": "2026-11-24",
+  "versie": "2026-12-27",
   "taal": "en",
   "id": "spicy",
   "naam": "Spicy",
   "omschrijving": "Hot, bold & completely unfiltered.",
   "bron": "id-games-spicy.json",
-  "aantal": 100,
+  "aantal": 103,
   "vragen": [
     {
       "nr": 1,
@@ -17,15 +17,11 @@
     },
     {
       "nr": 3,
-      "tekst": "Who is the least willing to hand over their phone?"
+      "tekst": "Who guards their phone the most closely?"
     },
     {
       "nr": 4,
       "tekst": "Who is the best in bed?"
-    },
-    {
-      "nr": 5,
-      "tekst": "Who most often comes home without their coat?"
     },
     {
       "nr": 6,
@@ -34,10 +30,6 @@
     {
       "nr": 7,
       "tekst": "Who is the first to dance on the table?"
-    },
-    {
-      "nr": 8,
-      "tekst": "Who only smokes when they've been drinking?"
     },
     {
       "nr": 9,
@@ -76,32 +68,20 @@
       "tekst": "Who would do the most for money?"
     },
     {
-      "nr": 18,
-      "tekst": "Who starts cooking when drunk?"
-    },
-    {
       "nr": 19,
       "tekst": "Who has the weirdest search history?"
     },
     {
       "nr": 20,
-      "tekst": "Who finds it hardest to let go?"
+      "tekst": "Who stays hung up on someone the longest?"
     },
     {
       "nr": 21,
-      "tekst": "Who gets sentimental when the night gets long?"
+      "tekst": "Who is the most sentimental?"
     },
     {
       "nr": 22,
       "tekst": "Who is most up for a threesome?"
-    },
-    {
-      "nr": 23,
-      "tekst": "Who is the first to fall for a bad pick-up line?"
-    },
-    {
-      "nr": 24,
-      "tekst": "Who keeps going the longest at a festival?"
     },
     {
       "nr": 25,
@@ -113,7 +93,7 @@
     },
     {
       "nr": 27,
-      "tekst": "Who takes home something from the bar that isn't theirs?"
+      "tekst": "Who is the quickest to walk out of a bar with something that isn't theirs?"
     },
     {
       "nr": 28,
@@ -121,7 +101,7 @@
     },
     {
       "nr": 29,
-      "tekst": "Who is the worst at keeping a secret?"
+      "tekst": "Who is the best at keeping a secret?"
     },
     {
       "nr": 30,
@@ -133,23 +113,15 @@
     },
     {
       "nr": 32,
-      "tekst": "Who drunk-calls someone they would never call sober?"
+      "tekst": "Who is the quickest to drunk-call someone they'd never call sober?"
     },
     {
       "nr": 33,
       "tekst": "Who flirts without even realizing it?"
     },
     {
-      "nr": 34,
-      "tekst": "Who is the first to send an apology text the next morning?"
-    },
-    {
       "nr": 35,
       "tekst": "Who is the most jealous in a relationship?"
-    },
-    {
-      "nr": 36,
-      "tekst": "Who has the least shame?"
     },
     {
       "nr": 37,
@@ -158,10 +130,6 @@
     {
       "nr": 38,
       "tekst": "Who gets clingy after a few drinks?"
-    },
-    {
-      "nr": 39,
-      "tekst": "Who dares to be the first to do something the whole bar watches?"
     },
     {
       "nr": 40,
@@ -173,7 +141,7 @@
     },
     {
       "nr": 42,
-      "tekst": "Who picks fights when drunk?"
+      "tekst": "Who picks the most fights when drunk?"
     },
     {
       "nr": 43,
@@ -189,19 +157,7 @@
     },
     {
       "nr": 46,
-      "tekst": "Who lies the most convincingly with a straight face?"
-    },
-    {
-      "nr": 47,
-      "tekst": "Who loses something on a night out the most often?"
-    },
-    {
-      "nr": 48,
-      "tekst": "Who would be most shocked by a random screenshot from the chats?"
-    },
-    {
-      "nr": 49,
-      "tekst": "Who meddles the most in what others do on a night out?"
+      "tekst": "Who is the best liar?"
     },
     {
       "nr": 50,
@@ -210,10 +166,6 @@
     {
       "nr": 51,
       "tekst": "Who would strip the fastest for a million?"
-    },
-    {
-      "nr": 52,
-      "tekst": "Who is the first to pass out on the couch?"
     },
     {
       "nr": 53,
@@ -229,43 +181,23 @@
     },
     {
       "nr": 56,
-      "tekst": "Who could have a secret crush on a teacher or colleague?"
-    },
-    {
-      "nr": 57,
-      "tekst": "Who is the first to sing along with the whole bar?"
-    },
-    {
-      "nr": 58,
-      "tekst": "Who shouts the loudest that they'll never join in, then does anyway?"
-    },
-    {
-      "nr": 59,
-      "tekst": "Who crawls back to someone who dumped them the fastest?"
+      "tekst": "Who could have a secret crush on a colleague?"
     },
     {
       "nr": 60,
       "tekst": "Who would sign up for a TV dating show the soonest?"
     },
     {
-      "nr": 61,
-      "tekst": "Who is the wildest in bed?"
-    },
-    {
       "nr": 62,
-      "tekst": "Who is worst at knowing when enough is enough?"
+      "tekst": "Who most often has one drink too many?"
     },
     {
       "nr": 63,
-      "tekst": "Who rejects others the harshest?"
-    },
-    {
-      "nr": 64,
-      "tekst": "Who most often has to check their phone to know what happened?"
+      "tekst": "Who turns someone down in the rudest way?"
     },
     {
       "nr": 65,
-      "tekst": "Who would be best at seducing someone with words alone?"
+      "tekst": "Who is best at seducing someone with just words?"
     },
     {
       "nr": 66,
@@ -280,16 +212,8 @@
       "tekst": "Who would check their partner's phone?"
     },
     {
-      "nr": 69,
-      "tekst": "Who keeps a cool head when someone goes too far?"
-    },
-    {
-      "nr": 70,
-      "tekst": "Who takes a bet that can never be won?"
-    },
-    {
       "nr": 71,
-      "tekst": "Who has the least experience?"
+      "tekst": "Who has the most experience?"
     },
     {
       "nr": 72,
@@ -312,10 +236,6 @@
       "tekst": "Who goes the furthest for a good story?"
     },
     {
-      "nr": 77,
-      "tekst": "Who drunkenly buys a round nobody can afford?"
-    },
-    {
       "nr": 78,
       "tekst": "Who has the most photos on their phone nobody is allowed to see?"
     },
@@ -325,27 +245,15 @@
     },
     {
       "nr": 80,
-      "tekst": "Who would handle an open relationship the worst?"
+      "tekst": "Who would handle an open relationship the best?"
     },
     {
       "nr": 81,
       "tekst": "Who has kissed the most people?"
     },
     {
-      "nr": 82,
-      "tekst": "Who is the first to start talking about feelings once the bottle is empty?"
-    },
-    {
-      "nr": 83,
-      "tekst": "Who has the most patience with a date that's clearly going nowhere?"
-    },
-    {
-      "nr": 84,
-      "tekst": "Who makes the most drama out of a hangover?"
-    },
-    {
       "nr": 85,
-      "tekst": "Who is the least picky when the bar is about to close?"
+      "tekst": "Who lowers their standards the most when the bar is about to close?"
     },
     {
       "nr": 86,
@@ -354,18 +262,6 @@
     {
       "nr": 87,
       "tekst": "Who would fill the entire conversation on a date by themselves?"
-    },
-    {
-      "nr": 88,
-      "tekst": "Who would be most shocked by what the others got up to in the past?"
-    },
-    {
-      "nr": 89,
-      "tekst": "Who has the most clearly defined type?"
-    },
-    {
-      "nr": 90,
-      "tekst": "Who is the only one left standing when everyone else runs away?"
     },
     {
       "nr": 91,
@@ -380,14 +276,6 @@
       "tekst": "Who is the first to check if someone is still single?"
     },
     {
-      "nr": 94,
-      "tekst": "Who goes full throttle again the very next day?"
-    },
-    {
-      "nr": 95,
-      "tekst": "Who keeps talking the longest when everyone else has gone quiet?"
-    },
-    {
       "nr": 96,
       "tekst": "Who would be the first to buy a sex toy in a shop instead of online?"
     },
@@ -396,16 +284,140 @@
       "tekst": "Who has most often kept two people on the hook at the same time?"
     },
     {
-      "nr": 98,
-      "tekst": "Who holds back the most without you noticing?"
-    },
-    {
       "nr": 99,
       "tekst": "Who cancels a date for something better?"
     },
     {
       "nr": 100,
       "tekst": "Who stays out until the last bus and then waits for the first one?"
+    },
+    {
+      "nr": 101,
+      "tekst": "Who falls in love the fastest?"
+    },
+    {
+      "nr": 102,
+      "tekst": "Who keeps a new relationship secret from the group the longest?"
+    },
+    {
+      "nr": 103,
+      "tekst": "Who takes the longest to get ready for a night out?"
+    },
+    {
+      "nr": 104,
+      "tekst": "Who would cover for a friend who's lying to their partner?"
+    },
+    {
+      "nr": 105,
+      "tekst": "Who is the first to know who went home with who?"
+    },
+    {
+      "nr": 106,
+      "tekst": "Who shouts the loudest in a group?"
+    },
+    {
+      "nr": 107,
+      "tekst": "Who would be the first to start something with a friend's ex?"
+    },
+    {
+      "nr": 108,
+      "tekst": "Who most often keeps swiping with someone sitting right next to them?"
+    },
+    {
+      "nr": 109,
+      "tekst": "Who is the last one still calling someone to come over?"
+    },
+    {
+      "nr": 110,
+      "tekst": "Who dances the closest with a stranger?"
+    },
+    {
+      "nr": 111,
+      "tekst": "Who is the loudest in bed?"
+    },
+    {
+      "nr": 112,
+      "tekst": "Who stays glued to one person the longest at an afterparty?"
+    },
+    {
+      "nr": 113,
+      "tekst": "Who spends the most money on a night out without noticing?"
+    },
+    {
+      "nr": 114,
+      "tekst": "Who can go the longest without sex?"
+    },
+    {
+      "nr": 115,
+      "tekst": "Who flirts the hardest with someone who's clearly taken?"
+    },
+    {
+      "nr": 116,
+      "tekst": "Who takes the initiative in bed the most often?"
+    },
+    {
+      "nr": 117,
+      "tekst": "Who would be the first to come along to a nude beach?"
+    },
+    {
+      "nr": 118,
+      "tekst": "Who has the most misleading photos on a dating app?"
+    },
+    {
+      "nr": 119,
+      "tekst": "Who would be the quickest to kiss someone just to make someone else jealous?"
+    },
+    {
+      "nr": 120,
+      "tekst": "Who gets the worst hanxiety?"
+    },
+    {
+      "nr": 121,
+      "tekst": "Who has the most fantasies nobody knows about?"
+    },
+    {
+      "nr": 122,
+      "tekst": "Who keeps a dating app chat going the longest without ever meeting up?"
+    },
+    {
+      "nr": 123,
+      "tekst": "Who would be the first to break up with someone by text?"
+    },
+    {
+      "nr": 124,
+      "tekst": "Who would be the quickest to get a tattoo after a night out?"
+    },
+    {
+      "nr": 125,
+      "tekst": "Who is the first to run into an ex on a night out?"
+    },
+    {
+      "nr": 126,
+      "tekst": "Who is the first to post something that's gone again the next day?"
+    },
+    {
+      "nr": 127,
+      "tekst": "Who ends the night wearing someone else's clothes?"
+    },
+    {
+      "nr": 128,
+      "tekst": "Who is the quickest to spread what happened on a night out?"
+    },
+    {
+      "nr": 129,
+      "tekst": "Who waits the longest to text back just to seem uninterested?"
+    },
+    {
+      "nr": 130,
+      "tekst": "Who would be the first to share the most intimate details with their parents?"
+    },
+    {
+      "nr": 131,
+      "tekst": "Who is the quickest to send a photo they put a lot of thought into?"
+    },
+    {
+      "nr": 132,
+      "tekst": "Who makes a stranger nervous the fastest?"
     }
   ]
 }

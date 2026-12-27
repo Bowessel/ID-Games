@@ -1,10 +1,10 @@
 {
-  "versie": "2026-11-24",
+  "versie": "2026-12-27",
   "taal": "nl",
   "id": "classic",
   "naam": "Classic",
   "omschrijving": "De vertrouwde mix voor elke vriendengroep.",
-  "aantal": 100,
+  "aantal": 134,
   "vragen": [
     {
       "nr": 1,
@@ -104,7 +104,7 @@
     },
     {
       "nr": 25,
-      "tekst": "Wie is het minst tactvol?"
+      "tekst": "Wie is het meest tactvol?"
     },
     {
       "nr": 26,
@@ -112,7 +112,7 @@
     },
     {
       "nr": 27,
-      "tekst": "Wie leeft het minst gezond?"
+      "tekst": "Wie leeft het meest gezond?"
     },
     {
       "nr": 28,
@@ -124,7 +124,7 @@
     },
     {
       "nr": 30,
-      "tekst": "Wie is het meest 'one of the guys'?"
+      "tekst": "Wie is het meest ‘one of the guys/girls’?"
     },
     {
       "nr": 31,
@@ -220,7 +220,7 @@
     },
     {
       "nr": 54,
-      "tekst": "Wie vertrouw je het minst achter het stuur?"
+      "tekst": "Wie vertrouw je het meest achter het stuur?"
     },
     {
       "nr": 55,
@@ -229,10 +229,6 @@
     {
       "nr": 56,
       "tekst": "Wie is er het meest positief?"
-    },
-    {
-      "nr": 57,
-      "tekst": "Wie zou je inschakelen voor een make-over?"
     },
     {
       "nr": 58,
@@ -315,12 +311,8 @@
       "tekst": "Wie heeft er het meest verantwoordelijkheidsgevoel?"
     },
     {
-      "nr": 78,
-      "tekst": "Wie is het meest een meisje-meisje?"
-    },
-    {
       "nr": 79,
-      "tekst": "Wie heeft het minst een mening?"
+      "tekst": "Wie heeft over alles een mening?"
     },
     {
       "nr": 80,
@@ -336,7 +328,7 @@
     },
     {
       "nr": 83,
-      "tekst": "Wie is het laatst van begrip?"
+      "tekst": "Wie heeft het snelst door wat er aan de hand is?"
     },
     {
       "nr": 84,
@@ -376,7 +368,7 @@
     },
     {
       "nr": 93,
-      "tekst": "Wie vindt uiterlijk bij een man het belangrijkst?"
+      "tekst": "Wie vindt uiterlijk het belangrijkst bij een date?"
     },
     {
       "nr": 94,
@@ -392,7 +384,7 @@
     },
     {
       "nr": 97,
-      "tekst": "Wie krijgt de knapste man?"
+      "tekst": "Wie krijgt de knapste partner?"
     },
     {
       "nr": 98,
@@ -405,6 +397,150 @@
     {
       "nr": 100,
       "tekst": "Wie zal je later kunnen vinden bij de voedselbank?"
+    },
+    {
+      "nr": 101,
+      "tekst": "Wie is het meest zuinig?"
+    },
+    {
+      "nr": 102,
+      "tekst": "Wie geeft het snelst een side eye?"
+    },
+    {
+      "nr": 103,
+      "tekst": "Wie heeft de meest aanstekelijke lach?"
+    },
+    {
+      "nr": 104,
+      "tekst": "Wie huilt het snelst?"
+    },
+    {
+      "nr": 105,
+      "tekst": "Wie krijgt het snelst ruzie thuis?"
+    },
+    {
+      "nr": 106,
+      "tekst": "Wie stuurt in een restaurant het snelst eten terug?"
+    },
+    {
+      "nr": 107,
+      "tekst": "Wie heeft de hoogste schermtijd?"
+    },
+    {
+      "nr": 108,
+      "tekst": "Wie is de beste logeerpartner?"
+    },
+    {
+      "nr": 109,
+      "tekst": "Wie is nog het jongste van binnen?"
+    },
+    {
+      "nr": 110,
+      "tekst": "Wie wordt als eerste huisman of huisvrouw?"
+    },
+    {
+      "nr": 111,
+      "tekst": "Wie stelt de meeste vragen?"
+    },
+    {
+      "nr": 112,
+      "tekst": "Wie zegt een afspraak het vaakst op het laatste moment af?"
+    },
+    {
+      "nr": 113,
+      "tekst": "Wie neemt het vaakst het initiatief om af te spreken?"
+    },
+    {
+      "nr": 114,
+      "tekst": "Wie kookt het best?"
+    },
+    {
+      "nr": 115,
+      "tekst": "Wie geeft de beste cadeaus?"
+    },
+    {
+      "nr": 116,
+      "tekst": "Wie vergeet het vaakst een verjaardag?"
+    },
+    {
+      "nr": 117,
+      "tekst": "Wie zegt als eerste sorry na een ruzie?"
+    },
+    {
+      "nr": 118,
+      "tekst": "Wie heeft de beste muzieksmaak?"
+    },
+    {
+      "nr": 119,
+      "tekst": "Wie is het meest geduldig?"
+    },
+    {
+      "nr": 120,
+      "tekst": "Wie beslist het snelst?"
+    },
+    {
+      "nr": 121,
+      "tekst": "Wie plant alles het verst vooruit?"
+    },
+    {
+      "nr": 122,
+      "tekst": "Wie is het spontaanst?"
+    },
+    {
+      "nr": 123,
+      "tekst": "Wie heeft op vakantie altijd bij zich wat je nodig hebt?"
+    },
+    {
+      "nr": 124,
+      "tekst": "Wie blijft het rustigst als er onderweg iets misgaat?"
+    },
+    {
+      "nr": 125,
+      "tekst": "Wie heeft het netste huis?"
+    },
+    {
+      "nr": 126,
+      "tekst": "Wie zou je bellen om te helpen met verhuizen?"
+    },
+    {
+      "nr": 127,
+      "tekst": "Wie is of wordt de beste hondeneigenaar?"
+    },
+    {
+      "nr": 128,
+      "tekst": "Wie lacht het hardst om zijn of haar eigen grap?"
+    },
+    {
+      "nr": 129,
+      "tekst": "Wie zou de beste leraar zijn?"
+    },
+    {
+      "nr": 130,
+      "tekst": "Wie houdt een sportschoolabonnement het langst vol?"
+    },
+    {
+      "nr": 131,
+      "tekst": "Wie wordt het snelst boos?"
+    },
+    {
+      "nr": 132,
+      "tekst": "Wie geeft het meeste geld uit aan eten en drinken?"
+    },
+    {
+      "nr": 133,
+      "tekst": "Wie is het makkelijkst blij te maken?"
+    },
+    {
+      "nr": 134,
+      "tekst": "Wie kent de meeste mensen in de stad?"
+    },
+    {
+      "nr": 135,
+      "tekst": "Wie maakt de meeste foto’s op een avond?"
+    },
+    {
+      "nr": 136,
+      "tekst": "Wie zou als eerste alleen op reis gaan?"
     }
   ]
 }

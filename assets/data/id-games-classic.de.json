@@ -1,11 +1,11 @@
 {
-  "versie": "2026-11-24",
+  "versie": "2026-12-27",
   "taal": "de",
   "id": "classic",
   "naam": "Classic",
   "omschrijving": "Der bewährte Mix für jede Freundesgruppe.",
   "bron": "id-games-classic.json",
-  "aantal": 100,
+  "aantal": 134,
   "vragen": [
     {
       "nr": 1,
@@ -105,7 +105,7 @@
     },
     {
       "nr": 25,
-      "tekst": "Wer ist am wenigsten taktvoll?"
+      "tekst": "Wer ist am taktvollsten?"
     },
     {
       "nr": 26,
@@ -113,7 +113,7 @@
     },
     {
       "nr": 27,
-      "tekst": "Wer lebt am ungesündesten?"
+      "tekst": "Wer lebt am gesündesten?"
     },
     {
       "nr": 28,
@@ -125,7 +125,7 @@
     },
     {
       "nr": 30,
-      "tekst": "Wer ist am meisten 'einer von den Jungs'?"
+      "tekst": "Wer ist am ehesten der Kumpeltyp?"
     },
     {
       "nr": 31,
@@ -221,7 +221,7 @@
     },
     {
       "nr": 54,
-      "tekst": "Wem vertraust du am Steuer am wenigsten?"
+      "tekst": "Wem vertraust du am Steuer am meisten?"
     },
     {
       "nr": 55,
@@ -230,10 +230,6 @@
     {
       "nr": 56,
       "tekst": "Wer ist am positivsten?"
-    },
-    {
-      "nr": 57,
-      "tekst": "Wen würdest du für ein Umstyling engagieren?"
     },
     {
       "nr": 58,
@@ -316,12 +312,8 @@
       "tekst": "Wer hat das größte Verantwortungsgefühl?"
     },
     {
-      "nr": 78,
-      "tekst": "Wer ist am meisten Mädchen-Mädchen?"
-    },
-    {
       "nr": 79,
-      "tekst": "Wer hat am wenigsten eine eigene Meinung?"
+      "tekst": "Wer hat zu allem eine Meinung?"
     },
     {
       "nr": 80,
@@ -337,7 +329,7 @@
     },
     {
       "nr": 83,
-      "tekst": "Wer hat die längste Leitung?"
+      "tekst": "Wer merkt am schnellsten, was los ist?"
     },
     {
       "nr": 84,
@@ -377,7 +369,7 @@
     },
     {
       "nr": 93,
-      "tekst": "Wem ist das Aussehen bei einem Mann am wichtigsten?"
+      "tekst": "Wem ist das Aussehen bei einem Date am wichtigsten?"
     },
     {
       "nr": 94,
@@ -393,7 +385,7 @@
     },
     {
       "nr": 97,
-      "tekst": "Wer bekommt den attraktivsten Mann?"
+      "tekst": "Wer bekommt den attraktivsten Partner?"
     },
     {
       "nr": 98,
@@ -406,6 +398,150 @@
     {
       "nr": 100,
       "tekst": "Wen könnte man später bei der Tafel antreffen?"
+    },
+    {
+      "nr": 101,
+      "tekst": "Wer ist am sparsamsten?"
+    },
+    {
+      "nr": 102,
+      "tekst": "Wer guckt andere am schnellsten schief an?"
+    },
+    {
+      "nr": 103,
+      "tekst": "Wer hat das ansteckendste Lachen?"
+    },
+    {
+      "nr": 104,
+      "tekst": "Wer weint am schnellsten?"
+    },
+    {
+      "nr": 105,
+      "tekst": "Wer bekommt zu Hause am schnellsten Streit?"
+    },
+    {
+      "nr": 106,
+      "tekst": "Wer lässt im Restaurant am schnellsten das Essen zurückgehen?"
+    },
+    {
+      "nr": 107,
+      "tekst": "Wer hat die höchste Bildschirmzeit?"
+    },
+    {
+      "nr": 108,
+      "tekst": "Mit wem macht eine Pyjamaparty am meisten Spaß?"
+    },
+    {
+      "nr": 109,
+      "tekst": "Wer ist im Herzen am jüngsten geblieben?"
+    },
+    {
+      "nr": 110,
+      "tekst": "Wer wird als Erstes Hausmann oder Hausfrau?"
+    },
+    {
+      "nr": 111,
+      "tekst": "Wer stellt die meisten Fragen?"
+    },
+    {
+      "nr": 112,
+      "tekst": "Wer sagt am häufigsten in letzter Minute ab?"
+    },
+    {
+      "nr": 113,
+      "tekst": "Wer schlägt am häufigsten ein Treffen vor?"
+    },
+    {
+      "nr": 114,
+      "tekst": "Wer kocht am besten?"
+    },
+    {
+      "nr": 115,
+      "tekst": "Wer macht die besten Geschenke?"
+    },
+    {
+      "nr": 116,
+      "tekst": "Wer vergisst am häufigsten Geburtstage?"
+    },
+    {
+      "nr": 117,
+      "tekst": "Wer entschuldigt sich nach einem Streit als Erstes?"
+    },
+    {
+      "nr": 118,
+      "tekst": "Wer hat den besten Musikgeschmack?"
+    },
+    {
+      "nr": 119,
+      "tekst": "Wer ist am geduldigsten?"
+    },
+    {
+      "nr": 120,
+      "tekst": "Wer entscheidet sich am schnellsten?"
+    },
+    {
+      "nr": 121,
+      "tekst": "Wer plant alles am weitesten im Voraus?"
+    },
+    {
+      "nr": 122,
+      "tekst": "Wer ist am spontansten?"
+    },
+    {
+      "nr": 123,
+      "tekst": "Wer hat im Urlaub immer dabei, was man braucht?"
+    },
+    {
+      "nr": 124,
+      "tekst": "Wer bleibt am ruhigsten, wenn unterwegs etwas schiefgeht?"
+    },
+    {
+      "nr": 125,
+      "tekst": "Bei wem ist es zu Hause am ordentlichsten?"
+    },
+    {
+      "nr": 126,
+      "tekst": "Wen würdest du als Umzugshilfe anrufen?"
+    },
+    {
+      "nr": 127,
+      "tekst": "Wer ist oder wird mal der beste Hundebesitzer?"
+    },
+    {
+      "nr": 128,
+      "tekst": "Wer lacht am lautesten über die eigenen Witze?"
+    },
+    {
+      "nr": 129,
+      "tekst": "Wer wäre der beste Lehrer?"
+    },
+    {
+      "nr": 130,
+      "tekst": "Wer zieht ein Fitnessstudio-Abo am längsten durch?"
+    },
+    {
+      "nr": 131,
+      "tekst": "Wer wird am schnellsten wütend?"
+    },
+    {
+      "nr": 132,
+      "tekst": "Wer gibt am meisten Geld für Essen und Trinken aus?"
+    },
+    {
+      "nr": 133,
+      "tekst": "Wem kann man am leichtesten eine Freude machen?"
+    },
+    {
+      "nr": 134,
+      "tekst": "Wer kennt die meisten Leute in der Stadt?"
+    },
+    {
+      "nr": 135,
+      "tekst": "Wer macht an einem Abend die meisten Fotos?"
+    },
+    {
+      "nr": 136,
+      "tekst": "Wer würde als Erstes allein verreisen?"
     }
   ]
 }

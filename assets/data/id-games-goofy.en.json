@@ -1,11 +1,11 @@
 {
-  "versie": "2026-11-24",
+  "versie": "2026-12-27",
   "taal": "en",
   "id": "goofy",
   "naam": "Goofy",
   "omschrijving": "Absurd, weird & totally illogical.",
   "bron": "id-games-goofy.json",
-  "aantal": 100,
+  "aantal": 93,
   "vragen": [
     {
       "nr": 1,
@@ -13,7 +13,7 @@
     },
     {
       "nr": 2,
-      "tekst": "If we all had to climb a mountain, who would survive and reach the top first?"
+      "tekst": "Who is the first to reach the top when climbing a mountain?"
     },
     {
       "nr": 3,
@@ -34,10 +34,6 @@
     {
       "nr": 7,
       "tekst": "Who would have fit in best in the Middle Ages?"
-    },
-    {
-      "nr": 8,
-      "tekst": "Who is the most like a cat?"
     },
     {
       "nr": 9,
@@ -73,7 +69,7 @@
     },
     {
       "nr": 17,
-      "tekst": "Who most often loses something they're holding in their hand?"
+      "tekst": "Who most often looks for something they're already holding?"
     },
     {
       "nr": 18,
@@ -81,7 +77,7 @@
     },
     {
       "nr": 19,
-      "tekst": "Who would be best at raising a dog but still doesn't have one?"
+      "tekst": "Who is best at training a dog?"
     },
     {
       "nr": 20,
@@ -93,7 +89,7 @@
     },
     {
       "nr": 22,
-      "tekst": "Who would be the first to run away from a goose?"
+      "tekst": "Who would be the first to run away from a swan?"
     },
     {
       "nr": 23,
@@ -136,12 +132,8 @@
       "tekst": "Who sneezes the loudest?"
     },
     {
-      "nr": 33,
-      "tekst": "Who would accidentally start a cult?"
-    },
-    {
       "nr": 34,
-      "tekst": "Who would be the first to crack if the power went out for three days?"
+      "tekst": "Who is the first to go crazy when the power goes out?"
     },
     {
       "nr": 35,
@@ -150,10 +142,6 @@
     {
       "nr": 36,
       "tekst": "Who puts everything down in a fixed order?"
-    },
-    {
-      "nr": 37,
-      "tekst": "Who was something completely different in a past life?"
     },
     {
       "nr": 38,
@@ -197,11 +185,7 @@
     },
     {
       "nr": 48,
-      "tekst": "Who would be the worst time traveler?"
-    },
-    {
-      "nr": 49,
-      "tekst": "Who keeps things that should have been thrown out long ago?"
+      "tekst": "Who would be the first to ruin history as a time traveler?"
     },
     {
       "nr": 50,
@@ -238,14 +222,6 @@
     {
       "nr": 58,
       "tekst": "Who dares to taste anything, no matter how bad it looks?"
-    },
-    {
-      "nr": 59,
-      "tekst": "Who would be exactly the same in another century?"
-    },
-    {
-      "nr": 60,
-      "tekst": "Who is the first to eat something that should have been left alone?"
     },
     {
       "nr": 61,
@@ -288,20 +264,12 @@
       "tekst": "Who has a lucky charm that nobody knows about?"
     },
     {
-      "nr": 71,
-      "tekst": "Who would last the longest in a house full of cameras without a fight?"
-    },
-    {
-      "nr": 72,
-      "tekst": "Who gets the spider out of the shower for everyone else?"
-    },
-    {
       "nr": 73,
       "tekst": "Who would get the craziest tattoo?"
     },
     {
       "nr": 74,
-      "tekst": "Who would last a week in the cold without complaining?"
+      "tekst": "Who handles the cold the best?"
     },
     {
       "nr": 75,
@@ -312,16 +280,8 @@
       "tekst": "Who is the first to fall asleep somewhere they shouldn't?"
     },
     {
-      "nr": 77,
-      "tekst": "Who has the most useless collection?"
-    },
-    {
       "nr": 78,
       "tekst": "Who cooks something that looks great and tastes of nothing?"
-    },
-    {
-      "nr": 79,
-      "tekst": "Who would fit best in an era when nobody took photos?"
     },
     {
       "nr": 80,
@@ -333,7 +293,7 @@
     },
     {
       "nr": 82,
-      "tekst": "Who would be the worst newsreader?"
+      "tekst": "Who would burst out laughing the hardest as a newsreader?"
     },
     {
       "nr": 83,
@@ -361,7 +321,7 @@
     },
     {
       "nr": 89,
-      "tekst": "Who would fall off their horse within a day as a knight?"
+      "tekst": "Who would fall off their horse within a day at a jousting tournament?"
     },
     {
       "nr": 90,
@@ -376,24 +336,12 @@
       "tekst": "Who talks to devices as if they were listening?"
     },
     {
-      "nr": 93,
-      "tekst": "Who has the most talent for something completely useless?"
-    },
-    {
       "nr": 94,
       "tekst": "Who leaves the dishes the longest?"
     },
     {
-      "nr": 95,
-      "tekst": "Who can keep their eyes open the longest without blinking?"
-    },
-    {
       "nr": 96,
       "tekst": "Who tells a ghost story as if it really happened?"
-    },
-    {
-      "nr": 97,
-      "tekst": "Who would fit best in a western?"
     },
     {
       "nr": 98,
@@ -406,6 +354,30 @@
     {
       "nr": 100,
       "tekst": "Who gets eaten first in every disaster scenario?"
+    },
+    {
+      "nr": 101,
+      "tekst": "Who always sings along with the wrong lyrics?"
+    },
+    {
+      "nr": 102,
+      "tekst": "Who walks around with a runny nose without noticing?"
+    },
+    {
+      "nr": 103,
+      "tekst": "Who would be the first to take up hobby horsing?"
+    },
+    {
+      "nr": 104,
+      "tekst": "Who falls asleep the fastest?"
+    },
+    {
+      "nr": 105,
+      "tekst": "Who snores the loudest?"
+    },
+    {
+      "nr": 106,
+      "tekst": "Who would be the first to take part in a sport that was just made up?"
     }
   ]
 }

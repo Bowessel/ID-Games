@@ -1,10 +1,10 @@
 {
-  "versie": "2026-11-24",
+  "versie": "2026-12-27",
   "taal": "nl",
   "id": "spicy",
   "naam": "Spicy",
   "omschrijving": "Heet, gewaagd en zonder blad voor de mond.",
-  "aantal": 100,
+  "aantal": 103,
   "vragen": [
     {
       "nr": 1,
@@ -16,15 +16,11 @@
     },
     {
       "nr": 3,
-      "tekst": "Wie geeft de telefoon het minst snel uit handen?"
+      "tekst": "Wie bewaakt zijn of haar telefoon het best?"
     },
     {
       "nr": 4,
       "tekst": "Wie is het best in bed?"
-    },
-    {
-      "nr": 5,
-      "tekst": "Wie komt het vaakst thuis zonder jas?"
     },
     {
       "nr": 6,
@@ -33,10 +29,6 @@
     {
       "nr": 7,
       "tekst": "Wie staat er het eerst op tafel?"
-    },
-    {
-      "nr": 8,
-      "tekst": "Wie rookt alleen als er gedronken is?"
     },
     {
       "nr": 9,
@@ -75,32 +67,20 @@
       "tekst": "Wie doet het meest voor geld?"
     },
     {
-      "nr": 18,
-      "tekst": "Wie gaat er dronken koken?"
-    },
-    {
       "nr": 19,
       "tekst": "Wie heeft de vreemdste zoekgeschiedenis?"
     },
     {
       "nr": 20,
-      "tekst": "Wie kan het slechtst loslaten?"
+      "tekst": "Wie blijft het langst hangen in iemand?"
     },
     {
       "nr": 21,
-      "tekst": "Wie wordt sentimenteel als de avond lang wordt?"
+      "tekst": "Wie is het meest sentimenteel?"
     },
     {
       "nr": 22,
       "tekst": "Wie is het meest in voor een triootje?"
-    },
-    {
-      "nr": 23,
-      "tekst": "Wie gaat het eerst in op een slechte openingszin?"
-    },
-    {
-      "nr": 24,
-      "tekst": "Wie gaat op een festival het langst door?"
     },
     {
       "nr": 25,
@@ -112,7 +92,7 @@
     },
     {
       "nr": 27,
-      "tekst": "Wie neemt iets mee uit de kroeg wat niet van hem of haar is?"
+      "tekst": "Wie neemt het snelst iets mee uit de kroeg wat niet van hem of haar is?"
     },
     {
       "nr": 28,
@@ -120,7 +100,7 @@
     },
     {
       "nr": 29,
-      "tekst": "Wie bewaart een geheim het slechtst?"
+      "tekst": "Wie kan het best een geheim bewaren?"
     },
     {
       "nr": 30,
@@ -128,27 +108,19 @@
     },
     {
       "nr": 31,
-      "tekst": "Wie mag je 's nachts wakker maken voor seks?"
+      "tekst": "Wie mag je ‘s nachts wakker maken voor seks?"
     },
     {
       "nr": 32,
-      "tekst": "Wie belt er dronken iemand die nuchter nooit gebeld zou worden?"
+      "tekst": "Wie belt het snelst dronken iemand die nuchter nooit gebeld zou worden?"
     },
     {
       "nr": 33,
       "tekst": "Wie flirt zonder het zelf door te hebben?"
     },
     {
-      "nr": 34,
-      "tekst": "Wie stuurt de volgende ochtend als eerste een excuusbericht?"
-    },
-    {
       "nr": 35,
       "tekst": "Wie is het meest jaloers in een relatie?"
-    },
-    {
-      "nr": 36,
-      "tekst": "Wie heeft de minste schaamte?"
     },
     {
       "nr": 37,
@@ -157,10 +129,6 @@
     {
       "nr": 38,
       "tekst": "Wie wordt er aanhankelijk na een paar glazen?"
-    },
-    {
-      "nr": 39,
-      "tekst": "Wie durft als eerste iets te doen waar de hele zaak naar kijkt?"
     },
     {
       "nr": 40,
@@ -172,7 +140,7 @@
     },
     {
       "nr": 42,
-      "tekst": "Wie zoekt er dronken ruzie?"
+      "tekst": "Wie zoekt dronken het meest ruzie?"
     },
     {
       "nr": 43,
@@ -188,19 +156,7 @@
     },
     {
       "nr": 46,
-      "tekst": "Wie liegt het overtuigendst met een recht gezicht?"
-    },
-    {
-      "nr": 47,
-      "tekst": "Wie raakt op een avond het vaakst iets kwijt?"
-    },
-    {
-      "nr": 48,
-      "tekst": "Wie zou het meest schrikken van een willekeurige screenshot uit de chats?"
-    },
-    {
-      "nr": 49,
-      "tekst": "Wie bemoeit zich het meest met wat anderen op een avond doen?"
+      "tekst": "Wie kan het best liegen?"
     },
     {
       "nr": 50,
@@ -209,10 +165,6 @@
     {
       "nr": 51,
       "tekst": "Wie gaat het snelst uit de kleren voor een miljoen?"
-    },
-    {
-      "nr": 52,
-      "tekst": "Wie ligt als eerste onder zeil op de bank?"
     },
     {
       "nr": 53,
@@ -228,43 +180,23 @@
     },
     {
       "nr": 56,
-      "tekst": "Wie zou een geheime crush op een leraar of collega kunnen hebben?"
-    },
-    {
-      "nr": 57,
-      "tekst": "Wie zingt als eerste mee met de hele kroeg?"
-    },
-    {
-      "nr": 58,
-      "tekst": "Wie roept het hardst nooit mee te doen en doet het toch?"
-    },
-    {
-      "nr": 59,
-      "tekst": "Wie kruipt het snelst terug naar iemand die het heeft uitgemaakt?"
+      "tekst": "Wie zou een geheime crush op een collega kunnen hebben?"
     },
     {
       "nr": 60,
       "tekst": "Wie zou het snelst meedoen aan een datingprogramma op tv?"
     },
     {
-      "nr": 61,
-      "tekst": "Wie is het meest een beest in bed?"
-    },
-    {
       "nr": 62,
-      "tekst": "Wie kan het slechtst inschatten wanneer het genoeg is geweest?"
+      "tekst": "Wie drinkt het vaakst één glas te veel?"
     },
     {
       "nr": 63,
-      "tekst": "Wie wijst zelf het hardst af?"
-    },
-    {
-      "nr": 64,
-      "tekst": "Wie moet het vaakst in de telefoon kijken om te weten wat er is gebeurd?"
+      "tekst": "Wie wijst iemand op de grofste manier af?"
     },
     {
       "nr": 65,
-      "tekst": "Wie zou er het best in zijn om iemand te versieren met woorden alleen?"
+      "tekst": "Wie kan het best met alleen woorden versieren?"
     },
     {
       "nr": 66,
@@ -279,16 +211,8 @@
       "tekst": "Wie zou de telefoon van een partner checken?"
     },
     {
-      "nr": 69,
-      "tekst": "Wie houdt het hoofd koel als iemand te ver gaat?"
-    },
-    {
-      "nr": 70,
-      "tekst": "Wie neemt een weddenschap aan die nooit te winnen is?"
-    },
-    {
       "nr": 71,
-      "tekst": "Wie heeft het minste ervaring?"
+      "tekst": "Wie heeft de meeste ervaring?"
     },
     {
       "nr": 72,
@@ -311,12 +235,8 @@
       "tekst": "Wie gaat het verst voor een goed verhaal?"
     },
     {
-      "nr": 77,
-      "tekst": "Wie trakteert er dronken op een rondje dat niet te betalen is?"
-    },
-    {
       "nr": 78,
-      "tekst": "Wie heeft de meeste foto's op de telefoon die niemand mag zien?"
+      "tekst": "Wie heeft de meeste foto’s op de telefoon die niemand mag zien?"
     },
     {
       "nr": 79,
@@ -324,27 +244,15 @@
     },
     {
       "nr": 80,
-      "tekst": "Wie zou het slechtst tegen een open relatie kunnen?"
+      "tekst": "Wie zou het best tegen een open relatie kunnen?"
     },
     {
       "nr": 81,
       "tekst": "Wie heeft er het vaakst gezoend?"
     },
     {
-      "nr": 82,
-      "tekst": "Wie begint als eerste over gevoelens als de fles leeg is?"
-    },
-    {
-      "nr": 83,
-      "tekst": "Wie heeft het meeste geduld met een date die duidelijk niets wordt?"
-    },
-    {
-      "nr": 84,
-      "tekst": "Wie maakt het meeste drama van een kater?"
-    },
-    {
       "nr": 85,
-      "tekst": "Wie is het minst kieskeurig als de kroeg bijna dichtgaat?"
+      "tekst": "Wie laat de lat het laagst zakken als de kroeg bijna dichtgaat?"
     },
     {
       "nr": 86,
@@ -353,18 +261,6 @@
     {
       "nr": 87,
       "tekst": "Wie zou op een date het hele gesprek alleen vullen?"
-    },
-    {
-      "nr": 88,
-      "tekst": "Wie zou het meest schrikken van wat de rest vroeger heeft uitgespookt?"
-    },
-    {
-      "nr": 89,
-      "tekst": "Wie heeft het meest uitgesproken type?"
-    },
-    {
-      "nr": 90,
-      "tekst": "Wie blijft als enige staan als de rest wegrent?"
     },
     {
       "nr": 91,
@@ -379,14 +275,6 @@
       "tekst": "Wie checkt als eerste of iemand nog vrijgezel is?"
     },
     {
-      "nr": 94,
-      "tekst": "Wie gaat de dag erna gewoon weer vol door?"
-    },
-    {
-      "nr": 95,
-      "tekst": "Wie blijft het langst doorpraten als de rest al stil is?"
-    },
-    {
       "nr": 96,
       "tekst": "Wie zou als eerste een seksspeeltje in een winkel kopen in plaats van online?"
     },
@@ -395,16 +283,140 @@
       "tekst": "Wie heeft het vaakst twee mensen tegelijk aan het lijntje gehad?"
     },
     {
-      "nr": 98,
-      "tekst": "Wie houdt het meest achter zonder dat je het doorhebt?"
-    },
-    {
       "nr": 99,
       "tekst": "Wie zegt een date af voor iets beters?"
     },
     {
       "nr": 100,
       "tekst": "Wie gaat door tot de laatste bus en wacht dan nog op de eerste?"
+    },
+    {
+      "nr": 101,
+      "tekst": "Wie wordt het snelst verliefd?"
+    },
+    {
+      "nr": 102,
+      "tekst": "Wie houdt een nieuwe relatie het langst geheim voor de groep?"
+    },
+    {
+      "nr": 103,
+      "tekst": "Wie doet er het langst over om klaar te zijn voor een avond uit?"
+    },
+    {
+      "nr": 104,
+      "tekst": "Wie zou een vriend dekken bij een leugen tegen een partner?"
+    },
+    {
+      "nr": 105,
+      "tekst": "Wie weet als eerste wie er met wie naar huis is?"
+    },
+    {
+      "nr": 106,
+      "tekst": "Wie schreeuwt het hardst in een groep?"
+    },
+    {
+      "nr": 107,
+      "tekst": "Wie zou als eerste iets beginnen met de ex van een vriend?"
+    },
+    {
+      "nr": 108,
+      "tekst": "Wie swipet het vaakst door terwijl er iemand naast zit?"
+    },
+    {
+      "nr": 109,
+      "tekst": "Wie belt als laatste nog iemand om langs te komen?"
+    },
+    {
+      "nr": 110,
+      "tekst": "Wie danst het dichtst tegen een onbekende aan?"
+    },
+    {
+      "nr": 111,
+      "tekst": "Wie is het luidruchtigst in bed?"
+    },
+    {
+      "nr": 112,
+      "tekst": "Wie blijft op een afterparty het langst plakken bij één iemand?"
+    },
+    {
+      "nr": 113,
+      "tekst": "Wie geeft op een avond het meeste geld uit zonder het te merken?"
+    },
+    {
+      "nr": 114,
+      "tekst": "Wie houdt het het langst zonder seks uit?"
+    },
+    {
+      "nr": 115,
+      "tekst": "Wie flirt het hardst met iemand die duidelijk bezet is?"
+    },
+    {
+      "nr": 116,
+      "tekst": "Wie neemt in bed het vaakst het initiatief?"
+    },
+    {
+      "nr": 117,
+      "tekst": "Wie gaat als eerste mee naar een naaktstrand?"
+    },
+    {
+      "nr": 118,
+      "tekst": "Wie heeft de meest misleidende foto’s op een datingapp?"
+    },
+    {
+      "nr": 119,
+      "tekst": "Wie zou het snelst zoenen met iemand om een ander jaloers te maken?"
+    },
+    {
+      "nr": 120,
+      "tekst": "Wie heeft de meeste hanxiety?"
+    },
+    {
+      "nr": 121,
+      "tekst": "Wie heeft de meeste fantasieën die niemand kent?"
+    },
+    {
+      "nr": 122,
+      "tekst": "Wie voert het langste gesprek op een datingapp zonder ooit af te spreken?"
+    },
+    {
+      "nr": 123,
+      "tekst": "Wie zou een relatie als eerste per bericht beëindigen?"
+    },
+    {
+      "nr": 124,
+      "tekst": "Wie zou het snelst een tattoo laten zetten na een avond stappen?"
+    },
+    {
+      "nr": 125,
+      "tekst": "Wie loopt op een avond uit het eerst tegen een ex aan?"
+    },
+    {
+      "nr": 126,
+      "tekst": "Wie post als eerste iets wat de volgende dag weer weg is?"
+    },
+    {
+      "nr": 127,
+      "tekst": "Wie heeft aan het eind van de avond de kleren van iemand anders aan?"
+    },
+    {
+      "nr": 128,
+      "tekst": "Wie vertelt het snelst door wat er op een avond is gebeurd?"
+    },
+    {
+      "nr": 129,
+      "tekst": "Wie wacht het langst met terugappen om ongeïnteresseerd te lijken?"
+    },
+    {
+      "nr": 130,
+      "tekst": "Wie zou als eerste de meest intieme details met de ouders delen?"
+    },
+    {
+      "nr": 131,
+      "tekst": "Wie stuurt het snelst een foto waar lang over is nagedacht?"
+    },
+    {
+      "nr": 132,
+      "tekst": "Wie maakt een onbekende het snelst zenuwachtig?"
     }
   ]
 }

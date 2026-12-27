@@ -1,11 +1,11 @@
 {
-  "versie": "2026-11-24",
+  "versie": "2026-12-27",
   "taal": "de",
   "id": "spicy",
   "naam": "Spicy",
   "omschrijving": "Heiß, gewagt & völlig unzensiert.",
   "bron": "id-games-spicy.json",
-  "aantal": 100,
+  "aantal": 103,
   "vragen": [
     {
       "nr": 1,
@@ -17,15 +17,11 @@
     },
     {
       "nr": 3,
-      "tekst": "Wer gibt das Handy am wenigsten schnell aus der Hand?"
+      "tekst": "Wer bewacht das eigene Handy am besten?"
     },
     {
       "nr": 4,
       "tekst": "Wer ist am besten im Bett?"
-    },
-    {
-      "nr": 5,
-      "tekst": "Wer kommt am häufigsten ohne Jacke nach Hause?"
     },
     {
       "nr": 6,
@@ -34,10 +30,6 @@
     {
       "nr": 7,
       "tekst": "Wer steht als Erstes auf dem Tisch?"
-    },
-    {
-      "nr": 8,
-      "tekst": "Wer raucht nur, wenn getrunken wurde?"
     },
     {
       "nr": 9,
@@ -76,32 +68,20 @@
       "tekst": "Wer würde für Geld am meisten tun?"
     },
     {
-      "nr": 18,
-      "tekst": "Wer fängt betrunken an zu kochen?"
-    },
-    {
       "nr": 19,
       "tekst": "Wer hat den seltsamsten Suchverlauf?"
     },
     {
       "nr": 20,
-      "tekst": "Wer kann am schlechtesten loslassen?"
+      "tekst": "Wer trauert jemandem am längsten hinterher?"
     },
     {
       "nr": 21,
-      "tekst": "Wer wird sentimental, wenn der Abend lang wird?"
+      "tekst": "Wer ist am sentimentalsten?"
     },
     {
       "nr": 22,
       "tekst": "Wer wäre am ehesten für einen Dreier zu haben?"
-    },
-    {
-      "nr": 23,
-      "tekst": "Wer fällt als Erstes auf einen schlechten Anmachspruch herein?"
-    },
-    {
-      "nr": 24,
-      "tekst": "Wer hält auf einem Festival am längsten durch?"
     },
     {
       "nr": 25,
@@ -113,7 +93,7 @@
     },
     {
       "nr": 27,
-      "tekst": "Wer nimmt aus der Kneipe etwas mit, das nicht ihm gehört?"
+      "tekst": "Wer nimmt am schnellsten etwas aus der Kneipe mit, das ihm nicht gehört?"
     },
     {
       "nr": 28,
@@ -121,7 +101,7 @@
     },
     {
       "nr": 29,
-      "tekst": "Wer kann am schlechtesten ein Geheimnis bewahren?"
+      "tekst": "Wer kann am besten ein Geheimnis bewahren?"
     },
     {
       "nr": 30,
@@ -133,23 +113,15 @@
     },
     {
       "nr": 32,
-      "tekst": "Wer ruft betrunken jemanden an, den er nüchtern nie anrufen würde?"
+      "tekst": "Wer ruft betrunken am schnellsten jemanden an, den er nüchtern nie anrufen würde?"
     },
     {
       "nr": 33,
       "tekst": "Wer flirtet, ohne es selbst zu merken?"
     },
     {
-      "nr": 34,
-      "tekst": "Wer schickt am nächsten Morgen als Erstes eine Entschuldigungsnachricht?"
-    },
-    {
       "nr": 35,
       "tekst": "Wer ist in einer Beziehung am eifersüchtigsten?"
-    },
-    {
-      "nr": 36,
-      "tekst": "Wer hat am wenigsten Schamgefühl?"
     },
     {
       "nr": 37,
@@ -158,10 +130,6 @@
     {
       "nr": 38,
       "tekst": "Wer wird nach ein paar Gläsern anhänglich?"
-    },
-    {
-      "nr": 39,
-      "tekst": "Wer traut sich als Erstes etwas, bei dem die ganze Kneipe zuschaut?"
     },
     {
       "nr": 40,
@@ -173,7 +141,7 @@
     },
     {
       "nr": 42,
-      "tekst": "Wer sucht betrunken Streit?"
+      "tekst": "Wer sucht betrunken am meisten Streit?"
     },
     {
       "nr": 43,
@@ -189,19 +157,7 @@
     },
     {
       "nr": 46,
-      "tekst": "Wer lügt am überzeugendsten, ohne eine Miene zu verziehen?"
-    },
-    {
-      "nr": 47,
-      "tekst": "Wer verliert an einem Abend am häufigsten etwas?"
-    },
-    {
-      "nr": 48,
-      "tekst": "Wen würde ein zufälliger Screenshot aus den Chats am meisten erschrecken?"
-    },
-    {
-      "nr": 49,
-      "tekst": "Wer mischt sich an einem Abend am meisten in das ein, was andere tun?"
+      "tekst": "Wer kann am besten lügen?"
     },
     {
       "nr": 50,
@@ -210,10 +166,6 @@
     {
       "nr": 51,
       "tekst": "Wer würde sich für eine Million am schnellsten ausziehen?"
-    },
-    {
-      "nr": 52,
-      "tekst": "Wer liegt als Erstes schlafend auf dem Sofa?"
     },
     {
       "nr": 53,
@@ -229,43 +181,23 @@
     },
     {
       "nr": 56,
-      "tekst": "Wer könnte heimlich in einen Lehrer oder Kollegen verknallt sein?"
-    },
-    {
-      "nr": 57,
-      "tekst": "Wer singt als Erstes mit der ganzen Kneipe mit?"
-    },
-    {
-      "nr": 58,
-      "tekst": "Wer ruft am lautesten, nie mitzumachen, und macht es dann doch?"
-    },
-    {
-      "nr": 59,
-      "tekst": "Wer kriecht am schnellsten zu jemandem zurück, der Schluss gemacht hat?"
+      "tekst": "Wer könnte heimlich in einen Kollegen verknallt sein?"
     },
     {
       "nr": 60,
       "tekst": "Wer würde am schnellsten bei einer Dating-Show im Fernsehen mitmachen?"
     },
     {
-      "nr": 61,
-      "tekst": "Wer ist im Bett am wildesten?"
-    },
-    {
       "nr": 62,
-      "tekst": "Wer kann am schlechtesten einschätzen, wann es genug ist?"
+      "tekst": "Wer trinkt am häufigsten ein Glas zu viel?"
     },
     {
       "nr": 63,
-      "tekst": "Wer gibt anderen selbst am härtesten einen Korb?"
-    },
-    {
-      "nr": 64,
-      "tekst": "Wer muss am häufigsten ins Handy schauen, um zu wissen, was passiert ist?"
+      "tekst": "Wer gibt anderen auf die gröbste Art einen Korb?"
     },
     {
       "nr": 65,
-      "tekst": "Wer könnte jemanden am besten nur mit Worten verführen?"
+      "tekst": "Wer kann andere am besten nur mit Worten verführen?"
     },
     {
       "nr": 66,
@@ -280,16 +212,8 @@
       "tekst": "Wer würde das Handy des Partners kontrollieren?"
     },
     {
-      "nr": 69,
-      "tekst": "Wer behält einen kühlen Kopf, wenn jemand zu weit geht?"
-    },
-    {
-      "nr": 70,
-      "tekst": "Wer nimmt eine Wette an, die nie zu gewinnen ist?"
-    },
-    {
       "nr": 71,
-      "tekst": "Wer hat am wenigsten Erfahrung?"
+      "tekst": "Wer hat am meisten Erfahrung?"
     },
     {
       "nr": 72,
@@ -312,10 +236,6 @@
       "tekst": "Wer geht für eine gute Geschichte am weitesten?"
     },
     {
-      "nr": 77,
-      "tekst": "Wer gibt betrunken eine Runde aus, die nicht zu bezahlen ist?"
-    },
-    {
       "nr": 78,
       "tekst": "Wer hat die meisten Fotos auf dem Handy, die niemand sehen darf?"
     },
@@ -325,27 +245,15 @@
     },
     {
       "nr": 80,
-      "tekst": "Wer käme mit einer offenen Beziehung am schlechtesten klar?"
+      "tekst": "Wer käme mit einer offenen Beziehung am besten klar?"
     },
     {
       "nr": 81,
       "tekst": "Wer hat am häufigsten geknutscht?"
     },
     {
-      "nr": 82,
-      "tekst": "Wer fängt als Erstes von Gefühlen an, wenn die Flasche leer ist?"
-    },
-    {
-      "nr": 83,
-      "tekst": "Wer hat am meisten Geduld mit einem Date, aus dem eindeutig nichts wird?"
-    },
-    {
-      "nr": 84,
-      "tekst": "Wer macht das meiste Drama aus einem Kater?"
-    },
-    {
       "nr": 85,
-      "tekst": "Wer ist am wenigsten wählerisch, wenn die Kneipe gleich schließt?"
+      "tekst": "Wer schraubt die Ansprüche am weitesten runter, wenn die Kneipe gleich schließt?"
     },
     {
       "nr": 86,
@@ -354,18 +262,6 @@
     {
       "nr": 87,
       "tekst": "Wer würde bei einem Date das ganze Gespräch allein bestreiten?"
-    },
-    {
-      "nr": 88,
-      "tekst": "Wen würde am meisten schockieren, was die anderen früher getrieben haben?"
-    },
-    {
-      "nr": 89,
-      "tekst": "Wer hat den ausgeprägtesten Typ?"
-    },
-    {
-      "nr": 90,
-      "tekst": "Wer bleibt als Einziger stehen, wenn der Rest wegrennt?"
     },
     {
       "nr": 91,
@@ -380,14 +276,6 @@
       "tekst": "Wer checkt als Erstes, ob jemand noch Single ist?"
     },
     {
-      "nr": 94,
-      "tekst": "Wer macht am nächsten Tag einfach wieder voll weiter?"
-    },
-    {
-      "nr": 95,
-      "tekst": "Wer redet am längsten weiter, wenn der Rest schon still ist?"
-    },
-    {
       "nr": 96,
       "tekst": "Wer würde als Erstes ein Sexspielzeug im Laden statt online kaufen?"
     },
@@ -396,16 +284,140 @@
       "tekst": "Wer hatte am häufigsten zwei Leute gleichzeitig an der Angel?"
     },
     {
-      "nr": 98,
-      "tekst": "Wer hält am meisten zurück, ohne dass man es merkt?"
-    },
-    {
       "nr": 99,
       "tekst": "Wer sagt ein Date für etwas Besseres ab?"
     },
     {
       "nr": 100,
       "tekst": "Wer macht bis zum letzten Bus durch und wartet dann noch auf den ersten?"
+    },
+    {
+      "nr": 101,
+      "tekst": "Wer verliebt sich am schnellsten?"
+    },
+    {
+      "nr": 102,
+      "tekst": "Wer hält eine neue Beziehung am längsten vor der Gruppe geheim?"
+    },
+    {
+      "nr": 103,
+      "tekst": "Wer braucht am längsten, um sich fürs Ausgehen fertig zu machen?"
+    },
+    {
+      "nr": 104,
+      "tekst": "Wer würde Freunde decken, die ihren Partner anlügen?"
+    },
+    {
+      "nr": 105,
+      "tekst": "Wer weiß als Erstes, wer mit wem nach Hause gegangen ist?"
+    },
+    {
+      "nr": 106,
+      "tekst": "Wer schreit in einer Gruppe am lautesten?"
+    },
+    {
+      "nr": 107,
+      "tekst": "Wer würde als Erstes etwas mit dem Ex eines Freundes anfangen?"
+    },
+    {
+      "nr": 108,
+      "tekst": "Wer swipt am häufigsten weiter, obwohl jemand danebensitzt?"
+    },
+    {
+      "nr": 109,
+      "tekst": "Wer ruft als Letztes noch jemanden an, der vorbeikommen soll?"
+    },
+    {
+      "nr": 110,
+      "tekst": "Wer tanzt am engsten mit Unbekannten?"
+    },
+    {
+      "nr": 111,
+      "tekst": "Wer ist im Bett am lautesten?"
+    },
+    {
+      "nr": 112,
+      "tekst": "Wer bleibt auf einer Afterparty am längsten an einer Person kleben?"
+    },
+    {
+      "nr": 113,
+      "tekst": "Wer gibt an einem Abend am meisten Geld aus, ohne es zu merken?"
+    },
+    {
+      "nr": 114,
+      "tekst": "Wer hält es am längsten ohne Sex aus?"
+    },
+    {
+      "nr": 115,
+      "tekst": "Wer flirtet am heftigsten mit jemandem, der eindeutig vergeben ist?"
+    },
+    {
+      "nr": 116,
+      "tekst": "Wer ergreift im Bett am häufigsten die Initiative?"
+    },
+    {
+      "nr": 117,
+      "tekst": "Wer kommt als Erstes mit an den FKK-Strand?"
+    },
+    {
+      "nr": 118,
+      "tekst": "Wer hat die irreführendsten Fotos in einer Dating-App?"
+    },
+    {
+      "nr": 119,
+      "tekst": "Wer würde am schnellsten jemanden küssen, um jemand anderen eifersüchtig zu machen?"
+    },
+    {
+      "nr": 120,
+      "tekst": "Wer macht sich verkatert den größten Kopf über den Abend davor?"
+    },
+    {
+      "nr": 121,
+      "tekst": "Wer hat die meisten Fantasien, von denen niemand weiß?"
+    },
+    {
+      "nr": 122,
+      "tekst": "Wer schreibt auf einer Dating-App am längsten, ohne sich je zu treffen?"
+    },
+    {
+      "nr": 123,
+      "tekst": "Wer würde als Erstes per Nachricht Schluss machen?"
+    },
+    {
+      "nr": 124,
+      "tekst": "Wer würde sich nach einer Partynacht am schnellsten ein Tattoo stechen lassen?"
+    },
+    {
+      "nr": 125,
+      "tekst": "Wer läuft beim Ausgehen als Erstes einem Ex über den Weg?"
+    },
+    {
+      "nr": 126,
+      "tekst": "Wer postet als Erstes etwas, das am nächsten Tag wieder weg ist?"
+    },
+    {
+      "nr": 127,
+      "tekst": "Wer hat am Ende des Abends die Klamotten von jemand anderem an?"
+    },
+    {
+      "nr": 128,
+      "tekst": "Wer erzählt am schnellsten weiter, was an einem Abend passiert ist?"
+    },
+    {
+      "nr": 129,
+      "tekst": "Wer wartet am längsten mit dem Zurückschreiben, um desinteressiert zu wirken?"
+    },
+    {
+      "nr": 130,
+      "tekst": "Wer würde als Erstes den Eltern die intimsten Details erzählen?"
+    },
+    {
+      "nr": 131,
+      "tekst": "Wer verschickt am schnellsten ein Foto, über das lange nachgedacht wurde?"
+    },
+    {
+      "nr": 132,
+      "tekst": "Wer macht Unbekannte am schnellsten nervös?"
     }
   ]
 }

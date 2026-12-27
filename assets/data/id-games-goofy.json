@@ -1,18 +1,18 @@
 {
-  "versie": "2026-11-24",
+  "versie": "2026-12-27",
   "taal": "nl",
   "id": "goofy",
   "naam": "Goofy",
   "omschrijving": "Absurd, raar en volkomen onlogisch.",
-  "aantal": 100,
+  "aantal": 93,
   "vragen": [
     {
       "nr": 1,
-      "tekst": "Wie heeft de meeste rare gewoontes?"
+      "tekst": "Wie heeft de raarste gewoontes?"
     },
     {
       "nr": 2,
-      "tekst": "Als we allemaal een berg zouden moeten beklimmen, wie overleeft het en is als eerste boven?"
+      "tekst": "Wie is als eerste boven bij een bergbeklimming?"
     },
     {
       "nr": 3,
@@ -33,10 +33,6 @@
     {
       "nr": 7,
       "tekst": "Wie had het best in de middeleeuwen kunnen leven?"
-    },
-    {
-      "nr": 8,
-      "tekst": "Wie lijkt het meest op een kat?"
     },
     {
       "nr": 9,
@@ -72,7 +68,7 @@
     },
     {
       "nr": 17,
-      "tekst": "Wie is het vaakst iets kwijt dat hij of zij vasthoudt?"
+      "tekst": "Wie zoekt het vaakst naar iets wat diegene al vasthoudt?"
     },
     {
       "nr": 18,
@@ -80,7 +76,7 @@
     },
     {
       "nr": 19,
-      "tekst": "Wie zou het best een hond kunnen opvoeden en doet het toch niet?"
+      "tekst": "Wie kan het best een hond opvoeden?"
     },
     {
       "nr": 20,
@@ -88,11 +84,11 @@
     },
     {
       "nr": 21,
-      "tekst": "Wie heeft het vaakst een 'main character' moment?"
+      "tekst": "Wie heeft het vaakst een ‘main character’ moment?"
     },
     {
       "nr": 22,
-      "tekst": "Wie zou als eerste wegrennen voor een gans?"
+      "tekst": "Wie zou als eerste wegrennen voor een zwaan?"
     },
     {
       "nr": 23,
@@ -124,7 +120,7 @@
     },
     {
       "nr": 30,
-      "tekst": "Wie gaat viral om iets waar hij of zij zich diep voor schaamt?"
+      "tekst": "Wie gaat viral om iets waar diegene zich diep voor schaamt?"
     },
     {
       "nr": 31,
@@ -135,12 +131,8 @@
       "tekst": "Wie niest het hardst?"
     },
     {
-      "nr": 33,
-      "tekst": "Wie zou per ongeluk een cult starten?"
-    },
-    {
       "nr": 34,
-      "tekst": "Wie is als eerste op als de stroom drie dagen uitvalt?"
+      "tekst": "Wie wordt als eerste gek als de stroom uitvalt?"
     },
     {
       "nr": 35,
@@ -149,10 +141,6 @@
     {
       "nr": 36,
       "tekst": "Wie legt alles in een vaste volgorde neer?"
-    },
-    {
-      "nr": 37,
-      "tekst": "Wie was in een vorig leven iets heel anders?"
     },
     {
       "nr": 38,
@@ -196,11 +184,7 @@
     },
     {
       "nr": 48,
-      "tekst": "Wie zou de slechtste tijdreiziger zijn?"
-    },
-    {
-      "nr": 49,
-      "tekst": "Wie bewaart dingen die allang weg hadden gemoeten?"
+      "tekst": "Wie zou als tijdreiziger als eerste de geschiedenis verpesten?"
     },
     {
       "nr": 50,
@@ -237,14 +221,6 @@
     {
       "nr": 58,
       "tekst": "Wie durft alles te proeven, hoe erg het er ook uitziet?"
-    },
-    {
-      "nr": 59,
-      "tekst": "Wie zou in een andere eeuw precies dezelfde zijn?"
-    },
-    {
-      "nr": 60,
-      "tekst": "Wie eet als eerste iets wat beter had kunnen blijven liggen?"
     },
     {
       "nr": 61,
@@ -287,20 +263,12 @@
       "tekst": "Wie heeft een gelukspoppetje waar niemand van weet?"
     },
     {
-      "nr": 71,
-      "tekst": "Wie zou het langst volhouden in een huis vol camera's zonder ruzie?"
-    },
-    {
-      "nr": 72,
-      "tekst": "Wie haalt de spin uit de douche voor de rest?"
-    },
-    {
       "nr": 73,
       "tekst": "Wie zou de gekste tatoeage laten zetten?"
     },
     {
       "nr": 74,
-      "tekst": "Wie houdt een week in de kou vol zonder te klagen?"
+      "tekst": "Wie kan het best tegen kou?"
     },
     {
       "nr": 75,
@@ -311,16 +279,8 @@
       "tekst": "Wie valt als eerste in slaap op een plek waar dat niet hoort?"
     },
     {
-      "nr": 77,
-      "tekst": "Wie heeft de meest nutteloze verzameling?"
-    },
-    {
       "nr": 78,
       "tekst": "Wie kookt iets wat er goed uitziet en nergens naar smaakt?"
-    },
-    {
-      "nr": 79,
-      "tekst": "Wie zou het best passen in een tijd waarin niemand foto's maakte?"
     },
     {
       "nr": 80,
@@ -332,7 +292,7 @@
     },
     {
       "nr": 82,
-      "tekst": "Wie zou de slechtste nieuwslezer zijn?"
+      "tekst": "Wie zou als nieuwslezer het hardst in de lach schieten?"
     },
     {
       "nr": 83,
@@ -360,7 +320,7 @@
     },
     {
       "nr": 89,
-      "tekst": "Wie zou als ridder binnen een dag van het paard vallen?"
+      "tekst": "Wie zou in een riddertoernooi binnen een dag van het paard vallen?"
     },
     {
       "nr": 90,
@@ -368,31 +328,19 @@
     },
     {
       "nr": 91,
-      "tekst": "Wie betrap je het eerst op karaoke om 3 uur 's nachts?"
+      "tekst": "Wie betrap je het eerst op karaoke om 3 uur ‘s nachts?"
     },
     {
       "nr": 92,
       "tekst": "Wie praat tegen apparaten alsof ze luisteren?"
     },
     {
-      "nr": 93,
-      "tekst": "Wie heeft het meeste talent dat nergens voor te gebruiken is?"
-    },
-    {
       "nr": 94,
       "tekst": "Wie laat de afwas het langst staan?"
     },
     {
-      "nr": 95,
-      "tekst": "Wie kan het langst de ogen openhouden zonder te knipperen?"
-    },
-    {
       "nr": 96,
       "tekst": "Wie vertelt een spookverhaal alsof het echt gebeurd is?"
-    },
-    {
-      "nr": 97,
-      "tekst": "Wie zou het best passen in een western?"
     },
     {
       "nr": 98,
@@ -405,6 +353,30 @@
     {
       "nr": 100,
       "tekst": "Wie wordt in elk rampscenario als eerste opgegeten?"
+    },
+    {
+      "nr": 101,
+      "tekst": "Wie zingt altijd de verkeerde tekst mee?"
+    },
+    {
+      "nr": 102,
+      "tekst": "Wie loopt zonder het door te hebben rond met een snotneus?"
+    },
+    {
+      "nr": 103,
+      "tekst": "Wie gaat als eerste op hobby horsen?"
+    },
+    {
+      "nr": 104,
+      "tekst": "Wie valt het snelst in slaap?"
+    },
+    {
+      "nr": 105,
+      "tekst": "Wie snurkt het hardst?"
+    },
+    {
+      "nr": 106,
+      "tekst": "Wie gaat als eerste meedoen aan een sport die net is verzonnen?"
     }
   ]
 }

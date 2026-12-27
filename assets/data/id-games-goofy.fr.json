@@ -1,11 +1,11 @@
 {
-  "versie": "2026-11-24",
+  "versie": "2026-12-27",
   "taal": "fr",
   "id": "goofy",
   "naam": "Goofy",
   "omschrijving": "Absurde, bizarre et totalement illogique.",
   "bron": "id-games-goofy.json",
-  "aantal": 100,
+  "aantal": 93,
   "vragen": [
     {
       "nr": 1,
@@ -13,7 +13,7 @@
     },
     {
       "nr": 2,
-      "tekst": "Si on devait tous escalader une montagne, qui survivrait et arriverait le premier au sommet ?"
+      "tekst": "Qui arrive le premier au sommet d'une montagne ?"
     },
     {
       "nr": 3,
@@ -34,10 +34,6 @@
     {
       "nr": 7,
       "tekst": "Qui aurait le mieux vécu au Moyen Âge ?"
-    },
-    {
-      "nr": 8,
-      "tekst": "Qui ressemble le plus à un chat ?"
     },
     {
       "nr": 9,
@@ -73,7 +69,7 @@
     },
     {
       "nr": 17,
-      "tekst": "Qui cherche le plus souvent quelque chose qu'il tient dans la main ?"
+      "tekst": "Qui cherche le plus souvent quelque chose qu'il tient déjà dans la main ?"
     },
     {
       "nr": 18,
@@ -81,7 +77,7 @@
     },
     {
       "nr": 19,
-      "tekst": "Qui saurait le mieux éduquer un chien mais n'en a toujours pas ?"
+      "tekst": "Qui sait le mieux éduquer un chien ?"
     },
     {
       "nr": 20,
@@ -93,7 +89,7 @@
     },
     {
       "nr": 22,
-      "tekst": "Qui serait le premier à fuir devant une oie ?"
+      "tekst": "Qui serait le premier à fuir devant un cygne ?"
     },
     {
       "nr": 23,
@@ -136,12 +132,8 @@
       "tekst": "Qui éternue le plus fort ?"
     },
     {
-      "nr": 33,
-      "tekst": "Qui lancerait une secte par accident ?"
-    },
-    {
       "nr": 34,
-      "tekst": "Qui craquerait le premier si l'électricité était coupée pendant trois jours ?"
+      "tekst": "Qui pète les plombs en premier quand il y a une panne de courant ?"
     },
     {
       "nr": 35,
@@ -150,10 +142,6 @@
     {
       "nr": 36,
       "tekst": "Qui range tout toujours dans le même ordre ?"
-    },
-    {
-      "nr": 37,
-      "tekst": "Qui était quelque chose de complètement différent dans une vie antérieure ?"
     },
     {
       "nr": 38,
@@ -197,11 +185,7 @@
     },
     {
       "nr": 48,
-      "tekst": "Qui serait le pire voyageur temporel ?"
-    },
-    {
-      "nr": 49,
-      "tekst": "Qui garde des choses qui auraient dû être jetées depuis longtemps ?"
+      "tekst": "Qui serait le premier à bousiller l'histoire en voyageant dans le temps ?"
     },
     {
       "nr": 50,
@@ -238,14 +222,6 @@
     {
       "nr": 58,
       "tekst": "Qui ose tout goûter, même si ça a l'air immonde ?"
-    },
-    {
-      "nr": 59,
-      "tekst": "Qui serait exactement le même à une autre époque ?"
-    },
-    {
-      "nr": 60,
-      "tekst": "Qui est le premier à manger un truc qu'il aurait mieux valu laisser ?"
     },
     {
       "nr": 61,
@@ -288,20 +264,12 @@
       "tekst": "Qui a un porte-bonheur dont personne n'est au courant ?"
     },
     {
-      "nr": 71,
-      "tekst": "Qui tiendrait le plus longtemps dans une maison pleine de caméras sans se disputer ?"
-    },
-    {
-      "nr": 72,
-      "tekst": "Qui retire l'araignée de la douche pour les autres ?"
-    },
-    {
       "nr": 73,
       "tekst": "Qui se ferait le tatouage le plus fou ?"
     },
     {
       "nr": 74,
-      "tekst": "Qui tiendrait une semaine dans le froid sans se plaindre ?"
+      "tekst": "Qui supporte le mieux le froid ?"
     },
     {
       "nr": 75,
@@ -312,16 +280,8 @@
       "tekst": "Qui est le premier à s'endormir là où ça ne se fait pas ?"
     },
     {
-      "nr": 77,
-      "tekst": "Qui a la collection la plus inutile ?"
-    },
-    {
       "nr": 78,
       "tekst": "Qui cuisine un plat qui a l'air bon et n'a aucun goût ?"
-    },
-    {
-      "nr": 79,
-      "tekst": "Qui serait le plus à sa place à une époque où personne ne prenait de photos ?"
     },
     {
       "nr": 80,
@@ -333,7 +293,7 @@
     },
     {
       "nr": 82,
-      "tekst": "Qui serait le pire présentateur du journal télévisé ?"
+      "tekst": "Qui piquerait le plus gros fou rire en présentant le journal télévisé ?"
     },
     {
       "nr": 83,
@@ -361,7 +321,7 @@
     },
     {
       "nr": 89,
-      "tekst": "Qui tomberait de cheval en moins d'une journée s'il était chevalier ?"
+      "tekst": "Qui tomberait de cheval en moins d'une journée dans un tournoi de chevaliers ?"
     },
     {
       "nr": 90,
@@ -376,24 +336,12 @@
       "tekst": "Qui parle aux appareils comme s'ils écoutaient ?"
     },
     {
-      "nr": 93,
-      "tekst": "Qui a le plus de talent pour un truc qui ne sert à rien ?"
-    },
-    {
       "nr": 94,
       "tekst": "Qui laisse traîner la vaisselle le plus longtemps ?"
     },
     {
-      "nr": 95,
-      "tekst": "Qui peut garder les yeux ouverts le plus longtemps sans cligner ?"
-    },
-    {
       "nr": 96,
       "tekst": "Qui raconte une histoire de fantômes comme si elle était vraie ?"
-    },
-    {
-      "nr": 97,
-      "tekst": "Qui serait le plus à sa place dans un western ?"
     },
     {
       "nr": 98,
@@ -406,6 +354,30 @@
     {
       "nr": 100,
       "tekst": "Qui se fait manger en premier dans chaque scénario catastrophe ?"
+    },
+    {
+      "nr": 101,
+      "tekst": "Qui chante toujours avec les mauvaises paroles ?"
+    },
+    {
+      "nr": 102,
+      "tekst": "Qui se balade avec la morve au nez sans s'en rendre compte ?"
+    },
+    {
+      "nr": 103,
+      "tekst": "Qui serait le premier à participer à un concours de cheval bâton ?"
+    },
+    {
+      "nr": 104,
+      "tekst": "Qui s'endort le plus vite ?"
+    },
+    {
+      "nr": 105,
+      "tekst": "Qui ronfle le plus fort ?"
+    },
+    {
+      "nr": 106,
+      "tekst": "Qui serait le premier à se lancer dans un sport qui vient d'être inventé ?"
     }
   ]
 }

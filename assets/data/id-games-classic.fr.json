@@ -1,11 +1,11 @@
 {
-  "versie": "2026-11-24",
+  "versie": "2026-12-27",
   "taal": "fr",
   "id": "classic",
   "naam": "Classic",
   "omschrijving": "Le mélange idéal pour tous les groupes d'amis.",
   "bron": "id-games-classic.json",
-  "aantal": 100,
+  "aantal": 134,
   "vragen": [
     {
       "nr": 1,
@@ -105,7 +105,7 @@
     },
     {
       "nr": 25,
-      "tekst": "Qui manque le plus de tact ?"
+      "tekst": "Qui a le plus de tact ?"
     },
     {
       "nr": 26,
@@ -113,7 +113,7 @@
     },
     {
       "nr": 27,
-      "tekst": "Qui vit le moins sainement ?"
+      "tekst": "Qui vit le plus sainement ?"
     },
     {
       "nr": 28,
@@ -125,7 +125,7 @@
     },
     {
       "nr": 30,
-      "tekst": "Qui est le plus 'un des potes' ?"
+      "tekst": "Qui est le bon pote de tout le monde ?"
     },
     {
       "nr": 31,
@@ -221,7 +221,7 @@
     },
     {
       "nr": 54,
-      "tekst": "À qui fais-tu le moins confiance au volant ?"
+      "tekst": "À qui fais-tu le plus confiance au volant ?"
     },
     {
       "nr": 55,
@@ -230,10 +230,6 @@
     {
       "nr": 56,
       "tekst": "Qui est le plus positif ?"
-    },
-    {
-      "nr": 57,
-      "tekst": "À qui ferais-tu appel pour un relooking ?"
     },
     {
       "nr": 58,
@@ -316,12 +312,8 @@
       "tekst": "Qui a le plus le sens des responsabilités ?"
     },
     {
-      "nr": 78,
-      "tekst": "Qui est la plus 'fille-fille' ?"
-    },
-    {
       "nr": 79,
-      "tekst": "Qui a le moins d'avis sur les choses ?"
+      "tekst": "Qui a un avis sur tout ?"
     },
     {
       "nr": 80,
@@ -337,7 +329,7 @@
     },
     {
       "nr": 83,
-      "tekst": "Qui est le plus long à la détente ?"
+      "tekst": "Qui capte le plus vite ce qui se passe ?"
     },
     {
       "nr": 84,
@@ -377,7 +369,7 @@
     },
     {
       "nr": 93,
-      "tekst": "Pour qui l'apparence compte-t-elle le plus chez un homme ?"
+      "tekst": "Pour qui l'apparence compte-t-elle le plus chez un date ?"
     },
     {
       "nr": 94,
@@ -393,7 +385,7 @@
     },
     {
       "nr": 97,
-      "tekst": "Qui aura le plus beau mari ?"
+      "tekst": "Qui aura le plus beau partenaire ?"
     },
     {
       "nr": 98,
@@ -406,6 +398,150 @@
     {
       "nr": 100,
       "tekst": "Qui pourrait-on croiser plus tard aux Restos du Cœur ?"
+    },
+    {
+      "nr": 101,
+      "tekst": "Qui est le plus économe ?"
+    },
+    {
+      "nr": 102,
+      "tekst": "Qui juge le plus vite les autres du regard ?"
+    },
+    {
+      "nr": 103,
+      "tekst": "Qui a le rire le plus contagieux ?"
+    },
+    {
+      "nr": 104,
+      "tekst": "Qui pleure le plus facilement ?"
+    },
+    {
+      "nr": 105,
+      "tekst": "Qui se dispute le plus vite à la maison ?"
+    },
+    {
+      "nr": 106,
+      "tekst": "Qui renvoie le plus vite son plat au restaurant ?"
+    },
+    {
+      "nr": 107,
+      "tekst": "Qui a le plus gros temps d'écran ?"
+    },
+    {
+      "nr": 108,
+      "tekst": "Qui est le meilleur compagnon de soirée pyjama ?"
+    },
+    {
+      "nr": 109,
+      "tekst": "Qui est resté le plus jeune dans sa tête ?"
+    },
+    {
+      "nr": 110,
+      "tekst": "Qui deviendra homme ou femme au foyer en premier ?"
+    },
+    {
+      "nr": 111,
+      "tekst": "Qui pose le plus de questions ?"
+    },
+    {
+      "nr": 112,
+      "tekst": "Qui annule le plus souvent à la dernière minute ?"
+    },
+    {
+      "nr": 113,
+      "tekst": "Qui propose le plus souvent qu'on se voie ?"
+    },
+    {
+      "nr": 114,
+      "tekst": "Qui cuisine le mieux ?"
+    },
+    {
+      "nr": 115,
+      "tekst": "Qui fait les meilleurs cadeaux ?"
+    },
+    {
+      "nr": 116,
+      "tekst": "Qui oublie le plus souvent les anniversaires ?"
+    },
+    {
+      "nr": 117,
+      "tekst": "Qui s'excuse en premier après une dispute ?"
+    },
+    {
+      "nr": 118,
+      "tekst": "Qui a les meilleurs goûts musicaux ?"
+    },
+    {
+      "nr": 119,
+      "tekst": "Qui est le plus patient ?"
+    },
+    {
+      "nr": 120,
+      "tekst": "Qui se décide le plus vite ?"
+    },
+    {
+      "nr": 121,
+      "tekst": "Qui planifie tout le plus longtemps à l'avance ?"
+    },
+    {
+      "nr": 122,
+      "tekst": "Qui est le plus spontané ?"
+    },
+    {
+      "nr": 123,
+      "tekst": "Qui a toujours ce qu'il faut avec lui en vacances ?"
+    },
+    {
+      "nr": 124,
+      "tekst": "Qui reste le plus calme quand il y a un pépin en route ?"
+    },
+    {
+      "nr": 125,
+      "tekst": "Qui a la maison la mieux rangée ?"
+    },
+    {
+      "nr": 126,
+      "tekst": "Qui appellerais-tu pour t'aider à déménager ?"
+    },
+    {
+      "nr": 127,
+      "tekst": "Qui est ou sera le meilleur maître pour un chien ?"
+    },
+    {
+      "nr": 128,
+      "tekst": "Qui rit le plus fort à ses propres blagues ?"
+    },
+    {
+      "nr": 129,
+      "tekst": "Qui ferait le meilleur prof ?"
+    },
+    {
+      "nr": 130,
+      "tekst": "Qui tient le plus longtemps avec un abonnement à la salle de sport ?"
+    },
+    {
+      "nr": 131,
+      "tekst": "Qui s'énerve le plus vite ?"
+    },
+    {
+      "nr": 132,
+      "tekst": "Qui dépense le plus d'argent pour manger et boire ?"
+    },
+    {
+      "nr": 133,
+      "tekst": "Qui est le plus facile à rendre heureux ?"
+    },
+    {
+      "nr": 134,
+      "tekst": "Qui connaît le plus de monde en ville ?"
+    },
+    {
+      "nr": 135,
+      "tekst": "Qui prend le plus de photos en soirée ?"
+    },
+    {
+      "nr": 136,
+      "tekst": "Qui serait le premier à partir en voyage tout seul ?"
     }
   ]
 }
