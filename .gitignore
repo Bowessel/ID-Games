@@ -24,3 +24,5 @@ Desktop.ini
 
 node_modules/
 www/
+
+ios/App/CapApp-SPM/symlinks/
