@@ -31,16 +31,10 @@ export default {
   secretCrest: "Alleen voor jou",
   secretStep1: "Houd het scherm naar beneden.",
   secretStep2: "Leg de ID's op volgorde volgens deze vraag.",
-  secretStep2Line: "Leg de ID's op de lijn volgens deze vraag. 100% is het meeste.",
-  playTitle: "Hoe leggen jullie?",
-  playRowBadge: "Origineel",
-  playLineBadge: "Max 4",
-  playLineBadgeAria: "Aanbevolen bij maximaal 4 spelers",
-  playRowName: "Op volgorde",
-  playRowDesc: "Van meest naar minst.",
-  playLineName: "Op de lijn",
-  playLineDesc: "Met afstand ertussen.",
-  playExplain: "Hoe werkt op de lijn?",
+  lineTipTitle: "Ben je met een kleine groep?",
+  lineTipText: "Probeer dan ook eens “Op de lijn”.",
+  lineBadge: "Max 4",
+  lineBadgeAria: "Aanbevolen bij maximaal 4 spelers",
   lineBackSetup: "Terug naar instellen",
   secretStep3: "Zeg vanaf nu niets meer, ook geen hints.",
   guessLabel: "Één van deze vragen is het",
@@ -87,7 +81,7 @@ export default {
     { title: "De rest overlegt hardop", body: "De groep krijgt een handvol vragen te zien waarvan er precies één klopt. Zet een vlag bij wat kansrijk klinkt, praat het samen uit." },
     { title: "Kies samen één antwoord", body: "Eén antwoord voor de hele groep. De telefoon laat zien of het klopt. Fout? Dan mogen jullie het nog een keer proberen." }
   ],
-  /* Uitleg van de speelwijze "Op de lijn" (los van de spelregels hierboven) */
+  /* Uitleg van "Op de lijn" (los van de spelregels hierboven) */
   lineSteps: [
     { title: "Zet de lijn uit", body: "Kies twee punten op tafel, de een bij je vandaan en de ander dichtbij. De verste is 100%, de dichtstbijzijnde 0%. Een glas en de tafelrand is genoeg." },
     { title: "Leg de ID's op de lijn", body: "De legger legt elk ID ergens langs die lijn, links of rechts ervan. 100% is altijd het meeste, dus bij “wie klaagt het meest” ligt de grootste klager daar vlakbij." },

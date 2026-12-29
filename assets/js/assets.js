@@ -82,7 +82,7 @@ export const STEP_THEMES = [
 ];
 
 /* ---------------------------------------------------------------
-   SPEELWIJZE "OP DE LIJN"
+   UITLEG "OP DE LIJN"
    Tweede uitleg in hetzelfde kaartenscherm als de spelregels hierboven.
    De lijn staat rechtop, zoals hij op tafel ligt: 100% boven (het verst
    van je af), 0% onder. De ID's liggen links en rechts van de lijn.
@@ -164,15 +164,7 @@ export const LINE_THEMES = [
 ];
 
 
-/* Icoontjes voor de twee speelwijze-tegels op het instellen-scherm */
-export const PLAY_ICON_ROW =
-  '<svg viewBox="0 0 64 46" aria-hidden="true">'
-  + '<rect x="16" y="3" width="44" height="11" rx="3.5" fill="#2563EB" stroke="#14171F" stroke-width="2"/>'
-  + '<rect x="16" y="17.5" width="44" height="11" rx="3.5" fill="#93C5FD" stroke="#14171F" stroke-width="2"/>'
-  + '<rect x="16" y="32" width="44" height="11" rx="3.5" fill="#FFFFFF" stroke="#14171F" stroke-width="2"/>'
-  + '<path d="M6 5v32M6 37l-3.5-5M6 37l3.5-5" stroke="#14171F" stroke-width="2" stroke-linecap="round" fill="none"/>'
-  + '</svg>';
-
+/* Icoontje op de knop "Op de lijn" (instellen-scherm) */
 export const PLAY_ICON_LINE =
   '<svg viewBox="0 0 64 46" aria-hidden="true">'
   + '<path d="M32 5v36M25 5h14M25 41h14" stroke="#14171F" stroke-width="2.4" stroke-linecap="round"/>'

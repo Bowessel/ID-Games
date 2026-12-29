@@ -1,5 +1,4 @@
-/* Instellingen: hoeveel vragen de groep per ronde ziet, de speelwijze (op volgorde of op de
-   lijn, te kiezen op het instellen-scherm), plus het instellingenpaneel
+/* Instellingen: hoeveel vragen de groep per ronde ziet, plus het instellingenpaneel
    (tandwiel rechtsboven) met schakelaars voor geluidseffecten, muziek, trillen en
    statistieken (cookietoestemming, zie consent.js).
    Alle keuzes worden onthouden in de browser. */
@@ -9,35 +8,6 @@ import { isMusicOn, setMusicOn } from "./music.js";
 import { isVibrationOn, setVibrationOn, vibrate } from "./haptics.js";
 import { unlockAudio } from "./audio.js";
 import { hasConsent, setConsent } from "./consent.js";
-
-export const PLAY_ROW = "row";      /* de bestaande speelwijze: van meest naar minst */
-export const PLAY_LINE = "line";    /* op de lijn, met afstand ertussen */
-const PLAY_STORAGE_KEY = "idgame-play";
-let play = PLAY_ROW;
-
-export function loadSavedPlay() {
-  try {
-    const saved = localStorage.getItem(PLAY_STORAGE_KEY);
-    if (saved === PLAY_ROW || saved === PLAY_LINE) play = saved;
-  } catch {
-    /* Opslag niet beschikbaar: standaard gebruiken. */
-  }
-  return play;
-}
-
-export function getPlay() {
-  return play;
-}
-
-export function setPlay(value) {
-  if (value !== PLAY_ROW && value !== PLAY_LINE) return;
-  play = value;
-  try {
-    localStorage.setItem(PLAY_STORAGE_KEY, value);
-  } catch {
-    /* Opslag geblokkeerd: keuze geldt alleen voor deze sessie. */
-  }
-}
 
 export const MIN_COUNT = 2;
 export const MAX_COUNT = 12;

@@ -1,10 +1,10 @@
 /* Spelverloop: openingsscherm, uitleg, aantal vragen kiezen, rondes, vlaggen en onthulling.
    Elk scherm heeft één render-functie. Zo kan een taalwissel het huidige scherm
    opnieuw tekenen zonder dat de ronde, de vraag of de vlaggen verloren gaan. */
-import { t, getSteps, getLineSteps, hasLineSteps } from "./i18n/index.js";
+import { t, getSteps, getLineSteps } from "./i18n/index.js";
 import { setMode, resetTheme, getMode, getModeNrs, getModeQuestions as getQuestions } from "./modes.js";
-import { ART, STEP_THEMES, ART_LINE, LINE_THEMES, PLAY_ICON_ROW, PLAY_ICON_LINE, createFlag } from "./assets.js";
-import { getQuestionCount, renderCountOptions, getPlay, setPlay, PLAY_ROW, PLAY_LINE } from "./settings.js";
+import { ART, STEP_THEMES, ART_LINE, LINE_THEMES, PLAY_ICON_LINE, createFlag } from "./assets.js";
+import { getQuestionCount, renderCountOptions } from "./settings.js";
 import { playWin, playMiss, stopShow, nudge } from "./show.js";
 import { playMusic, stopMusic } from "./music.js";
 
@@ -93,7 +93,8 @@ function renderHome() {
 
 /* ---------- uitleg ---------- */
 /* Het kaartenscherm (s-intro) toont twee verschillende uitlegreeksen in dezelfde opmaak:
-   de spelregels, en de speelwijze "Op de lijn". Eigen teksten, illustraties en accentkleuren. */
+   de spelregels, en "Op de lijn" (extra uitleg voor kleine groepen). Eigen teksten,
+   illustraties en accentkleuren. */
 const GUIDES = {
   rules: { label: "rulesLabel", steps: getSteps, art: ART, themes: STEP_THEMES },
   line: { label: "lineLabel", steps: getLineSteps, art: ART_LINE, themes: LINE_THEMES }
@@ -101,12 +102,6 @@ const GUIDES = {
 
 function guideSteps() {
   return GUIDES[guide].steps();
-}
-
-/* "Op de lijn" staat in alle vier de edities en in alle talen waarvoor de uitleg
-   geschreven is. De controle blijft staan als vangnet voor een nieuwe taal. */
-function lineAvailable() {
-  return hasLineSteps();
 }
 
 /* dir: 1 = vooruit, -1 = terug (de kaart schuift dan van die kant binnen), 0 = gewoon tonen */
@@ -217,9 +212,6 @@ initSwipe();
 function renderCount() {
   setTag(t("setupLabel"), false);
   renderCountOptions($("countOptions"));
-  $("playPick").hidden = !lineAvailable();
-  if (!lineAvailable()) setPlay(PLAY_ROW);
-  syncPlayPick();
   setActions([
     [t("start"), "primary is-cobalt", startGame],
     [t("back"), "quiet", renderIntro]
@@ -324,8 +316,6 @@ function renderSecret() {
   setRoundTag();
   $("tag").disabled = true;   /* legger ziet de geheime vraag: geen tweede vraag tonen */
   $("q").textContent = getQuestions()[answer];
-  /* De instructie aan de legger volgt de gekozen speelwijze */
-  $("secret-step-2").textContent = t(getPlay() === PLAY_LINE ? "secretStep2Line" : "secretStep2");
   setActions([[t("placed"), "primary is-cobalt", toGuess]]);
   show("s-secret");
   fitQuestion($("q"));
@@ -512,7 +502,7 @@ export function openRules() {
   renderIntro();
 }
 
-/* Uitleg van de speelwijze "Op de lijn", geopend vanaf het instellen-scherm,
+/* Uitleg van "Op de lijn", geopend vanaf het instellen-scherm,
    in hetzelfde kaartenscherm als de spelregels */
 function openLine() {
   rulesStep = step;
@@ -528,24 +518,8 @@ function closeLine() {
   renderCount();
 }
 
-/* ---------- speelwijze kiezen (op het instellen-scherm) ---------- */
-function syncPlayPick() {
-  const chosen = getPlay();
-  for (const [id, value] of [["playRow", PLAY_ROW], ["playLine", PLAY_LINE]]) {
-    const tile = $(id);
-    tile.classList.toggle("on", chosen === value);
-    tile.setAttribute("aria-pressed", String(chosen === value));
-  }
-}
-
-function initPlayPick() {
-  $("playRowArt").innerHTML = PLAY_ICON_ROW;
-  $("playLineArt").innerHTML = PLAY_ICON_LINE;
-  $("playRow").addEventListener("click", () => { setPlay(PLAY_ROW); syncPlayPick(); });
-  $("playLine").addEventListener("click", () => { setPlay(PLAY_LINE); syncPlayPick(); });
-  $("playExplain").addEventListener("click", () => openLine());
-}
-initPlayPick();
+$("lineArt").innerHTML = PLAY_ICON_LINE;
+$("lineBtn").addEventListener("click", () => openLine());
 
 export function isInRound() {
   return ROUND_SCREENS.includes(screen);
