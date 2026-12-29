@@ -31,6 +31,18 @@ export default {
   secretCrest: "Nur für dich",
   secretStep1: "Halte das Display nach unten.",
   secretStep2: "Lege die Ausweise in der Reihenfolge dieser Frage.",
+  secretStep2Line: "Lege die Ausweise an die Linie, passend zu dieser Frage. 100 % ist am meisten.",
+  playTitle: "Wie legt ihr?",
+  playRowBadge: "Original",
+  playLineBadge: "Max. 4",
+  playLineBadgeAria: "Empfohlen bei vier Spielern oder weniger",
+  playRowName: "Der Reihe nach",
+  playRowDesc: "Von am meisten bis am wenigsten.",
+  playLineName: "An der Linie",
+  playLineDesc: "Mit Abstand dazwischen.",
+  playExplain: "Wie funktioniert an der Linie?",
+  lineLabel: "An der Linie",
+  lineBackSetup: "Zurück zum Einrichten",
   secretStep3: "Sag ab jetzt nichts mehr, auch keine Hinweise.",
   guessLabel: "Eine dieser Fragen ist es",
   guessHint: "Setzt eine Flagge bei dem, was wahrscheinlich klingt, und sprecht es laut aus.",
@@ -50,7 +62,7 @@ export default {
   setupLabel: "Einrichten",
   countTitle: "Wie viele Fragen pro Runde?",
   countBody: "Die Gruppe sieht jede Runde so viele Fragen, von denen genau eine stimmt. Mehr Fragen machen es schwieriger.",
-  countHint: "Du kannst das jederzeit oben in den Einstellungen (Zahnrad) ändern.",
+  countHint: "Du kannst das jederzeit oben in den Einstellungen ändern.",
   questionsUnit: "Fragen",
   countAria: "{n} Fragen",
   settings: "Einstellungen",
@@ -70,9 +82,15 @@ export default {
   ageConfirm: "Ja, alle sind 18+",
   steps: [
     { title: "Leg deine Ausweise auf den Tisch", body: "Alle legen ihre Ausweise auf den Tisch. Das Spiel findet in der Mitte statt." },
-    { title: "Ein Spieler erhält eine geheime Frage", body: "Jede Runde sieht ein Spieler eine Frage. Der Rest schaut weg und weiß nichts." },
-    { title: "Dieser Spieler legt die Reihenfolge fest", body: "Er sortiert die Ausweise nach seiner Frage, von „am meisten“ bis „am wenigsten“, ohne ein Wort zu sagen." },
+    { title: "Ein Spieler erhält eine geheime Frage", body: "Jede Runde sieht ein Spieler eine Frage. Die anderen dürfen sie nicht kennen." },
+    { title: "Dieser Spieler legt die Reihenfolge fest", body: "Er sortiert die Ausweise nach seiner Frage, von \u201Eam meisten\u201C bis \u201Eam wenigsten\u201C." },
     { title: "Die Gruppe diskutiert laut", body: "Die Gruppe sieht mehrere Fragen, von denen genau eine stimmt. Setzt eine Flagge bei dem, was wahrscheinlich klingt, und besprecht es gemeinsam." },
     { title: "Wählt gemeinsam eine Antwort", body: "Eine Antwort für die ganze Gruppe. Das Handy zeigt, ob sie stimmt. Falsch? Dann dürft ihr es noch einmal versuchen." }
+  ],
+  lineSteps: [
+    { title: "Legt die Linie fest", body: "Wählt zwei Punkte auf dem Tisch, einen weit weg und einen nah bei euch. Der weiteste ist 100 %, der nächste 0 %. Ein Glas und die Tischkante reichen." },
+    { title: "Legt die Ausweise an die Linie", body: "Der Sortierer legt jeden Ausweis irgendwo an diese Linie, links oder rechts davon. 100 % ist immer am meisten: Bei \u201Ewer beschwert sich am meisten\u201C liegt der größte Nörgler also ganz in der Nähe." },
+    { title: "Der Abstand sagt genauso viel", body: "Es zählt nicht nur die Reihenfolge. Weit auseinander heißt großer Unterschied, und wer gleich stark ist, liegt auf derselben Höhe, auf beiden Seiten der Linie." },
+    { title: "Der Rest liest die Linie", body: "Ihr seht, wer heraussticht, wer dicht beieinanderliegt und wer allein steht. Bei vier Spielern oder weniger ist das die Empfehlung: Eine normale Reihenfolge verrät zu wenig, um die Frage zu finden." }
   ]
 };

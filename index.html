@@ -160,10 +160,29 @@
     <section id="s-count" hidden>
       <div class="stage">
         <div class="count-card">
+          <div class="play-pick" id="playPick" hidden>
+            <h3 id="play-title">Hoe leggen jullie?</h3>
+            <div class="play-tiles">
+              <button type="button" class="play-tile" id="playRow" aria-pressed="true">
+                <span class="play-art" id="playRowArt" aria-hidden="true"></span>
+                <span class="play-name" id="play-row-name">Op volgorde</span>
+                <span class="play-badge"><span id="play-row-badge">Origineel</span></span>
+                <span class="play-desc" id="play-row-desc">Van meest naar minst.</span>
+              </button>
+              <button type="button" class="play-tile" id="playLine" aria-pressed="false">
+                <span class="play-art" id="playLineArt" aria-hidden="true"></span>
+                <span class="play-name" id="play-line-name">Op de lijn</span>
+                <span class="play-badge is-tip" id="playLineBadge" aria-label="Aanbevolen bij maximaal 4 spelers"><span id="play-line-badge">Max 4</span><svg class="play-person" viewBox="0 0 12 14" aria-hidden="true"><circle cx="6" cy="3.4" r="3.1" fill="currentColor"/><path d="M.9 13.6c0-2.9 2.3-5.1 5.1-5.1s5.1 2.2 5.1 5.1z" fill="currentColor"/></svg></span>
+                <span class="play-desc" id="play-line-desc">Met afstand ertussen.</span>
+              </button>
+            </div>
+            <button type="button" class="play-explain" id="playExplain">Hoe werkt op de lijn?</button>
+          </div>
+
           <h2 id="count-title">Hoeveel vragen per ronde?</h2>
-          <p id="count-body">De groep ziet elke ronde zoveel vragen, waarvan er één klopt. Meer vragen maakt het moeilijker.</p>
           <div class="count-picker" id="countOptions"></div>
-          <p class="hint" id="count-hint">Je kunt dit altijd aanpassen via de instellingen bovenaan (tandwiel).</p>
+          <p id="count-body">De groep ziet elke ronde zoveel vragen, waarvan er één klopt. Meer vragen maakt het moeilijker.</p>
+          <p class="hint" id="count-hint">Je kunt dit altijd aanpassen via de instellingen bovenaan.</p>
         </div>
       </div>
     </section>

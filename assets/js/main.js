@@ -2,7 +2,7 @@
    vaste knoppen, vraagt om cookietoestemming (analytics) en registreert de service worker. */
 import { loadSavedLang, setLang, applyTranslations, t } from "./i18n/index.js";
 import { showHome, startMode, rerender, isInRound, onTagClick } from "./game.js";
-import { loadSavedCount, initSettings, openSettings, refreshSettings } from "./settings.js";
+import { loadSavedCount, loadSavedPlay, initSettings, openSettings, refreshSettings } from "./settings.js";
 import { prepareLanguage } from "./modes.js";
 import { unlockAudio } from "./audio.js";
 import { initConsent, hideConsentBar } from "./consent.js";
@@ -12,6 +12,7 @@ const $ = (id) => document.getElementById(id);
 
 loadSavedLang();
 loadSavedCount();
+loadSavedPlay();
 applyTranslations();
 initSettings();
 initConsent();

@@ -59,6 +59,17 @@ export function getSteps() {
   return LANGUAGES[currentLang].steps;
 }
 
+/* Uitlegkaarten van de speelwijze "Op de lijn". Een nieuwe taal zonder deze uitleg valt
+   terug op het Nederlands. */
+export function getLineSteps() {
+  return LANGUAGES[currentLang].lineSteps || LANGUAGES[DEFAULT_LANG].lineSteps;
+}
+
+/* Of deze taal de uitleg van "Op de lijn" al heeft (bepaalt of de knop getoond wordt) */
+export function hasLineSteps() {
+  return Boolean(LANGUAGES[currentLang].lineSteps);
+}
+
 /* Vaste teksten in index.html: element-id → vertaalsleutel */
 const STATIC_TEXTS = {
   "home-label": "homeLabel",
@@ -87,6 +98,14 @@ const STATIC_TEXTS = {
   "count-title": "countTitle",
   "count-body": "countBody",
   "count-hint": "countHint",
+  "play-title": "playTitle",
+  "play-row-badge": "playRowBadge",
+  "play-line-badge": "playLineBadge",
+  "play-row-name": "playRowName",
+  "play-row-desc": "playRowDesc",
+  "play-line-name": "playLineName",
+  "play-line-desc": "playLineDesc",
+  "playExplain": "playExplain",
   "lastAnswerLabel": "prevAnswerLabel",
   "settings-title": "settings",
   "settings-count-label": "settingsCount",
@@ -110,7 +129,8 @@ const STATIC_TEXTS = {
 
 /* Vertaalde attributen: element-id → { attribuut: vertaalsleutel } */
 const STATIC_ATTRS = {
-  settingsBtn: { "aria-label": "settings", title: "settings" }
+  settingsBtn: { "aria-label": "settings", title: "settings" },
+  playLineBadge: { "aria-label": "playLineBadgeAria" }
 };
 
 /* Zet alle vaste teksten op de pagina (en de taalkeuze zelf) in de gekozen taal. */

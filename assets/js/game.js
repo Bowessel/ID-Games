@@ -1,10 +1,10 @@
 /* Spelverloop: openingsscherm, uitleg, aantal vragen kiezen, rondes, vlaggen en onthulling.
    Elk scherm heeft één render-functie. Zo kan een taalwissel het huidige scherm
    opnieuw tekenen zonder dat de ronde, de vraag of de vlaggen verloren gaan. */
-import { t, getSteps } from "./i18n/index.js";
+import { t, getSteps, getLineSteps, hasLineSteps } from "./i18n/index.js";
 import { setMode, resetTheme, getMode, getModeNrs, getModeQuestions as getQuestions } from "./modes.js";
-import { ART, STEP_THEMES, createFlag } from "./assets.js";
-import { getQuestionCount, renderCountOptions } from "./settings.js";
+import { ART, STEP_THEMES, ART_LINE, LINE_THEMES, PLAY_ICON_ROW, PLAY_ICON_LINE, createFlag } from "./assets.js";
+import { getQuestionCount, renderCountOptions, getPlay, setPlay, PLAY_ROW, PLAY_LINE } from "./settings.js";
 import { playWin, playMiss, stopShow, nudge } from "./show.js";
 import { playMusic, stopMusic } from "./music.js";
 
@@ -14,6 +14,8 @@ const $ = (id) => document.getElementById(id);
 
 let screen = "s-home";
 let step = 0, round = 0, answer = 0;
+let guide = "rules";       /* welke uitleg in beeld is: "rules" (spelregels) of "line" (op de lijn) */
+let rulesStep = 0;         /* spelregel waar je was voordat je de uitleg van "Op de lijn" opende */
 let roundOrder = [];
 let prevAnswer = null;      /* antwoord van de vorige ronde (vraagnummer) */
 let pick = null;           /* de gevlagde vraag waarmee de groep het laatst probeerde */
@@ -90,15 +92,33 @@ function renderHome() {
 }
 
 /* ---------- uitleg ---------- */
+/* Het kaartenscherm (s-intro) toont twee verschillende uitlegreeksen in dezelfde opmaak:
+   de spelregels, en de speelwijze "Op de lijn". Eigen teksten, illustraties en accentkleuren. */
+const GUIDES = {
+  rules: { label: "rulesLabel", steps: getSteps, art: ART, themes: STEP_THEMES },
+  line: { label: "lineLabel", steps: getLineSteps, art: ART_LINE, themes: LINE_THEMES }
+};
+
+function guideSteps() {
+  return GUIDES[guide].steps();
+}
+
+/* "Op de lijn" staat in alle vier de edities en in alle talen waarvoor de uitleg
+   geschreven is. De controle blijft staan als vangnet voor een nieuwe taal. */
+function lineAvailable() {
+  return hasLineSteps();
+}
+
 /* dir: 1 = vooruit, -1 = terug (de kaart schuift dan van die kant binnen), 0 = gewoon tonen */
 function renderIntro(dir = 0) {
-  const steps = getSteps();
-  const [accent, soft] = STEP_THEMES[step];
+  const g = GUIDES[guide];
+  const steps = g.steps();
+  const [accent, soft] = g.themes[step];
   document.documentElement.style.setProperty("--step-accent", accent);
   document.documentElement.style.setProperty("--step-bg", soft);
-  setTag(`${t("rulesLabel")} ${step + 1} / ${steps.length}`, false);
+  setTag(`${t(g.label)} ${step + 1} / ${steps.length}`, false);
 
-  $("art").innerHTML = ART[step];
+  $("art").innerHTML = g.art[step];
   $("st-title").textContent = steps[step].title;
   $("st-body").textContent = steps[step].body;
   $("dots").innerHTML = steps.map((_, i) =>
@@ -107,7 +127,8 @@ function renderIntro(dir = 0) {
   const last = step === steps.length - 1;
   const acts = [[last ? t("start") : t("next"), "primary is-cobalt", nextStep]];
   if (step > 0) acts.push([t("back"), "quiet", prevStep]);
-  else {
+  if (guide === "line") acts.push([t("lineBackSetup"), "plain", closeLine]);
+  else if (step === 0) {
     acts.push([t("skip"), "plain", renderCount]);
     acts.push([t("backHome"), "plain", showHome]);
   }
@@ -117,7 +138,9 @@ function renderIntro(dir = 0) {
 }
 
 function nextStep() {
-  if (step < getSteps().length - 1) { step++; renderIntro(1); }
+  if (step < guideSteps().length - 1) { step++; renderIntro(1); }
+  /* De uitleg wordt vanaf het instellen-scherm geopend: alles staat al klaar, dus meteen spelen. */
+  else if (guide === "line") startGame();
   else renderCount();
 }
 
@@ -167,7 +190,7 @@ function initSwipe() {
       }
     }
     if (axis !== "x") return;
-    const lastStep = getSteps().length - 1;
+    const lastStep = guideSteps().length - 1;
     const atEdge = (mx < 0 && step === lastStep) || (mx > 0 && step === 0);
     dx = atEdge ? mx * 0.2 : mx;   /* rand van de uitleg: alleen een beetje meegeven */
     card.style.transition = "none";
@@ -178,7 +201,7 @@ function initSwipe() {
     if (e.pointerId !== pointer) return;
     pointer = null;
     if (axis !== "x") return;
-    const lastStep = getSteps().length - 1;
+    const lastStep = guideSteps().length - 1;
     const need = threshold();
     if (dx < -need && step < lastStep) { step++; renderIntro(1); return; }
     if (dx > need && step > 0) { step--; renderIntro(-1); return; }
@@ -194,6 +217,9 @@ initSwipe();
 function renderCount() {
   setTag(t("setupLabel"), false);
   renderCountOptions($("countOptions"));
+  $("playPick").hidden = !lineAvailable();
+  if (!lineAvailable()) setPlay(PLAY_ROW);
+  syncPlayPick();
   setActions([
     [t("start"), "primary is-cobalt", startGame],
     [t("back"), "quiet", renderIntro]
@@ -298,6 +324,8 @@ function renderSecret() {
   setRoundTag();
   $("tag").disabled = true;   /* legger ziet de geheime vraag: geen tweede vraag tonen */
   $("q").textContent = getQuestions()[answer];
+  /* De instructie aan de legger volgt de gekozen speelwijze */
+  $("secret-step-2").textContent = t(getPlay() === PLAY_LINE ? "secretStep2Line" : "secretStep2");
   setActions([[t("placed"), "primary is-cobalt", toGuess]]);
   show("s-secret");
   fitQuestion($("q"));
@@ -479,9 +507,45 @@ export async function startMode(id) {
 }
 
 export function openRules() {
+  guide = "rules";
   step = 0;
   renderIntro();
 }
+
+/* Uitleg van de speelwijze "Op de lijn", geopend vanaf het instellen-scherm,
+   in hetzelfde kaartenscherm als de spelregels */
+function openLine() {
+  rulesStep = step;
+  guide = "line";
+  step = 0;
+  renderIntro(1);
+}
+
+/* Terug naar instellen. "Terug" op dat scherm gaat daarna weer naar de spelregels. */
+function closeLine() {
+  guide = "rules";
+  step = rulesStep;
+  renderCount();
+}
+
+/* ---------- speelwijze kiezen (op het instellen-scherm) ---------- */
+function syncPlayPick() {
+  const chosen = getPlay();
+  for (const [id, value] of [["playRow", PLAY_ROW], ["playLine", PLAY_LINE]]) {
+    const tile = $(id);
+    tile.classList.toggle("on", chosen === value);
+    tile.setAttribute("aria-pressed", String(chosen === value));
+  }
+}
+
+function initPlayPick() {
+  $("playRowArt").innerHTML = PLAY_ICON_ROW;
+  $("playLineArt").innerHTML = PLAY_ICON_LINE;
+  $("playRow").addEventListener("click", () => { setPlay(PLAY_ROW); syncPlayPick(); });
+  $("playLine").addEventListener("click", () => { setPlay(PLAY_LINE); syncPlayPick(); });
+  $("playExplain").addEventListener("click", () => openLine());
+}
+initPlayPick();
 
 export function isInRound() {
   return ROUND_SCREENS.includes(screen);

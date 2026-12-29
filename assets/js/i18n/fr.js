@@ -31,6 +31,18 @@ export default {
   secretCrest: "Juste pour toi",
   secretStep1: "Garde l'écran face vers le bas.",
   secretStep2: "Dispose les cartes selon cette question.",
+  secretStep2Line: "Place les cartes sur la ligne selon cette question. 100 % correspond au plus.",
+  playTitle: "Comment placez-vous ?",
+  playRowBadge: "Original",
+  playLineBadge: "Max 4",
+  playLineBadgeAria: "Conseillé à quatre joueurs ou moins",
+  playRowName: "Dans l'ordre",
+  playRowDesc: "Du plus au moins.",
+  playLineName: "Sur la ligne",
+  playLineDesc: "Avec la distance.",
+  playExplain: "Comment fonctionne sur la ligne ?",
+  lineLabel: "Sur la ligne",
+  lineBackSetup: "Retour aux réglages",
   secretStep3: "À partir de maintenant, ne dis plus rien, pas même un indice.",
   guessLabel: "L'une de ces questions est la bonne",
   guessHint: "Place un drapeau sur ce qui semble probable et dis-le à voix haute.",
@@ -50,7 +62,7 @@ export default {
   setupLabel: "Réglages",
   countTitle: "Combien de questions par manche ?",
   countBody: "À chaque manche, le groupe voit ce nombre de questions, dont une seule est la bonne. Plus il y en a, plus c'est difficile.",
-  countHint: "Tu peux toujours le modifier dans les réglages en haut (roue dentée).",
+  countHint: "Tu peux toujours le modifier dans les réglages en haut.",
   questionsUnit: "questions",
   countAria: "{n} questions",
   settings: "Réglages",
@@ -70,9 +82,15 @@ export default {
   ageConfirm: "Oui, tout le monde a 18 ans ou plus",
   steps: [
     { title: "Pose tes cartes sur la table", body: "Tout le monde pose sa carte sur la table. Le jeu se déroule au centre." },
-    { title: "Un joueur reçoit une question secrète", body: "Chaque manche, un joueur voit une question. Les autres regardent ailleurs et ne savent rien." },
-    { title: "Ce joueur organise l'ordre", body: "Il range les cartes selon sa question, du plus au moins, sans dire un mot." },
+    { title: "Un joueur reçoit une question secrète", body: "Chaque manche, un joueur voit une question. Les autres ne doivent pas la connaître." },
+    { title: "Ce joueur organise l'ordre", body: "Il range les cartes selon sa question, du plus au moins." },
     { title: "Le groupe discute à voix haute", body: "Le groupe voit plusieurs questions, dont exactement une est correcte. Place un drapeau sur ce qui paraît probable et discutez-en ensemble." },
     { title: "Choisissez une réponse ensemble", body: "Une réponse pour tout le groupe. Le téléphone montre si elle est juste. Raté ? Vous pouvez réessayer." }
+  ],
+  lineSteps: [
+    { title: "Tracez la ligne", body: "Choisissez deux points sur la table, un loin de vous et un près. Le plus éloigné vaut 100 %, le plus proche 0 %. Un verre et le bord de la table suffisent." },
+    { title: "Placez les cartes sur la ligne", body: "Celui qui classe pose chaque carte quelque part le long de cette ligne, à gauche ou à droite. 100 % correspond toujours au plus : pour \u00AB qui se plaint le plus \u00BB, le plus râleur se retrouve tout près." },
+    { title: "La distance compte autant", body: "L'ordre n'est pas tout. Loin l'un de l'autre veut dire grande différence, et ceux qui se valent se placent à la même hauteur, de part et d'autre de la ligne." },
+    { title: "Les autres lisent la ligne", body: "Vous voyez qui se détache, qui sont proches et qui est à l'écart. À quatre joueurs ou moins, c'est le mode conseillé : un simple ordre en dit trop peu pour retrouver la question." }
   ]
 };

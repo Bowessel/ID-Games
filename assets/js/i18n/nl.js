@@ -31,6 +31,17 @@ export default {
   secretCrest: "Alleen voor jou",
   secretStep1: "Houd het scherm naar beneden.",
   secretStep2: "Leg de ID's op volgorde volgens deze vraag.",
+  secretStep2Line: "Leg de ID's op de lijn volgens deze vraag. 100% is het meeste.",
+  playTitle: "Hoe leggen jullie?",
+  playRowBadge: "Origineel",
+  playLineBadge: "Max 4",
+  playLineBadgeAria: "Aanbevolen bij maximaal 4 spelers",
+  playRowName: "Op volgorde",
+  playRowDesc: "Van meest naar minst.",
+  playLineName: "Op de lijn",
+  playLineDesc: "Met afstand ertussen.",
+  playExplain: "Hoe werkt op de lijn?",
+  lineBackSetup: "Terug naar instellen",
   secretStep3: "Zeg vanaf nu niets meer, ook geen hints.",
   guessLabel: "Één van deze vragen is het",
   guessHint: "Zet een vlag bij wat kansrijk klinkt en praat het hardop uit.",
@@ -50,7 +61,7 @@ export default {
   setupLabel: "Instellen",
   countTitle: "Hoeveel vragen per ronde?",
   countBody: "De groep ziet elke ronde zoveel vragen, waarvan er één klopt. Meer vragen maakt het moeilijker.",
-  countHint: "Je kunt dit altijd aanpassen via de instellingen bovenaan (tandwiel).",
+  countHint: "Je kunt dit altijd aanpassen via de instellingen bovenaan.",
   questionsUnit: "vragen",
   countAria: "{n} vragen",
   settings: "Instellingen",
@@ -68,11 +79,19 @@ export default {
   ageTitle: "Spicy is voor 18+",
   ageText: "Deze editie heeft gewaagde vragen voor volwassenen. Is iedereen aan tafel 18 jaar of ouder?",
   ageConfirm: "Ja, iedereen is 18+",
+  lineLabel: "Op de lijn",
   steps: [
     { title: "Leg je ID's op tafel", body: "Iedereen legt zijn ID op tafel. Het spel speelt zich af in het midden." },
-    { title: "Eén speler krijgt een geheime vraag", body: "Elke ronde ziet één speler een vraag. De rest kijkt weg en weet van niets." },
-    { title: "Die speler legt de volgorde", body: "Hij rangschikt de ID's volgens zijn vraag, van meest naar minst. Zonder een woord te zeggen." },
+    { title: "Eén speler krijgt een geheime vraag", body: "Elke ronde ziet één speler een vraag. De rest mag die niet weten." },
+    { title: "Die speler legt de volgorde", body: "Hij rangschikt de ID's volgens zijn vraag, van meest naar minst." },
     { title: "De rest overlegt hardop", body: "De groep krijgt een handvol vragen te zien waarvan er precies één klopt. Zet een vlag bij wat kansrijk klinkt, praat het samen uit." },
     { title: "Kies samen één antwoord", body: "Eén antwoord voor de hele groep. De telefoon laat zien of het klopt. Fout? Dan mogen jullie het nog een keer proberen." }
+  ],
+  /* Uitleg van de speelwijze "Op de lijn" (los van de spelregels hierboven) */
+  lineSteps: [
+    { title: "Zet de lijn uit", body: "Kies twee punten op tafel, de een bij je vandaan en de ander dichtbij. De verste is 100%, de dichtstbijzijnde 0%. Een glas en de tafelrand is genoeg." },
+    { title: "Leg de ID's op de lijn", body: "De legger legt elk ID ergens langs die lijn, links of rechts ervan. 100% is altijd het meeste, dus bij “wie klaagt het meest” ligt de grootste klager daar vlakbij." },
+    { title: "Afstand zegt net zoveel", body: "Niet alleen de volgorde telt. Ver uit elkaar is een groot verschil, en wie even sterk is ligt op dezelfde hoogte, aan weerszijden van de lijn." },
+    { title: "De rest leest de lijn", body: "Je ziet wie eruit springt, wie dicht bij elkaar liggen en wie los ligt. Met vier spelers of minder is dit de aanrader: een gewone volgorde geeft dan te weinig prijs om de vraag uit te halen." }
   ]
 };

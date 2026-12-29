@@ -31,6 +31,18 @@ export default {
   secretCrest: "Solo per te",
   secretStep1: "Tieni lo schermo rivolto verso il basso.",
   secretStep2: "Metti le carte in ordine secondo questa domanda.",
+  secretStep2Line: "Metti le carte sulla linea secondo questa domanda. Il 100% è il massimo.",
+  playTitle: "Come le disponete?",
+  playRowBadge: "Originale",
+  playLineBadge: "Max 4",
+  playLineBadgeAria: "Consigliato con quattro giocatori o meno",
+  playRowName: "In ordine",
+  playRowDesc: "Dal più al meno.",
+  playLineName: "Sulla linea",
+  playLineDesc: "Con la distanza.",
+  playExplain: "Come funziona sulla linea?",
+  lineLabel: "Sulla linea",
+  lineBackSetup: "Torna alle impostazioni",
   secretStep3: "Da adesso non dire più nulla, nessun indizio.",
   guessLabel: "Una di queste domande è quella giusta",
   guessHint: "Metti una bandiera su ciò che sembra probabile e dillo ad alta voce.",
@@ -50,7 +62,7 @@ export default {
   setupLabel: "Impostazioni",
   countTitle: "Quante domande per round?",
   countBody: "Ogni round il gruppo vede questo numero di domande, di cui una sola è giusta. Più domande lo rendono più difficile.",
-  countHint: "Puoi sempre cambiarlo nelle impostazioni in alto (ingranaggio).",
+  countHint: "Puoi sempre cambiarlo nelle impostazioni in alto.",
   questionsUnit: "domande",
   countAria: "{n} domande",
   settings: "Impostazioni",
@@ -70,9 +82,15 @@ export default {
   ageConfirm: "Sì, siamo tutti maggiorenni",
   steps: [
     { title: "Metti le tue carte sul tavolo", body: "Tutti mettono la propria carta sul tavolo. Il gioco si svolge al centro." },
-    { title: "Un giocatore riceve una domanda segreta", body: "Ogni round un giocatore vede una domanda. Gli altri distolgono lo sguardo e non sanno nulla." },
-    { title: "Quel giocatore ordina le carte", body: "Ordina le carte secondo la domanda, dal più al meno, senza dire una parola." },
+    { title: "Un giocatore riceve una domanda segreta", body: "Ogni round un giocatore vede una domanda. Gli altri non devono conoscerla." },
+    { title: "Quel giocatore ordina le carte", body: "Ordina le carte secondo la domanda, dal più al meno." },
     { title: "Il gruppo parla ad alta voce", body: "Il gruppo vede diverse domande, di cui una sola è corretta. Metti una bandiera su ciò che sembra plausibile e discutetene insieme." },
     { title: "Scegliete insieme una risposta", body: "Una risposta per tutto il gruppo. Il telefono mostra se è giusta. Sbagliato? Potete riprovare." }
+  ],
+  lineSteps: [
+    { title: "Tracciate la linea", body: "Scegliete due punti sul tavolo, uno lontano da voi e uno vicino. Il più lontano è 100%, il più vicino 0%. Bastano un bicchiere e il bordo del tavolo." },
+    { title: "Mettete le carte sulla linea", body: "Chi ordina mette ogni carta da qualche parte lungo quella linea, a sinistra o a destra. Il 100% è sempre il massimo: con \u00ABchi si lamenta di più\u00BB il brontolone finisce lì vicino." },
+    { title: "La distanza conta quanto l'ordine", body: "Non conta solo la sequenza. Lontani vuol dire grande differenza, e chi è alla pari sta alla stessa altezza, ai due lati della linea." },
+    { title: "Gli altri leggono la linea", body: "Vedete chi spicca, chi sta vicino e chi è isolato. Con quattro giocatori o meno è la scelta consigliata: un ordine normale rivela troppo poco per risalire alla domanda." }
   ]
 };

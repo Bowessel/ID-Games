@@ -584,6 +584,57 @@ button.tag:focus-visible,.icon-btn:focus-visible{outline:3px solid var(--cobalt)
   padding:24px 18px 20px;box-shadow:var(--shadow-lg);text-align:center;
 }
 
+/* Speelwijze kiezen, onder de vragenbalk op het instellen-scherm */
+.play-pick{margin-bottom:22px;padding-bottom:20px;border-bottom:2px dashed rgba(20,23,31,.18)}
+.play-pick[hidden]{display:none}
+.play-pick h3{font-size:1rem;margin:0 0 12px}
+.play-tiles{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.play-tile{
+  display:flex;flex-direction:column;align-items:center;gap:6px;
+  padding:12px 10px;border:2px solid var(--border);border-radius:14px;
+  background:var(--surface);color:var(--ink);cursor:pointer;text-align:center;
+  box-shadow:0 3px 0 var(--border);
+  transition:transform .12s ease, box-shadow .12s ease, background .12s ease;
+}
+.play-tile:active{transform:translateY(2px);box-shadow:0 1px 0 var(--border)}
+.play-tile:focus-visible{outline:3px solid var(--cobalt);outline-offset:3px}
+.play-tile.on{background:var(--cobalt-soft);border-color:var(--cobalt);box-shadow:0 3px 0 var(--cobalt)}
+.play-art{display:block;width:64px}
+.play-art svg{width:100%;height:auto;display:block}
+.play-name{font-weight:800;font-size:.92rem;line-height:1.2}
+.play-badge{
+  display:inline-flex;align-items:center;gap:4px;
+  font-size:.65rem;font-weight:800;letter-spacing:.05em;text-transform:uppercase;
+  color:var(--ink-soft);background:var(--surface-alt);
+  border-radius:999px;padding:3px 9px;line-height:1.1;
+}
+.play-badge.is-tip{color:var(--cobalt)}
+.play-tile.on .play-badge{background:var(--surface)}
+.play-person{width:9px;height:10.5px;display:block;flex:none}
+.play-desc{font-size:.75rem;color:var(--ink-soft);line-height:1.3}
+.play-explain{
+  display:block;margin:12px auto 0;background:none;border:none;cursor:pointer;
+  font-weight:700;font-size:.86rem;color:var(--cobalt);text-decoration:underline;
+}
+.play-explain:focus-visible{outline:3px solid var(--cobalt);outline-offset:3px;border-radius:6px}
+/* Met de speelwijze erbij is dit scherm langer: de uitleg staat daarom onder de schuifbalk, zodat
+   die boven de knoppenbalk blijft en meteen te bedienen is. Lage schermen (kleine telefoons, Safari
+   met balken, laptops) krijgen daarvoor ook iets krappere maten. */
+#count-body{margin-top:12px}
+@media (max-height:830px){
+  #s-count{margin-top:-8px}
+  .count-card{padding-top:14px}
+  .count-card h2{font-size:1.4rem;margin-bottom:0}
+  .play-pick{margin-bottom:14px;padding-bottom:12px}
+  .play-pick h3{margin-bottom:8px}
+  .play-tile{padding-block:8px;gap:4px}
+  .play-art{width:52px}
+  .play-explain{margin-top:8px}
+  .count-card .count-picker{margin-top:10px}
+  .count-card .count-value{margin-bottom:10px}
+  .count-card .count-value .num{height:46px;font-size:1.6rem}
+}
+
 /* Instellingenpaneel */
 .overlay{
   position:fixed;inset:0;z-index:20;display:flex;align-items:flex-end;justify-content:center;
@@ -717,10 +768,9 @@ html[data-mode="goofy"] body::after{background-size:100% 100%,100% 100%}
 
 /* Illustraties in de spelregels kleuren mee met de editie (vaste kleuren in assets.js
    worden hier per kleurcode vervangen door de themakleuren) */
-.art svg [fill="#2563EB"]{fill:var(--cobalt)}
+.art svg [fill="#2563EB"],.play-art svg [fill="#2563EB"]{fill:var(--cobalt)}
 .art svg [stroke="#2563EB"]{stroke:var(--cobalt)}
-.art svg [fill="#60A5FA"]{fill:var(--cobalt);fill-opacity:.55}
-.art svg [fill="#DBEAFE"],.art svg [fill="#EFF6FF"]{fill:var(--cobalt-soft)}
+.play-art svg [fill="#93C5FD"]{fill:var(--cobalt);fill-opacity:.5}
 .art svg [fill="#FF5A5F"]{fill:var(--step-accent)}
 .art svg [fill="#F59E0B"]{fill:var(--amber)}
 .art svg [stroke="#7C3AED"]{stroke:var(--step-accent)}

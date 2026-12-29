@@ -31,6 +31,18 @@ export default {
   secretCrest: "Just for you",
   secretStep1: "Keep the screen facing down.",
   secretStep2: "Lay the IDs in order according to this question.",
+  secretStep2Line: "Lay the IDs on the line according to this question. 100% is the most.",
+  playTitle: "How do you lay them out?",
+  playRowBadge: "Original",
+  playLineBadge: "Max 4",
+  playLineBadgeAria: "Recommended with four players or fewer",
+  playRowName: "In order",
+  playRowDesc: "From most to least.",
+  playLineName: "On the line",
+  playLineDesc: "With distance between.",
+  playExplain: "How does on the line work?",
+  lineLabel: "On the line",
+  lineBackSetup: "Back to setup",
   secretStep3: "Say nothing from now on, no hints either.",
   guessLabel: "One of these questions is the one",
   guessHint: "Place a flag on what sounds likely and talk it through out loud.",
@@ -50,7 +62,7 @@ export default {
   setupLabel: "Setup",
   countTitle: "How many questions per round?",
   countBody: "Each round the group sees this many questions, and exactly one is right. More questions makes it harder.",
-  countHint: "You can always change this in the settings at the top (gear icon).",
+  countHint: "You can always change this in the settings at the top.",
   questionsUnit: "questions",
   countAria: "{n} questions",
   settings: "Settings",
@@ -70,9 +82,15 @@ export default {
   ageConfirm: "Yes, everyone is 18+",
   steps: [
     { title: "Lay your IDs on the table", body: "Everyone puts their ID on the table. The game happens in the middle." },
-    { title: "One player gets a secret question", body: "Each round, one player sees a question. The rest look away and know nothing." },
-    { title: "That player arranges the order", body: "They sort the IDs according to their question, from most to least, without saying a word." },
+    { title: "One player gets a secret question", body: "Each round, one player sees a question. The others must not know it." },
+    { title: "That player arranges the order", body: "They sort the IDs according to their question, from most to least." },
     { title: "The group discusses out loud", body: "The group sees a set of questions, of which exactly one is correct. Place a flag on what sounds likely and talk it through together." },
     { title: "Choose one answer together", body: "One answer for the whole group. The phone shows whether it's right. Wrong? Then you can try again." }
+  ],
+  lineSteps: [
+    { title: "Set out the line", body: "Pick two points on the table, one far from you and one close by. The far one is 100%, the near one 0%. A glass and the edge of the table will do." },
+    { title: "Lay the IDs on the line", body: "The sorter puts each ID somewhere along that line, to the left or the right of it. 100% is always the most, so for \u201Cwho complains the most\u201D the biggest complainer ends up close to it." },
+    { title: "Distance says just as much", body: "It is not only the order that counts. Far apart means a big difference, and anyone who is equal lies at the same height, on either side of the line." },
+    { title: "The others read the line", body: "You see who stands out, who are close together and who is on their own. With four players or fewer this is the one to pick: a plain order gives away too little to work out the question." }
   ]
 };

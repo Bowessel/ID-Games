@@ -31,6 +31,18 @@ export default {
   secretCrest: "Solo para ti",
   secretStep1: "Mantén la pantalla boca abajo.",
   secretStep2: "Coloca las IDs en orden según esta pregunta.",
+  secretStep2Line: "Coloca las IDs en la línea según esta pregunta. El 100% es lo máximo.",
+  playTitle: "¿Cómo las colocáis?",
+  playRowBadge: "Original",
+  playLineBadge: "Máx. 4",
+  playLineBadgeAria: "Recomendado con cuatro jugadores o menos",
+  playRowName: "En orden",
+  playRowDesc: "De más a menos.",
+  playLineName: "En la línea",
+  playLineDesc: "Con distancia entre ellas.",
+  playExplain: "¿Cómo funciona en la línea?",
+  lineLabel: "En la línea",
+  lineBackSetup: "Volver a los ajustes",
   secretStep3: "A partir de ahora no digas nada, ni pistas.",
   guessLabel: "Una de estas preguntas es la correcta",
   guessHint: "Pon una bandera en lo que suene más probable y dilo en voz alta.",
@@ -50,7 +62,7 @@ export default {
   setupLabel: "Ajustes",
   countTitle: "¿Cuántas preguntas por ronda?",
   countBody: "Cada ronda el grupo ve este número de preguntas, y solo una es la correcta. Más preguntas lo hacen más difícil.",
-  countHint: "Puedes cambiarlo cuando quieras en los ajustes de arriba (rueda dentada).",
+  countHint: "Puedes cambiarlo cuando quieras en los ajustes de arriba.",
   questionsUnit: "preguntas",
   countAria: "{n} preguntas",
   settings: "Ajustes",
@@ -70,9 +82,15 @@ export default {
   ageConfirm: "Sí, todos tenemos 18+",
   steps: [
     { title: "Pon tus IDs en la mesa", body: "Todos ponen su ID en la mesa. El juego se desarrolla en el centro." },
-    { title: "Un jugador recibe una pregunta secreta", body: "Cada ronda, un jugador ve una pregunta. El resto mira hacia otro lado y no sabe nada." },
-    { title: "Ese jugador ordena las tarjetas", body: "Ordena las IDs según su pregunta, de más a menos, sin decir una palabra." },
+    { title: "Un jugador recibe una pregunta secreta", body: "Cada ronda, un jugador ve una pregunta. Los demás no pueden saber cuál es." },
+    { title: "Ese jugador ordena las tarjetas", body: "Ordena las IDs según su pregunta, de más a menos." },
     { title: "El grupo habla en voz alta", body: "El grupo ve varias preguntas, de las que exactamente una es correcta. Marca lo que parezca probable y habladlo juntos." },
     { title: "Elegid una respuesta juntos", body: "Una respuesta para todo el grupo. El móvil muestra si es correcta. ¿Fallasteis? Podéis intentarlo otra vez." }
+  ],
+  lineSteps: [
+    { title: "Marcad la línea", body: "Elegid dos puntos en la mesa, uno lejos de vosotros y otro cerca. El más lejano es el 100% y el más cercano el 0%. Bastan un vaso y el borde de la mesa." },
+    { title: "Colocad las IDs en la línea", body: "Quien ordena pone cada ID en algún punto de esa línea, a la izquierda o a la derecha. El 100% es siempre lo máximo: en \u00ABquién se queja más\u00BB el mayor quejica acaba cerca de ahí." },
+    { title: "La distancia dice lo mismo", body: "No solo cuenta el orden. Lejos significa una gran diferencia, y quien está igual queda a la misma altura, a ambos lados de la línea." },
+    { title: "El resto lee la línea", body: "Veis quién destaca, quiénes están cerca y quién queda aparte. Con cuatro jugadores o menos es la opción recomendada: un orden normal revela demasiado poco para deducir la pregunta." }
   ]
 };
